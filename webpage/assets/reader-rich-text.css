@@ -73,7 +73,8 @@
 }
 
 .orv_window.theme1 .orv_window_title {
-    font-size: unset;
+    font-size: 1em;
+    font-weight: normal;
     text-align: left;
 }
 

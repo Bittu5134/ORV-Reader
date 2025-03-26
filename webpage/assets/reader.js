@@ -2,6 +2,34 @@ function changeGiscusTheme(theme) {
     const scriptId = 'giscus-script';
     const existingScript = document.getElementById(scriptId);
 
+    if (theme === "dark") {
+        theme = "dark";
+    } else if (theme === "light") {
+        theme = "light";
+    } else if (theme === "sepia") {
+        theme = "gruvbox_light";
+    } else if (theme === "pastel") {
+        theme = "light";
+    } else if (theme === "midnight") {
+        theme = "transparent_dark";
+    } else if (theme === "forest") {
+        theme = "light";
+    } else if (theme === "paper") {
+        theme = "light";
+    } else if (theme === "lavender") {
+        theme = "catppuccin_latte";
+    } else if (theme === "dark-sepia") {
+        theme = "gruvbox_dark";
+    } else if (theme === "dark-pastel") {
+        theme = "catppuccin_frappe";
+    } else if (theme === "dark-forest") {
+        theme = "transparent_dark";
+    } else if (theme === "dark-paper") {
+        theme = "transparent_dark";
+    } else if (theme === "dark-lavender") {
+        theme = "catppuccin_mocha";
+    }
+
     if (existingScript) {
         existingScript.remove();
         console.log('Giscus script removed.');
@@ -16,7 +44,7 @@ function changeGiscusTheme(theme) {
     script.setAttribute('data-repo-id', 'R_kgDOOHNFOQ');
     script.setAttribute('data-category', 'General');
     script.setAttribute('data-category-id', 'DIC_kwDOOHNFOc4CoREL');
-    script.setAttribute('data-mapping', 'og:title');
+    script.setAttribute('data-mapping', 'title');
     script.setAttribute('data-strict', '1');
     script.setAttribute('data-reactions-enabled', '1');
     script.setAttribute('data-emit-metadata', '0');
@@ -28,10 +56,39 @@ function changeGiscusTheme(theme) {
 
     document.body.appendChild(script);
     console.log('Giscus script added.');
-    console.log(script)
 
 }
 
+let scrolled80 = false
+
+function checkScroll() {
+    const orvMain = document.querySelector('.orv_main');
+    if (!orvMain) return; // Exit if the element doesn't exist
+  
+    const scrollPosition = window.scrollY || window.pageYOffset;
+    const divHeight = orvMain.offsetHeight;
+    const windowHeight = window.innerHeight;
+  
+    localStorage.setItem("lastscroll",String(scrollPosition))
+
+    const scrollThreshold = (divHeight - windowHeight) * 0.8;
+  
+    if (scrollPosition >= scrollThreshold) {
+      myFunction();
+      window.removeEventListener('scroll', checkScroll);
+    }
+  }
+  
+  function myFunction() {
+    if (scrolled80) return
+    const scriptElement = document.getElementById('main-script');
+    let index = scriptElement.dataset.index;
+    localStorage.setItem("lastread",String(index))
+    console.log('User has scrolled 80% of .orv_main!');
+    
+  }
+  
+  window.addEventListener('scroll', checkScroll);
 
 
 function classChangeTheme(elementClass, elemetTheme) {
@@ -114,6 +171,18 @@ loadSettingsFromLocalStorage();
 document.addEventListener('DOMContentLoaded', function () {
 
 
+    // scroll to last position
+    const scriptElement = document.getElementById('main-script');
+    let FileIndex = scriptElement.dataset.index
+    
+    
+    if (FileIndex == parseInt(localStorage.getItem("lastread"))) {
+        console.log(parseInt(localStorage.getItem("lastscroll")));
+        
+        window.scrollTo(0, parseInt(localStorage.getItem("lastscroll")),behavior="smooth")
+        
+    }
+    
 
     // this is for settings
     const settingsForm = document.getElementById('settings-form');
@@ -145,6 +214,8 @@ document.addEventListener('DOMContentLoaded', function () {
         lineHeight = lineHeight / 20
         root.style.setProperty('--line-space', lineHeight + "rem")
 
+        changeGiscusTheme(theme)
+
         if (theme === "dark") {
             root.style.setProperty("--body-background", "#14151b");
             root.style.setProperty("--primary", "#1f2129");
@@ -152,7 +223,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#b6bccc");
             root.style.setProperty("--text-secondary", "#c6cee2");
             root.style.setProperty("--icons-color", "");
-            changeGiscusTheme("dark");
+            
         } else if (theme === "light") {
             root.style.setProperty("--body-background", "#ffffff");
             root.style.setProperty("--primary", "#f0f0f0");
@@ -160,7 +231,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#000000");
             root.style.setProperty("--text-secondary", "#333333");
             root.style.setProperty("--icons-color", "brightness(40%)");
-            changeGiscusTheme("light");
+            
         } else if (theme === "sepia") {
             root.style.setProperty("--body-background", "#cab793");
             root.style.setProperty("--primary", "#f5deb3");
@@ -169,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-secondary", "#000000");
             root.style.setProperty("--icons-color", "");
             root.style.setProperty("--icons-color", "brightness(40%)");
-            changeGiscusTheme("gruvbox_light");
+            
         } else if (theme === "pastel") {
             root.style.setProperty("--body-background", "#f9f5f6");
             root.style.setProperty("--primary", "#f0e6ef");
@@ -184,7 +255,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#c0c8d0");
             root.style.setProperty("--text-secondary", "#a8b0b8");
             root.style.setProperty("--icons-color", "brightness(100)");
-            changeGiscusTheme("transparent_dark");
+            
         } else if (theme === "forest") {
             root.style.setProperty("--body-background", "#e8f5e9");
             root.style.setProperty("--primary", "#c8e6c9");
@@ -192,7 +263,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#2e7d32");
             root.style.setProperty("--text-secondary", "#388e3c");
             root.style.setProperty("--icons-color", "brightness(40%)");
-            changeGiscusTheme("light");
+            
         } else if (theme === "paper") {
             root.style.setProperty("--body-background", "#f8f5f0");
             root.style.setProperty("--primary", "#f5f0e8");
@@ -200,7 +271,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#333333");
             root.style.setProperty("--text-secondary", "#444444");
             root.style.setProperty("--icons-color", "brightness(40%)");
-            changeGiscusTheme("light");
+            
         } else if (theme === "lavender") {
             root.style.setProperty("--body-background", "#f3efff");
             root.style.setProperty("--primary", "#ede7f6");
@@ -208,7 +279,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#4527a0");
             root.style.setProperty("--text-secondary", "#512da8");
             root.style.setProperty("--icons-color", "brightness(40%)");
-            changeGiscusTheme("catppuccin_latte");
+            
         } else if (theme === "dark-sepia") {
             root.style.setProperty("--body-background", "#2a241e");
             root.style.setProperty("--primary", "#322c26");
@@ -216,7 +287,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#d2c8bc");
             root.style.setProperty("--text-secondary", "#c0b6aa");
             root.style.setProperty("--icons-color", "brightness(100%)");
-            changeGiscusTheme("gruvbox_dark");
+            
         } else if (theme === "dark-pastel") {
             root.style.setProperty("--body-background", "#1e1b1e");
             root.style.setProperty("--primary", "#28252a");
@@ -224,7 +295,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#d1c2d3");
             root.style.setProperty("--text-secondary", "#b9a9bc");
             root.style.setProperty("--icons-color", "brightness(100%)");
-            changeGiscusTheme("catppuccin_frappe");
+            
         } else if (theme === "dark-forest") {
             root.style.setProperty("--body-background", "#121813");
             root.style.setProperty("--primary", "#1a221b");
@@ -232,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#b8d2b9");
             root.style.setProperty("--text-secondary", "#a6c0a7");
             root.style.setProperty("--icons-color", "brightness(100%)");
-            changeGiscusTheme("transparent_dark");
+            
         } else if (theme === "dark-paper") {
             root.style.setProperty("--body-background", "#1c1b1a");
             root.style.setProperty("--primary", "#242322");
@@ -240,7 +311,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#d4d3d2");
             root.style.setProperty("--text-secondary", "#c2c1c0");
             root.style.setProperty("--icons-color", "brightness(100%)");
-            changeGiscusTheme("transparent_dark");
+            
         } else if (theme === "dark-lavender") {
             root.style.setProperty("--body-background", "#1c1920");
             root.style.setProperty("--primary", "#24202a");
@@ -248,7 +319,7 @@ document.addEventListener('DOMContentLoaded', function () {
             root.style.setProperty("--text-primary", "#d2c9e0");
             root.style.setProperty("--text-secondary", "#c0b7d0");
             root.style.setProperty("--icons-color", "brightness(100%)");
-            changeGiscusTheme("catppuccin_mocha");
+            
         }
 
 
@@ -273,6 +344,8 @@ document.addEventListener('DOMContentLoaded', function () {
             noticeStyle: document.getElementById('set-rich-notice').value,
             genericBoxStyle: document.getElementById('set-rich-box').value,
         };
+
+        
 
         try {
             localStorage.setItem('settings', JSON.stringify(settings));
@@ -323,6 +396,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     applySettings();
+    window.applySettings = applySettings;
+
 
     settingsForm.addEventListener('change', function (event) {
         applySettings();
@@ -384,7 +459,7 @@ function addAllChapters() {
                         chapter.index = "";
                     }
                     // chSearchresult.push(`<div class="chapter_item" id="${chapterID}"><p><a href="#${chapter.index}">${chapter.title}</a></p></div>`);
-                    chSearchresult.push(`<div class="chapter_item" id="${chapterID}"><a href="../read/${chapter.index + 1}"><p>${chapter.title}</p></a></div>`);
+                    chSearchresult.push(`<div class="chapter_item" id="${chapterID}"><a href="./${chapter.index + 1}"><p>${chapter.title}</p></a></div>`);
                     chapterID = "";
                 });
 
@@ -412,7 +487,7 @@ function findChapter() {
         let chSearchindex = title.indexOf(chapter.toLowerCase());
         let index = ChapterList[i].index;
         if (chSearchindex !== -1) {
-            chSearchresult.push(`<div class="chapter_item"><a href="./read/${index + 1}"><p>${title}</p></a></div>`);
+            chSearchresult.push(`<div class="chapter_item"><a href="./${index + 1}"><p>${title}</p></a></div>`);
         }
 
     }

@@ -1,6 +1,20 @@
 let ChapterList = [];
+const script = document.getElementById('main-script');
+
+document.addEventListener('DOMContentLoaded', function () {
+    const LastRead = parseInt(localStorage.getItem("lastread"))
+
+    if (LastRead){
+        const readbtn = document.getElementById("read")
+        const reada = document.getElementById("read-a")
+
+        reada.href = `./read/${LastRead+1}`
+        readbtn.textContent= "Continue"
+    }
+});
+
 function addAllChapters() {
-    fetch('../../meta/orv_titles.json')
+    fetch(script.dataset.title)
         .then(response => {
             if (!response.ok) {
                 throw new Error('Network response was not ok ' + response.statusText);
@@ -18,13 +32,38 @@ function addAllChapters() {
         });
 }
 
+function addMeta() {
+    fetch(script.dataset.meta)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok ' + response.statusText);
+            }
+            return response.json();
+        })
+        .then(data => {
+            const info = document.getElementsByClassName("status")[0];
+            console.log(data);
+            
+            info.innerHTML = `
+            <p>${data.title}</p>
+            <p>Author: ${data.author}<br>
+                Chapters: ${data.chapters}<br>
+                Status: ${data.status}</p>`
+        })
+        .catch(error => {
+            console.error('There was a problem with the fetch operation:', error);
+        });
+}
+
+addMeta();
+
 function displayChapters() {
     let chapterSearch = document.getElementById("chapter-result");
     chapterSearch.innerHTML = "";
     let chSearchresult = [];
 
     ChapterList.forEach(chapter => {
-        chSearchresult.push(`<div class="chapter_item"><a href="./read/${chapter.index+1}"><p>${chapter.title}</p></a></div>`);
+        chSearchresult.push(`<div class="chapter_item"><a href="./read/${chapter.index + 1}"><p>${chapter.title}</p></a></div>`);
     });
 
     chapterSearch.innerHTML = chSearchresult.join("");
@@ -56,7 +95,7 @@ function findChapter(value) {
         let chSearchindex = title.indexOf(value.toLowerCase());
         let index = ChapterList[i].index;
         if (chSearchindex !== -1) {
-            chSearchresult.push(`<div class="chapter_item"><a href="./read/${index+1}"><p>${title}</p></a></div>`);
+            chSearchresult.push(`<div class="chapter_item"><a href="./read/${index + 1}"><p>${title}</p></a></div>`);
         }
     }
     chapterSearch.innerHTML = chSearchresult.join("");

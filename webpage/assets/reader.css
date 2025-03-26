@@ -97,6 +97,7 @@ body {
 /* This is for the navbar */
 .menu {
     top: 0;
+    z-index: 3;
     display: flex;
     justify-content: end;
     align-content: center;
