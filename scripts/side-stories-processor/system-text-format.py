@@ -12,11 +12,15 @@ with open('.\scripts\side-stories-processor\data.csv', 'r') as file:
         if i["type"] == "true":
             systemLines.append(i["line"])
 
+with open("scripts/side-stories-processor/newFiles.txt", "r", encoding="utf-8") as f:
+    newFiles = f.read().split("\n")
+
 
 images = []
 counter = 0
 
-for file_index,file in enumerate(os.listdir("chapters/cont")):
+for file in newFiles:
+    file_index = int(file.replace(".txt", ""))
     if not file.endswith(".txt"):
         continue
     
