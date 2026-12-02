@@ -1088,6 +1088,32 @@ window.addEventListener('popstate', releaseWakeLock);
         </div>
     </div>`;
 
+    const ua = navigator.userAgent;
+    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua);
+    let ratioytUrl = 'https://ratioyt.bittu.dev/';
+    if (/Firefox/i.test(ua)) {
+        ratioytUrl = 'https://addons.mozilla.org/en-US/firefox/addon/ratioyt/';
+    } else if (/Chrome/i.test(ua)) {
+        ratioytUrl = 'https://chromewebstore.google.com/detail/ratioyt/ibdoandiabkbigbpjmlgpmndndnjnjkm';
+    }
+
+    const RATIOYT_BANNER = `
+    <div class="ratioyt-banner" style="margin: 20px auto; padding: 16px 22px; background-color: var(--primary); border: 1px solid #ef4444; border-radius: 10px; max-width: 800px; color: var(--text-primary); box-shadow: 0 4px 15px rgba(239, 68, 68, 0.08); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; text-align: left;">
+        <div style="flex: 1 1 260px; min-width: 0;">
+            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 5px;">
+                <span style="display: inline-block; padding: 2px 8px; background-color: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.35); border-radius: 999px; font-size: 0.7em; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">by Bittu</span>
+                <span style="font-size: 1.02em; font-weight: 700; line-height: 1.3; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">Tired of YouTube clickbait? Try RatioYT!</span>
+            </div>
+            <div style="font-size: 0.85em; opacity: 0.8; line-height: 1.45; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">See like/dislike ratios directly on video cards and filter out low-rated videos.</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px; flex-shrink: 0;">
+            <a href="${ratioytUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 9px 18px; background-color: #dc2626; color: #fff; text-decoration: none; border-radius: 7px; font-weight: 700; font-size: 0.82em; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 6px rgba(220, 38, 38, 0.3); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; white-space: nowrap;">Get RatioYT</a>
+            <a href="https://ratioyt.bittu.dev/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <img src="https://ratioyt.bittu.dev/logo.png" alt="RatioYT Logo" style="width: 56px; height: 56px; object-fit: contain;">
+            </a>
+        </div>
+    </div>`;
+
     let selectedBanner = '';
 
     if (!isNaN(current)) {
@@ -1096,14 +1122,18 @@ window.addEventListener('popstate', releaseWakeLock);
         } else if (current >= last - 4) {
             selectedBanner = DONATION_BANNER;
         } else {
-            const rand = Math.random();
-            if (rand < 0.4) {
-                selectedBanner = DONATION_BANNER;
-            } else if (rand < 0.8) {
-                selectedBanner = DISCORD_BANNER;
-            } else {
-                selectedBanner = LOTM_BANNER;
-            }
+            do {
+                const rand = Math.random();
+                if (rand < 0.45) {
+                    selectedBanner = RATIOYT_BANNER;
+                } else if (rand < 0.75) {
+                    selectedBanner = DONATION_BANNER;
+                } else if (rand < 0.85) {
+                    selectedBanner = LOTM_BANNER;
+                } else {
+                    selectedBanner = DISCORD_BANNER;
+                }
+            } while (isMobile && selectedBanner === RATIOYT_BANNER);
         }
     }
 
