@@ -70,6 +70,8 @@ Every translation folder also has a `0000.md` file. That is the **master file**:
 
 Translation folders named `sample` are placeholders used for testing. Do not edit them for real corrections.
 
+**New sequel chapters** can still be uploaded as Word files. Put the `.docx` in `chapters/cont/mtl/`, named with the chapter number first (`1070 Episode 68. Super Giant Story (2).docx`), and push it to `main`. The **Import Sequel Chapters** workflow turns it into `1070.md` (lines starting with `[`, `【`, `「` and `(TL` become the matching markers), creates the chapter's comment discussion and removes the `.docx`. To do the same locally, run `python scripts/import_cont.py` (needs Pandoc).
+
 ---
 
 ## 🧾 Chapter File Format

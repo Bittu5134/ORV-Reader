@@ -1,0 +1,52 @@
+name: Import Sequel Chapters
+
+# Sequel chapters are uploaded as .docx files to chapters/cont/mtl/, named with
+# the chapter number first ("1070 Episode 68. Super Giant Story (2).docx").
+# scripts/import_cont.py turns each into NNNN.md, creates its comments
+# discussion and deletes the .docx. The site picks the chapters up on its next
+# scheduled deploy (deploy-website.yml), or run that workflow by hand.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "chapters/cont/**.docx"
+  workflow_dispatch:
+
+concurrency:
+  group: import-cont
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      discussions: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Import .docx chapters
+        run: python scripts/import_cont.py
+        env:
+          PYTHONIOENCODING: utf-8
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: sorts new bracketed lines into system and constellation messages
+          GEMINI_KEY: ${{ secrets.GENAI_KEY }}
+
+      - name: Commit and Push Changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Import sequel chapters from .docx"
+          file_pattern: "chapters/cont/** scripts/assets/system_lines.csv"
