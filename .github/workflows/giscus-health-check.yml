@@ -26,4 +26,4 @@ jobs:
       - name: Run Giscus Checker
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_NOTIFY }}
-        run: node scripts/others/giscus_checker.js
+        run: node scripts/tools/giscus_checker.js
