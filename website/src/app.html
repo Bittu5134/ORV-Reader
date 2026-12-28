@@ -1,0 +1,135 @@
+<!doctype html>
+<html
+  lang="en"
+  data-theme="dark"
+  data-rt-system="theme5"
+  data-rt-window="theme3"
+  data-rt-constellation="theme2"
+  data-rt-outergod="theme2"
+  data-rt-quote="theme2"
+  data-rt-notice="theme2"
+  data-rt-box="theme2"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>ORV-Reader</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/icon512_rounded.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <script>
+      (function () {
+        try {
+          var ls = window.localStorage;
+          // 1. One-time move of the old orv.pages.dev reader state (orv_reader_state)
+          //    to the keys this site uses: readerSettings, lastRead, giscusLoggedIn.
+          var old = JSON.parse(ls.getItem("orv_reader_state") || "null");
+          if (old && !old.migrated) {
+            var o = old.settings;
+            if (o && ls.getItem("readerSettings") === null) {
+              var size = Math.round(Number(o.fontSize || 51) / 3) || 17;
+              var lhRem = Number(o.lineHeight || 49) / 30.625;
+              var lh = Math.round(((lhRem * 16) / size) * 10) / 10;
+              var weights = { lighter: 300, normal: 400, bold: 700, bolder: 800 };
+              var rich = o.richTextToggle !== false;
+              ls.setItem(
+                "readerSettings",
+                JSON.stringify({
+                  theme: o.theme || "dark",
+                  font: o.font || "Verdana",
+                  fontSize: Math.min(32, Math.max(12, size)),
+                  fontWeight: weights[o.fontWeight] || 400,
+                  lineHeight: Math.min(2.5, Math.max(1.2, lh || 1.5)),
+                  richText: rich,
+                  rt: {
+                    system: o.systemMsgStyle || "theme5",
+                    window: o.systemWindowStyle || "theme3",
+                    constellation: o.constSpeechStyle || "theme2",
+                    outergod: o.outerSpeechStyle || "theme2",
+                    quote: o.quoteStyle || "theme2",
+                    notice: o.noticeStyle || "theme2",
+                    box: o.genericBoxStyle || "theme2",
+                  },
+                }),
+              );
+            }
+            var book = old.lasttype;
+            var tls = { orv: "fan", cont: "mtl", side: "fan" };
+            if (tls[book] && old.lastread !== undefined && ls.getItem("lastRead") === null) {
+              var idx = parseInt(old.lastread, 10);
+              var key = "scrollY_" + book + "_" + idx;
+              ls.setItem(
+                "lastRead",
+                JSON.stringify({
+                  book: book,
+                  tl: tls[book],
+                  slug: idx + 1,
+                  scroll: (old.scroll_positions && old.scroll_positions[key]) || 0,
+                  timestamp: Date.now(),
+                }),
+              );
+            }
+            if (old.login === true && ls.getItem("giscusLoggedIn") === null) {
+              ls.setItem("giscusLoggedIn", "true");
+            }
+            old.migrated = true;
+            ls.setItem("orv_reader_state", JSON.stringify(old));
+          }
+
+          // 2. Reader only: apply the saved theme and reading settings before first
+          //    paint, so reloading a chapter does not flash the default theme or
+          //    shift the text. Values are validated because they come from storage.
+          //    The temporary #pref-boot style is removed on mount in the reader layout.
+          if (location.pathname.indexOf("/read/") === -1) return;
+          var s = JSON.parse(ls.getItem("readerSettings") || "null");
+          if (!s) return;
+          var num = function (v, d) {
+            v = Number(v);
+            return isFinite(v) ? v : d;
+          };
+          var word = function (v, d, re) {
+            return typeof v === "string" && re.test(v) ? v : d;
+          };
+          var root = document.documentElement;
+          root.setAttribute("data-theme", word(s.theme, "dark", /^[a-z-]{2,20}$/));
+          var rt = s.rt || {};
+          ["system", "window", "constellation", "outergod", "quote", "notice", "box"].forEach(
+            function (k) {
+              var v = s.richText === false ? "theme1" : word(rt[k], "", /^theme[1-5]$/);
+              if (v) root.setAttribute("data-rt-" + k, v);
+            },
+          );
+          var font = word(s.font, "Verdana", /^[A-Za-z][A-Za-z -]{0,40}$/);
+          var align = word(s.textAlign, "left", /^[a-z]{2,10}$/);
+          // Same variables and values the reader layout sets inline.
+          var vars = [
+            ["--chapter-font", font + ", sans-serif"],
+            ["--chapter-size", num(s.fontSize, 17) + "px"],
+            ["--chapter-weight", num(s.fontWeight, 400)],
+            ["--chapter-lh", num(s.lineHeight, 1.5)],
+            ["--chapter-indent", s.indent ? "1.5em" : "0"],
+            ["--chapter-align", align],
+            ["--chapter-hyphens", s.hyphens ? "auto" : "none"],
+            ["--card-bg-opacity", s.solidBackground === false ? 0 : 1],
+          ];
+          // !important so these beat the server-rendered inline style until
+          // the layout mounts and removes this element.
+          var body = vars
+            .map(function (v) {
+              return v[0] + ":" + v[1] + " !important";
+            })
+            .join(";");
+          var style = document.createElement("style");
+          style.id = "pref-boot";
+          style.textContent = "[data-reader-root]{" + body + "}";
+          document.head.appendChild(style);
+        } catch (e) {}
+      })();
+    </script>
+    %sveltekit.head%
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
+  </body>
+</html>

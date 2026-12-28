@@ -1,0 +1,77 @@
+{
+  "cont": {
+    "tls": {
+      "mtl": {
+        "id": "mtl",
+        "label": "Edited MTL",
+        "translator": "Community Editors, ORV-Reader",
+        "description": "",
+        "default": false,
+        "chapters": 517,
+        "first": "553",
+        "last": "1069",
+        "epub": "cont-mtl",
+        "words": 1184782
+      },
+      "sample": {
+        "id": "sample",
+        "label": "Sample TL",
+        "translator": "Placeholder (copy of the default translation)",
+        "description": "",
+        "default": false,
+        "chapters": 5,
+        "first": "553",
+        "last": "557",
+        "epub": "cont-sample",
+        "words": 11324
+      }
+    },
+    "defaultTl": "mtl"
+  },
+  "orv": {
+    "tls": {
+      "fan": {
+        "id": "fan",
+        "label": "Fan Translation",
+        "translator": "Community Translators, ORV-Reader",
+        "description": "",
+        "default": false,
+        "chapters": 551,
+        "first": "1",
+        "last": "551",
+        "epub": "orv-fan",
+        "words": 1255835
+      },
+      "sample": {
+        "id": "sample",
+        "label": "Sample TL",
+        "translator": "Placeholder (copy of the default translation)",
+        "description": "",
+        "default": false,
+        "chapters": 10,
+        "first": "1",
+        "last": "10",
+        "epub": "orv-sample",
+        "words": 18703
+      }
+    },
+    "defaultTl": "fan"
+  },
+  "side": {
+    "tls": {
+      "fan": {
+        "id": "fan",
+        "label": "Fan Translation",
+        "translator": "Community Translators, ORV-Reader",
+        "description": "",
+        "default": false,
+        "chapters": 5,
+        "first": "1",
+        "last": "5",
+        "epub": "side-fan",
+        "words": 37820
+      }
+    },
+    "defaultTl": "fan"
+  }
+}

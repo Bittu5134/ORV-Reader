@@ -1,0 +1,314 @@
+@import "tailwindcss";
+@import "littlefoot/dist/littlefoot.css";
+@plugin "@tailwindcss/typography";
+/* No daisyUI built-in themes: the reader offers the 13 themes of the old ORV reader,
+   defined below with plain CSS variables. Adding a theme here AND to THEMES in
+   src/lib/reader/themes.ts is required for it to appear. */
+@plugin "daisyui" {
+  themes: false;
+}
+
+/* Shared by every theme: accents taken from the old reader's rich-text styles */
+:root,
+[data-theme] {
+  --color-primary-content: #ffffff;
+  --color-secondary: #804fe0;
+  --color-secondary-content: #ffffff;
+  --color-accent: #0f7e2a;
+  --color-accent-content: #ffffff;
+  --color-info: #1f6feb;
+  --color-info-content: #ffffff;
+  --color-success: #0f7e2a;
+  --color-success-content: #ffffff;
+  --color-warning: #ffa200;
+  --color-warning-content: #1a1a1a;
+  --color-error: #e91e2b;
+  --color-error-content: #ffffff;
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-base-100: #14151b;
+  --color-base-200: #1f2129;
+  --color-base-300: #18191f;
+  --color-base-content: #b6bccc;
+  --orv-text-secondary: #c6cee2;
+  --color-primary: #2676d8;
+  --color-neutral: #18191f;
+  --color-neutral-content: #b6bccc;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-base-100: #ffffff;
+  --color-base-200: #f0f0f0;
+  --color-base-300: #d0d0d0;
+  --color-base-content: #000000;
+  --orv-text-secondary: #333333;
+  --color-primary: #255ab6;
+  --color-neutral: #333333;
+  --color-neutral-content: #ffffff;
+}
+
+[data-theme="sepia"] {
+  color-scheme: light;
+  --color-base-100: #cab793;
+  --color-base-200: #f5deb3;
+  --color-base-300: #ac9b7c;
+  --color-base-content: #000000;
+  --orv-text-secondary: #000000;
+  --color-primary: #255ab6;
+  --color-neutral: #000000;
+  --color-neutral-content: #cab793;
+}
+
+[data-theme="pastel"] {
+  color-scheme: light;
+  --color-base-100: #f9f5f6;
+  --color-base-200: #f0e6ef;
+  --color-base-300: #e3c2d9;
+  --color-base-content: #4a3b4c;
+  --orv-text-secondary: #635066;
+  --color-primary: #255ab6;
+  --color-neutral: #635066;
+  --color-neutral-content: #f9f5f6;
+}
+
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --color-base-100: #000000;
+  --color-base-200: #000000;
+  --color-base-300: #0e0e18;
+  --color-base-content: #c0c8d0;
+  --orv-text-secondary: #a8b0b8;
+  --color-primary: #2676d8;
+  --color-neutral: #0e0e18;
+  --color-neutral-content: #c0c8d0;
+}
+
+[data-theme="forest"] {
+  color-scheme: light;
+  --color-base-100: #e8f5e9;
+  --color-base-200: #c8e6c9;
+  --color-base-300: #a5d6a7;
+  --color-base-content: #2e7d32;
+  --orv-text-secondary: #388e3c;
+  --color-primary: #255ab6;
+  --color-neutral: #388e3c;
+  --color-neutral-content: #e8f5e9;
+}
+
+[data-theme="paper"] {
+  color-scheme: light;
+  --color-base-100: #f8f5f0;
+  --color-base-200: #f5f0e8;
+  --color-base-300: #e8e0d8;
+  --color-base-content: #333333;
+  --orv-text-secondary: #444444;
+  --color-primary: #255ab6;
+  --color-neutral: #444444;
+  --color-neutral-content: #f8f5f0;
+}
+
+[data-theme="lavender"] {
+  color-scheme: light;
+  --color-base-100: #f3efff;
+  --color-base-200: #ede7f6;
+  --color-base-300: #ded5e8;
+  --color-base-content: #4527a0;
+  --orv-text-secondary: #512da8;
+  --color-primary: #255ab6;
+  --color-neutral: #512da8;
+  --color-neutral-content: #f3efff;
+}
+
+[data-theme="dark-sepia"] {
+  color-scheme: dark;
+  --color-base-100: #2a241e;
+  --color-base-200: #322c26;
+  --color-base-300: #2e2822;
+  --color-base-content: #d2c8bc;
+  --orv-text-secondary: #c0b6aa;
+  --color-primary: #2676d8;
+  --color-neutral: #2e2822;
+  --color-neutral-content: #d2c8bc;
+}
+
+[data-theme="dark-pastel"] {
+  color-scheme: dark;
+  --color-base-100: #1e1b1e;
+  --color-base-200: #28252a;
+  --color-base-300: #252227;
+  --color-base-content: #d1c2d3;
+  --orv-text-secondary: #b9a9bc;
+  --color-primary: #2676d8;
+  --color-neutral: #252227;
+  --color-neutral-content: #d1c2d3;
+}
+
+[data-theme="dark-forest"] {
+  color-scheme: dark;
+  --color-base-100: #121813;
+  --color-base-200: #1a221b;
+  --color-base-300: #171f18;
+  --color-base-content: #b8d2b9;
+  --orv-text-secondary: #a6c0a7;
+  --color-primary: #2676d8;
+  --color-neutral: #171f18;
+  --color-neutral-content: #b8d2b9;
+}
+
+[data-theme="dark-paper"] {
+  color-scheme: dark;
+  --color-base-100: #1c1b1a;
+  --color-base-200: #242322;
+  --color-base-300: #222120;
+  --color-base-content: #d4d3d2;
+  --orv-text-secondary: #c2c1c0;
+  --color-primary: #2676d8;
+  --color-neutral: #222120;
+  --color-neutral-content: #d4d3d2;
+}
+
+[data-theme="dark-lavender"] {
+  color-scheme: dark;
+  --color-base-100: #1c1920;
+  --color-base-200: #24202a;
+  --color-base-300: #221e26;
+  --color-base-content: #d2c9e0;
+  --orv-text-secondary: #c0b7d0;
+  --color-primary: #2676d8;
+  --color-neutral: #221e26;
+  --color-neutral-content: #d2c9e0;
+}
+
+/* Website pages (not the reader): light text over the starry background */
+.site-ui {
+  display: contents;
+  --color-base-content: #e8ecf5;
+  color: var(--color-base-content);
+}
+
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- EB Garamond --- */
+@font-face {
+  font-family: "EB Garamond";
+  src:
+    local("EB Garamond Regular"),
+    local("EBGaramond-Regular"),
+    local("EB Garamond"),
+    url("./lib/fonts/EBGaramond-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("./lib/fonts/EBGaramond-Italic-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Crimson Pro --- */
+@font-face {
+  font-family: "Crimson Pro";
+  src:
+    local("Crimson Pro"),
+    local("CrimsonPro-Regular"),
+    url("./lib/fonts/CrimsonPro-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("./lib/fonts/CrimsonPro-Italic-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Alegreya --- */
+@font-face {
+  font-family: "Alegreya";
+  src:
+    local("Alegreya"),
+    local("Alegreya-Regular"),
+    url("./lib/fonts/Alegreya-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya";
+  src: url("./lib/fonts/Alegreya-Italic-Variable.woff2")
+    format("woff2-variations");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Bookerly --- */
+
+/* Regular (Weight 400) */
+@font-face {
+  font-family: "Bookerly";
+  src:
+    local("Bookerly"),
+    local("Bookerly Regular"),
+    url("./lib/fonts/Bookerly.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic (Weight 400) */
+@font-face {
+  font-family: "Bookerly";
+  src:
+    local("Bookerly Italic"),
+    url("./lib/fonts/Bookerly-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold (Weight 700) */
+@font-face {
+  font-family: "Bookerly";
+  src:
+    local("Bookerly Bold"),
+    url("./lib/fonts/Bookerly-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold Italic (Weight 700) */
+@font-face {
+  font-family: "Bookerly";
+  src:
+    local("Bookerly Bold Italic"),
+    url("./lib/fonts/Bookerly-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

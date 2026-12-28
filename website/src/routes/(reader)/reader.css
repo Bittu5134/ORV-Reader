@@ -1,0 +1,581 @@
+/* Chapter reader: the look of the old orv.pages.dev reader on the LOTM-Reader engine. */
+
+.chapter-content {
+  --line-space: calc(var(--chapter-lh) * 1em);
+  --paragraph-space: calc(var(--line-space) * 0.8);
+  --default-font: var(--chapter-font);
+  color: var(--color-base-content);
+}
+
+.chapter-content p {
+  margin-top: var(--paragraph-space);
+  margin-bottom: 0;
+}
+
+.chapter-content h1 {
+  text-align: center;
+  color: var(--orv-text-secondary);
+  font-size: clamp(1.5rem, 5vw, 2.6rem);
+  line-height: 1.2;
+  font-weight: bold;
+  margin: 1rem 0 0.25rem;
+  text-indent: 0;
+}
+
+.chapter-content h2,
+.chapter-content h3 {
+  text-align: center;
+  color: var(--orv-text-secondary);
+  font-weight: bold;
+  margin: 1.5em 0 0.5em;
+}
+
+.chapter-content .orv_wordcount {
+  text-align: center;
+  text-indent: 0;
+  color: var(--orv-text-secondary);
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  opacity: 0.65;
+  margin: 0.25rem 0 1.5rem;
+}
+
+.chapter-content.hide-wordcount .orv_wordcount {
+  display: none;
+}
+
+.chapter-content strong {
+  color: inherit;
+}
+
+.chapter-content a {
+  color: var(--color-primary);
+}
+
+.chapter-content img {
+  border-radius: 0.5em;
+  max-height: 90vh;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  margin: auto;
+}
+
+.chapter-content figure {
+  margin: var(--paragraph-space) auto 0;
+  text-align: center;
+}
+
+/* Part covers open the first chapter of a part */
+.chapter-content > figure:first-child img {
+  max-height: min(90vh, 130vw);
+}
+
+.chapter-content figcaption {
+  font-size: medium;
+  margin-top: 0.5em;
+  text-align: center;
+  opacity: 0.85;
+}
+
+.chapter-content figure:has(.hidden-caption) figcaption {
+  display: none;
+}
+
+.chapter-content hr {
+  border: none;
+  border-top: 0.1em solid currentColor;
+  opacity: 0.6;
+  height: 0;
+  margin: var(--line-space) 0 0;
+}
+
+/* --- ORV blocks (scripts/assets/orv.lua) ---
+   The old reader's rich-text styles. Each block type has a style picked in the
+   reader settings; it is set as data-rt-<block>="themeN" on <html>
+   (src/lib/reader/settings.ts, applied before first paint by src/app.html). */
+
+.chapter-content .orv_system p,
+.chapter-content .orv_window p,
+.chapter-content .orv_constellation p,
+.chapter-content .orv_outergod p,
+.chapter-content .orv_quote p,
+.chapter-content .orv_notice p,
+.chapter-content .orv_box p {
+  margin: 0;
+  text-indent: 0;
+}
+
+.chapter-content .orv_window > p + p,
+.chapter-content .orv_box > p + p,
+.chapter-content .orv_window > div + p,
+.chapter-content .orv_window > p + div {
+  margin-top: 0.3em;
+}
+
+.chapter-content .orv_window_title p {
+  margin: 0;
+}
+
+/* this is for the system messages */
+/* default features */
+.orv_system {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: min(600px, 85%);
+}
+
+.orv_window {
+    margin-left: auto;
+    margin-right: auto;
+    width: min(400px, 90%);
+}
+
+.orv_window .orv_window_title {
+    font-size: 1.5em;
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+[data-rt-system="theme1"] .orv_system {
+    margin-left: 0.8em;
+    place-self: unset;
+    text-align: left;
+    width: 100%;
+    font-family: var(--default-font);
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-window="theme1"] .orv_window {
+    margin-left: 0.8em;
+    width: 100%;
+    margin-top: var(--line-space);
+    padding: unset;
+    place-self: unset;
+    text-align: left;
+    margin-top: var(--paragraph-space);
+    font-family: var(--default-font);
+}
+
+[data-rt-window="theme1"] .orv_window .orv_window_title {
+    font-size: 1em;
+    font-weight: normal;
+    text-align: left;
+}
+
+[data-rt-window="theme1"] .orv_window::before {
+    content: "+";
+}
+
+[data-rt-window="theme1"] .orv_window::after {
+    content: "+";
+}
+
+[data-rt-system="theme2"] .orv_system p {
+    place-self: center;
+}
+
+[data-rt-window="theme2"] .orv_window .orv_window_title {
+    text-align: center;
+    font-size: 1.5em;
+}
+
+[data-rt-window="theme2"] .orv_window {
+    place-self: center;
+
+}
+
+[data-rt-system="theme2"] .orv_system,
+[data-rt-window="theme2"] .orv_window {
+    margin-top: var(--paragraph-space);
+    padding: 0.75em 1.5em;
+    position: relative;
+
+}
+
+[data-rt-system="theme2"] .orv_system:after,
+[data-rt-system="theme2"] .orv_system:before,
+[data-rt-window="theme2"] .orv_window::after,
+[data-rt-window="theme2"] .orv_window::before {
+    border: .2em solid var(--color-base-content);
+    border-radius: 0.25em;
+    bottom: 0;
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 1em;
+}
+
+[data-rt-system="theme2"] .orv_system:after,
+[data-rt-window="theme2"] .orv_window:after {
+    border-left: none;
+    right: 1em;
+}
+
+[data-rt-system="theme2"] .orv_system:before,
+[data-rt-window="theme2"] .orv_window:before {
+    border-right: none;
+    left: 1em;
+}
+
+[data-rt-window="theme3"] .orv_window,
+[data-rt-system="theme3"] .orv_system {
+    position: relative;
+    width: min(400px, 90%);
+    padding: 20px;
+    background: linear-gradient(135deg, #2676d8, #255ab6);
+    border-radius: 10px;
+    border: 2px solid #000;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    color: white;
+    text-align: left;
+    place-self: center;
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-system="theme3"] .orv_system {
+    width: 90%;
+    text-align: center;
+}
+
+[data-rt-window="theme3"] .orv_window::before,
+[data-rt-window="theme3"] .orv_window::after,
+[data-rt-system="theme3"] .orv_system::before,
+[data-rt-system="theme3"] .orv_system::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border: 2px solid white;
+    border-radius: 8px;
+    pointer-events: none;
+}
+
+[data-rt-window="theme3"] .orv_window::after,
+[data-rt-system="theme3"] .orv_system::after {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    border-color: #ddd;
+}
+
+[data-rt-window="theme3"] .orv_window .orv_window_title {
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.264);
+    border-radius: 0.2em;
+    padding: 0.3em 0.1em;
+    margin-top: 0;
+    font-size: 1.3em;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+[data-rt-window="theme3"] .orv_window .orv_window_title::after {
+    content: '';
+    position: relative;
+    top: 0.2em;
+    left: -2em;
+    display: block;
+    width: 120%;
+    height: 100%;
+    border-bottom: 0.2em solid #ddd;
+
+}
+
+[data-rt-system="theme4"] .orv_system,
+[data-rt-window="theme4"] .orv_window {
+    margin-top: var(--paragraph-space);
+    border: 0.05em solid var(--color-base-content);
+}
+
+[data-rt-system="theme4"] .orv_system p,
+[data-rt-window="theme4"] .orv_window p {
+    padding: 0.6em;
+}
+
+[data-rt-system="theme5"] .orv_system,
+[data-rt-window="theme5"] .orv_window {
+    margin-top: var(--line-space);
+    margin-left: 0.8em;
+    text-align: left;
+    padding: 0.8em 0.25em;
+    border-left: 3px solid #1f6feb;
+    border-radius: 0.3em;
+    width: clamp(90%, fit-content, 400px);
+}
+
+[data-rt-window="theme5"] .orv_window {
+    border-left: 3px solid #804fe0;
+}
+
+[data-rt-system="theme5"] .orv_system p,
+[data-rt-window="theme5"] .orv_window p {
+    padding-left: 0.5em;
+}
+
+[data-rt-window="theme5"] .orv_window .orv_window_title {
+    text-align: left;
+    font-size: 1em;
+}
+
+/* this is for constillation text */
+
+[data-rt-constellation="theme1"] .orv_constellation {
+    margin-left: 0.8em;
+    place-self: unset;
+    text-align: left;
+    width: 100%;
+    font-family: var(--default-font);
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-constellation="theme2"] .orv_constellation p {
+    place-self: center;
+    text-align: center;
+}
+
+[data-rt-constellation="theme2"] .orv_constellation {
+    margin-top: var(--paragraph-space);
+    padding: 0.75em 1.5em;
+    position: relative;
+}
+
+[data-rt-constellation="theme2"] .orv_constellation:after,
+[data-rt-constellation="theme2"] .orv_constellation:before {
+    border: .2em solid var(--color-base-content);
+    border-radius: 0.25em;
+    bottom: 0;
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 1em;
+}
+
+[data-rt-constellation="theme2"] .orv_constellation:after {
+    border-left: none;
+    right: 1em;
+}
+
+[data-rt-constellation="theme2"] .orv_constellation:before {
+    border-right: none;
+    left: 1em;
+}
+
+[data-rt-constellation="theme3"] .orv_constellation {
+    margin-top: var(--line-space);
+    margin-left: 0.8em;
+    border-radius: 0.3em;
+    text-align: left;
+    padding: 0.5em 0.25em;
+    border-left: 3px solid #0f7e2a;
+    width: clamp(90%, fit-content, 400px);
+}
+
+[data-rt-constellation="theme3"] .orv_constellation p {
+    padding-left: 0.5em;
+}
+
+/* this is for quotes */
+
+[data-rt-quote="theme1"] .orv_quote {
+    margin-left: 0.8em;
+    place-self: unset;
+    text-align: left;
+    width: 100%;
+    font-family: var(--default-font);
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-quote="theme2"] div.orv_quote {
+    position: relative;
+    border: none;
+    margin-top: var(--paragraph-space);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+[data-rt-quote="theme2"] div.orv_quote p {
+    padding: 0.4em;
+}
+
+[data-rt-quote="theme2"] div.orv_quote::before,
+[data-rt-quote="theme2"] div.orv_quote::after {
+    position: absolute;
+    content: "";
+    width: 2em;
+    height: 1em;
+}
+
+[data-rt-quote="theme2"] div.orv_quote::before {
+    left: 0;
+    top: 0;
+    border-left: 0.1em solid var(--color-base-content);
+    border-top: 0.1em solid var(--color-base-content);
+}
+
+[data-rt-quote="theme2"] div.orv_quote::after {
+    right: 0;
+    bottom: 0;
+    border-right: 0.1em solid var(--color-base-content);
+    border-bottom: 0.1em solid var(--color-base-content);
+}
+
+[data-rt-quote="theme3"] .orv_quote {
+    margin-top: var(--line-space);
+    margin-left: 0.8em;
+    border-radius: 0.3em;
+    text-align: left;
+    padding: 0.5em 0.25em;
+    border-left: 3px solid #ffa200;
+    width: clamp(90%, fit-content, 400px);
+}
+
+[data-rt-quote="theme3"] .orv_quote p {
+    padding-left: 0.5em;
+}
+
+/* this is for outergod text */
+
+[data-rt-outergod="theme1"] .orv_outergod {
+    margin-left: 0.8em;
+    place-self: unset;
+    text-align: left;
+    width: 100%;
+    font-family: var(--default-font);
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-outergod="theme2"] .orv_outergod {
+    margin-top: var(--paragraph-space);
+    margin-left: auto;
+    margin-right: auto;
+    width: min(400px, 90%);
+    background-color: var(--orv-text-secondary);
+}
+
+[data-rt-outergod="theme2"] .orv_outergod p {
+    padding: 0.5em 1em;
+    border-radius: 15px;
+    background-color: var(--color-base-200);
+    width: 95%;
+    height: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+[data-rt-outergod="theme3"] .orv_outergod {
+    margin-top: var(--line-space);
+    margin-left: 0.8em;
+    border-radius: 0.3em;
+    text-align: left;
+    padding: 0.5em 0.25em;
+    border-left: 3px solid #e91e2b;
+    width: clamp(90%, fit-content, 400px);
+}
+
+[data-rt-outergod="theme3"] .orv_outergod p {
+    padding-left: 0.5em;
+}
+
+/* this is for notice */
+
+.orv_notice p {
+    font-size: smaller;
+    font-style: italic;
+}
+
+[data-rt-notice="theme1"] .orv_notice {
+    margin-left: 0.8em;
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-notice="theme1"] .orv_notice p::before {
+    content: "(Note: ";
+}
+
+[data-rt-notice="theme1"] .orv_notice p::after {
+    content: ")";
+}
+
+[data-rt-notice="theme2"] .orv_notice {
+    margin-left: 0.8em;
+    margin-top: var(--paragraph-space);
+}
+
+[data-rt-notice="theme2"] .orv_notice p::before {
+    color: #003a92;
+    filter: brightness(200%);
+    font-weight: bold;
+    content: "ⓘ Note: ";
+}
+
+[data-rt-notice="theme2"] .orv_notice p {
+    filter: brightness(80%);
+}
+
+[data-rt-notice="theme3"] .orv_notice {
+    margin-top: var(--line-space);
+    filter: brightness(80%);
+    margin-left: 0.8em;
+    border-radius: 0.3em;
+    text-align: left;
+    padding: 0.5em 0.25em;
+    border-left: 3px solid #e91eb3;
+    width: clamp(90%, fit-content, 400px);
+}
+
+[data-rt-notice="theme3"] .orv_notice p::before {
+    color: #003a92;
+    filter: brightness(200%);
+    font-weight: bold;
+    content: "ⓘ Note: ";
+}
+
+[data-rt-notice="theme3"] .orv_notice p {
+    padding-left: 0.5em;
+}
+
+/* This is for Orv Generic Box */
+
+[data-rt-box="theme1"] .orv_box {
+    margin-top: var(--paragraph-space);
+    /* border: var(--orv-text-secondary) solid 0.1em; */
+}
+
+[data-rt-box="theme1"] .orv_box p {
+    margin-top: 0.4em;
+    margin-bottom: 0.4em;
+}
+
+[data-rt-box="theme1"] .orv_box::before {
+    content: "++";
+    margin-left: 0.8em;
+}
+
+[data-rt-box="theme1"] .orv_box::after {
+    content: "++";
+    margin-left: 0.8em;
+}
+
+[data-rt-box="theme2"] .orv_box {
+    margin-top: var(--paragraph-space);
+    border: var(--orv-text-secondary) solid 0.1em;
+}
+
+[data-rt-box="theme2"] .orv_box p {
+    margin-top: 0.4em;
+    margin-bottom: 0.4em;
+}
+
+@media print {
+  nav,
+  #comments,
+  .reader-chrome {
+    display: none !important;
+  }
+}
