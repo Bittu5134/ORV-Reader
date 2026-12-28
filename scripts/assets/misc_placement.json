@@ -1,0 +1,21 @@
+{
+ "_about": "Placement for images/misc (web-only art, not in the EPUB). volume = part number (null = unplaced, shown with the last part as a spoiler). chapter = chapter number (0 = part-level only).",
+ "images": {
+  "0375_you_fool_you_must_be_kim_dokja_2.jpg": {
+   "volume": 4,
+   "chapter": 375
+  },
+  "0375_you_fool_you_must_be_kim_dokja_3.jpg": {
+   "volume": 4,
+   "chapter": 375
+  },
+  "0519_by_the_way_ahjussi_you_think_santa.jpg": {
+   "volume": 5,
+   "chapter": 519
+  },
+  "han_sooyoung_fanart_1.jpg": {
+   "volume": null,
+   "chapter": 0
+  }
+ }
+}

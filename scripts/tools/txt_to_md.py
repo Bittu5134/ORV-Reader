@@ -43,8 +43,13 @@ BOOKS = {
 ORV_PARTS = [(1, 0, 35), (2, 36, 53), (3, 54, 70), (4, 71, 92), (5, 93, 10_000)]
 CONT_PARTS = [(6, 553, 794), (7, 795, 100_000)]
 
-ALLOWED_TAGS = r"(?:br|a|img|i|b|u|s|em|strong|span|sup|sub|small|ruby|rt|rp)"
-ALLOWED_TAG_RX = re.compile(rf"</?{ALLOWED_TAGS}(?:\s[^<>]*)?/?>", re.IGNORECASE)
+# Inline HTML kept as HTML: lowercase tags only, bare (<i>, </i>, <br/>) or, for the tags that
+# need them, with name="value" attributes. Anything else, like <Sub Scenario: Election>, is text.
+ALLOWED_TAGS = r"(?:br|i|b|u|s|em|strong|sup|sub|small|ruby|rt|rp|span)"
+ATTR_TAGS = r"(?:a|img|span)"
+ALLOWED_TAG_RX = re.compile(
+    rf"</?{ALLOWED_TAGS}\s*/?>|</{ATTR_TAGS}>|<{ATTR_TAGS}(?:\s+[a-z-]+=(?:\"[^\"]*\"|'[^']*'))+\s*/?>"
+)
 MARKERS = {"<!>": "!>", "<@>": "@>", "<#>": "#>", "<&>": "&>", "<?>": "?>"}
 
 

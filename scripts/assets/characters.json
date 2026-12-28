@@ -1,0 +1,640 @@
+{
+ "_about": "Characters for the gallery's Characters filter. build_gallery.py tags an image with a character when one of the aliases appears as whole words in the image's file name or its own caption (not a bare chapter title), or its name or a title is listed in the image's visual.characters. Aliases are lowercase; punctuation and underscores count as spaces. Add a 'characters' list to an image's 'art' block in images/image_context.json to tag by hand; use 'no_characters' there to block a wrong automatic match. titles: epithets, matched only against the character names in images/image_context.json visual descriptions.",
+ "orv": {
+  "kim_dokja": {
+   "name": "Kim Dokja",
+   "aliases": [
+    "kim dokja",
+    "dokja",
+    "dokja ssi"
+   ],
+   "titles": [
+    "Demon King of Salvation",
+    "Oldest Dream"
+   ]
+  },
+  "yoo_joonghyuk": {
+   "name": "Yoo Joonghyuk",
+   "aliases": [
+    "yoo joonghyuk",
+    "joonghyuk",
+    "supreme king"
+   ],
+   "titles": [
+    "Supreme King"
+   ]
+  },
+  "han_sooyoung": {
+   "name": "Han Sooyoung",
+   "aliases": [
+    "han sooyoung",
+    "sooyoung"
+   ]
+  },
+  "yoo_sangah": {
+   "name": "Yoo Sangah",
+   "aliases": [
+    "yoo sangah",
+    "sangah"
+   ]
+  },
+  "jung_heewon": {
+   "name": "Jung Heewon",
+   "aliases": [
+    "jung heewon",
+    "heewon",
+    "heewon ah"
+   ]
+  },
+  "lee_hyunsung": {
+   "name": "Lee Hyunsung",
+   "aliases": [
+    "lee hyunsung",
+    "hyunsung",
+    "lee hyusung"
+   ]
+  },
+  "shin_yoosung": {
+   "name": "Shin Yoosung",
+   "aliases": [
+    "shin yoosung",
+    "yoosung"
+   ]
+  },
+  "lee_gilyoung": {
+   "name": "Lee Gilyoung",
+   "aliases": [
+    "lee gilyoung",
+    "gilyoung"
+   ]
+  },
+  "lee_jihye": {
+   "name": "Lee Jihye",
+   "aliases": [
+    "lee jihye",
+    "jihye"
+   ]
+  },
+  "gong_pildu": {
+   "name": "Gong Pildu",
+   "aliases": [
+    "gong pildu",
+    "pildu"
+   ]
+  },
+  "lee_sookyung": {
+   "name": "Lee Sookyung",
+   "aliases": [
+    "lee sookyung",
+    "sookyung"
+   ]
+  },
+  "jang_hayoung": {
+   "name": "Jang Hayoung",
+   "aliases": [
+    "jang hayoung",
+    "hayoung"
+   ]
+  },
+  "kim_namwoon": {
+   "name": "Kim Namwoon",
+   "aliases": [
+    "kim namwoon",
+    "namwoon"
+   ]
+  },
+  "yoo_mia": {
+   "name": "Yoo Mia",
+   "aliases": [
+    "yoo mia",
+    "mia"
+   ]
+  },
+  "lee_seolhwa": {
+   "name": "Lee Seolhwa",
+   "aliases": [
+    "lee seolhwa",
+    "seolhwa"
+   ]
+  },
+  "han_myungoh": {
+   "name": "Han Myungoh",
+   "aliases": [
+    "han myungoh",
+    "myungoh"
+   ]
+  },
+  "biyoo": {
+   "name": "Biyoo",
+   "aliases": [
+    "biyoo",
+    "bihyung"
+   ]
+  },
+  "uriel": {
+   "name": "Uriel",
+   "aliases": [
+    "uriel"
+   ],
+   "titles": [
+    "Demon-like Judge of Fire"
+   ]
+  },
+  "kyrgios_rodgraim": {
+   "name": "Kyrgios Rodgraim",
+   "aliases": [
+    "kyrgios rodgraim",
+    "kyrgios"
+   ]
+  },
+  "nirvana": {
+   "name": "Nirvana",
+   "aliases": [
+    "nirvana"
+   ]
+  },
+  "anna_croft": {
+   "name": "Anna Croft",
+   "aliases": [
+    "anna croft"
+   ]
+  },
+  "great_sage_heaven_s_equal": {
+   "name": "Great Sage, Heaven's Equal",
+   "aliases": [
+    "great sage, heaven's equal",
+    "great sage",
+    "sun wukong"
+   ]
+  },
+  "secretive_plotter": {
+   "name": "Secretive Plotter",
+   "aliases": [
+    "secretive plotter",
+    "plotter"
+   ]
+  },
+  "persephone": {
+   "name": "Persephone",
+   "aliases": [
+    "persephone"
+   ]
+  },
+  "hades": {
+   "name": "Hades",
+   "aliases": [
+    "hades"
+   ]
+  },
+  "metatron": {
+   "name": "Metatron",
+   "aliases": [
+    "metatron"
+   ]
+  },
+  "dokkaebi_king": {
+   "name": "Dokkaebi King",
+   "aliases": [
+    "dokkaebi king"
+   ]
+  }
+ },
+ "cont": {
+  "kim_dokja": {
+   "name": "Kim Dokja",
+   "aliases": [
+    "kim dokja",
+    "dokja",
+    "dokja ssi"
+   ],
+   "titles": [
+    "Demon King of Salvation",
+    "Oldest Dream"
+   ]
+  },
+  "yoo_joonghyuk": {
+   "name": "Yoo Joonghyuk",
+   "aliases": [
+    "yoo joonghyuk",
+    "joonghyuk",
+    "supreme king"
+   ],
+   "titles": [
+    "Supreme King"
+   ]
+  },
+  "han_sooyoung": {
+   "name": "Han Sooyoung",
+   "aliases": [
+    "han sooyoung",
+    "sooyoung"
+   ]
+  },
+  "yoo_sangah": {
+   "name": "Yoo Sangah",
+   "aliases": [
+    "yoo sangah",
+    "sangah"
+   ]
+  },
+  "jung_heewon": {
+   "name": "Jung Heewon",
+   "aliases": [
+    "jung heewon",
+    "heewon",
+    "heewon ah"
+   ]
+  },
+  "lee_hyunsung": {
+   "name": "Lee Hyunsung",
+   "aliases": [
+    "lee hyunsung",
+    "hyunsung",
+    "lee hyusung"
+   ]
+  },
+  "shin_yoosung": {
+   "name": "Shin Yoosung",
+   "aliases": [
+    "shin yoosung",
+    "yoosung"
+   ]
+  },
+  "lee_gilyoung": {
+   "name": "Lee Gilyoung",
+   "aliases": [
+    "lee gilyoung",
+    "gilyoung"
+   ]
+  },
+  "lee_jihye": {
+   "name": "Lee Jihye",
+   "aliases": [
+    "lee jihye",
+    "jihye"
+   ]
+  },
+  "gong_pildu": {
+   "name": "Gong Pildu",
+   "aliases": [
+    "gong pildu",
+    "pildu"
+   ]
+  },
+  "lee_sookyung": {
+   "name": "Lee Sookyung",
+   "aliases": [
+    "lee sookyung",
+    "sookyung"
+   ]
+  },
+  "jang_hayoung": {
+   "name": "Jang Hayoung",
+   "aliases": [
+    "jang hayoung",
+    "hayoung"
+   ]
+  },
+  "kim_namwoon": {
+   "name": "Kim Namwoon",
+   "aliases": [
+    "kim namwoon",
+    "namwoon"
+   ]
+  },
+  "yoo_mia": {
+   "name": "Yoo Mia",
+   "aliases": [
+    "yoo mia",
+    "mia"
+   ]
+  },
+  "lee_seolhwa": {
+   "name": "Lee Seolhwa",
+   "aliases": [
+    "lee seolhwa",
+    "seolhwa"
+   ]
+  },
+  "han_myungoh": {
+   "name": "Han Myungoh",
+   "aliases": [
+    "han myungoh",
+    "myungoh"
+   ]
+  },
+  "biyoo": {
+   "name": "Biyoo",
+   "aliases": [
+    "biyoo",
+    "bihyung"
+   ]
+  },
+  "uriel": {
+   "name": "Uriel",
+   "aliases": [
+    "uriel"
+   ],
+   "titles": [
+    "Demon-like Judge of Fire"
+   ]
+  },
+  "kyrgios_rodgraim": {
+   "name": "Kyrgios Rodgraim",
+   "aliases": [
+    "kyrgios rodgraim",
+    "kyrgios"
+   ]
+  },
+  "nirvana": {
+   "name": "Nirvana",
+   "aliases": [
+    "nirvana"
+   ]
+  },
+  "anna_croft": {
+   "name": "Anna Croft",
+   "aliases": [
+    "anna croft"
+   ]
+  },
+  "great_sage_heaven_s_equal": {
+   "name": "Great Sage, Heaven's Equal",
+   "aliases": [
+    "great sage, heaven's equal",
+    "great sage",
+    "sun wukong"
+   ]
+  },
+  "secretive_plotter": {
+   "name": "Secretive Plotter",
+   "aliases": [
+    "secretive plotter",
+    "plotter"
+   ]
+  },
+  "persephone": {
+   "name": "Persephone",
+   "aliases": [
+    "persephone"
+   ]
+  },
+  "hades": {
+   "name": "Hades",
+   "aliases": [
+    "hades"
+   ]
+  },
+  "metatron": {
+   "name": "Metatron",
+   "aliases": [
+    "metatron"
+   ]
+  },
+  "dokkaebi_king": {
+   "name": "Dokkaebi King",
+   "aliases": [
+    "dokkaebi king"
+   ]
+  },
+  "jaehwan": {
+   "name": "Jaehwan",
+   "aliases": [
+    "jaehwan",
+    "jeahwan",
+    "monarch slayer"
+   ],
+   "titles": [
+    "Monarch Slayer"
+   ]
+  },
+  "chunghuh": {
+   "name": "Chunghuh",
+   "aliases": [
+    "chunghuh",
+    "god of despair"
+   ]
+  },
+  "karlton": {
+   "name": "Karlton",
+   "aliases": [
+    "karlton",
+    "silver binding"
+   ]
+  },
+  "ryunard": {
+   "name": "Ryunard",
+   "aliases": [
+    "ryunard",
+    "naked saint"
+   ]
+  },
+  "heo_poong": {
+   "name": "Heo Poong",
+   "aliases": [
+    "heo poong",
+    "manri shintong",
+    "murim dumpling"
+   ]
+  }
+ },
+ "side": {
+  "kim_dokja": {
+   "name": "Kim Dokja",
+   "aliases": [
+    "kim dokja",
+    "dokja",
+    "dokja ssi"
+   ],
+   "titles": [
+    "Demon King of Salvation",
+    "Oldest Dream"
+   ]
+  },
+  "yoo_joonghyuk": {
+   "name": "Yoo Joonghyuk",
+   "aliases": [
+    "yoo joonghyuk",
+    "joonghyuk",
+    "supreme king"
+   ],
+   "titles": [
+    "Supreme King"
+   ]
+  },
+  "han_sooyoung": {
+   "name": "Han Sooyoung",
+   "aliases": [
+    "han sooyoung",
+    "sooyoung"
+   ]
+  },
+  "yoo_sangah": {
+   "name": "Yoo Sangah",
+   "aliases": [
+    "yoo sangah",
+    "sangah"
+   ]
+  },
+  "jung_heewon": {
+   "name": "Jung Heewon",
+   "aliases": [
+    "jung heewon",
+    "heewon",
+    "heewon ah"
+   ]
+  },
+  "lee_hyunsung": {
+   "name": "Lee Hyunsung",
+   "aliases": [
+    "lee hyunsung",
+    "hyunsung",
+    "lee hyusung"
+   ]
+  },
+  "shin_yoosung": {
+   "name": "Shin Yoosung",
+   "aliases": [
+    "shin yoosung",
+    "yoosung"
+   ]
+  },
+  "lee_gilyoung": {
+   "name": "Lee Gilyoung",
+   "aliases": [
+    "lee gilyoung",
+    "gilyoung"
+   ]
+  },
+  "lee_jihye": {
+   "name": "Lee Jihye",
+   "aliases": [
+    "lee jihye",
+    "jihye"
+   ]
+  },
+  "gong_pildu": {
+   "name": "Gong Pildu",
+   "aliases": [
+    "gong pildu",
+    "pildu"
+   ]
+  },
+  "lee_sookyung": {
+   "name": "Lee Sookyung",
+   "aliases": [
+    "lee sookyung",
+    "sookyung"
+   ]
+  },
+  "jang_hayoung": {
+   "name": "Jang Hayoung",
+   "aliases": [
+    "jang hayoung",
+    "hayoung"
+   ]
+  },
+  "kim_namwoon": {
+   "name": "Kim Namwoon",
+   "aliases": [
+    "kim namwoon",
+    "namwoon"
+   ]
+  },
+  "yoo_mia": {
+   "name": "Yoo Mia",
+   "aliases": [
+    "yoo mia",
+    "mia"
+   ]
+  },
+  "lee_seolhwa": {
+   "name": "Lee Seolhwa",
+   "aliases": [
+    "lee seolhwa",
+    "seolhwa"
+   ]
+  },
+  "han_myungoh": {
+   "name": "Han Myungoh",
+   "aliases": [
+    "han myungoh",
+    "myungoh"
+   ]
+  },
+  "biyoo": {
+   "name": "Biyoo",
+   "aliases": [
+    "biyoo",
+    "bihyung"
+   ]
+  },
+  "uriel": {
+   "name": "Uriel",
+   "aliases": [
+    "uriel"
+   ],
+   "titles": [
+    "Demon-like Judge of Fire"
+   ]
+  },
+  "kyrgios_rodgraim": {
+   "name": "Kyrgios Rodgraim",
+   "aliases": [
+    "kyrgios rodgraim",
+    "kyrgios"
+   ]
+  },
+  "nirvana": {
+   "name": "Nirvana",
+   "aliases": [
+    "nirvana"
+   ]
+  },
+  "anna_croft": {
+   "name": "Anna Croft",
+   "aliases": [
+    "anna croft"
+   ]
+  },
+  "great_sage_heaven_s_equal": {
+   "name": "Great Sage, Heaven's Equal",
+   "aliases": [
+    "great sage, heaven's equal",
+    "great sage",
+    "sun wukong"
+   ]
+  },
+  "secretive_plotter": {
+   "name": "Secretive Plotter",
+   "aliases": [
+    "secretive plotter",
+    "plotter"
+   ]
+  },
+  "persephone": {
+   "name": "Persephone",
+   "aliases": [
+    "persephone"
+   ]
+  },
+  "hades": {
+   "name": "Hades",
+   "aliases": [
+    "hades"
+   ]
+  },
+  "metatron": {
+   "name": "Metatron",
+   "aliases": [
+    "metatron"
+   ]
+  },
+  "dokkaebi_king": {
+   "name": "Dokkaebi King",
+   "aliases": [
+    "dokkaebi king"
+   ]
+  }
+ }
+}

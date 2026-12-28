@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 
 // Config
-const TARGET_URL = 'https://orv.pages.dev/stories/orv/read/ch_8';
+const TARGET_URL = 'https://orv.pages.dev/read/orv/fan/8/';
 const DISCORD_WEBHOOK = process.env.DISCORD_WEBHOOK_URL;
 
 (async () => {

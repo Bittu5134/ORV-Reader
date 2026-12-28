@@ -3,6 +3,9 @@ import os
 import praw
 import re
 from datetime import datetime
+from pathlib import Path
+
+import frontmatter
 
 # Retrieve credentials from environment variables
 client_id = os.environ.get("REDDIT_CLIENT_ID")
@@ -11,7 +14,7 @@ user_agent = "by u/RealNPC_"
 username = "RealNPC_"
 password = os.environ.get("REDDIT_PASSWORD")
 subreddit_name = os.environ.get("SUBREDDIT")
-json_file_path = "./website/meta/cont.json"
+CHAPTERS_DIR = Path(__file__).resolve().parents[2] / "chapters" / "cont" / "mtl"
 
 def create_reddit_post(title, selftext):
     if not all([client_id, client_secret, user_agent, username, password, subreddit_name]):
@@ -90,51 +93,48 @@ def pin_reddit_post(submission):
     except Exception as e:
         print(f"An unexpected error occurred while pinning: {e}")
 
-def extract_title_from_json(json_file_path):
-    global chapter_number
+def find_latest_chapter(chapters_dir):
+    """Return the newest sequel chapter (highest numeric slug) or None.
+
+    Returns a dict with slug, chapter_number and the Reddit post title.
+    """
     try:
-        with open(json_file_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            if not data or not isinstance(data, list):
-                print("Error: Invalid JSON format.")
-                return None
+        latest_slug = None
+        latest_post = None
+        for path in chapters_dir.glob("*.md"):
+            post = frontmatter.load(path)
+            slug = str(post.get("slug", ""))
+            if slug.isdigit() and (latest_slug is None or int(slug) > int(latest_slug)):
+                latest_slug, latest_post = slug, post
 
-            highest_index_entry = max(data, key=lambda item: item.get('index', -1), default=None)
+        if latest_post is None:
+            print(f"Error: No numbered chapters found in {chapters_dir}")
+            return None
 
-            if highest_index_entry and "index" in highest_index_entry and "title" in highest_index_entry:
-                chapter_number = highest_index_entry["index"] + 1
-                full_title = highest_index_entry["title"]
+        # The displayed chapter number is the slug itself (e.g. "1069 Episode 68. ...")
+        chapter_number = int(latest_slug)
+        episode_match = re.match(r"Episode\s*(\d+)\.?\s*(.*)", str(latest_post.get("title", "")))
+        if not episode_match:
+            print("Warning: Unexpected title format in latest chapter front matter.")
+            return None
 
-                episode_match = re.match(r"(\d+)\s*Episode\s*(\d+)\s*(.*)", full_title)
-
-                if episode_match:
-                    episode_number = episode_match.group(2)
-                    remaining_title = episode_match.group(3).strip()
-                    formatted_title = f"Side Stories {chapter_number} • Episode {episode_number} ‒ {remaining_title} ‒ [Release Discussion]"
-                    return formatted_title
-                else:
-                    print("Warning: Unexpected title format in JSON.")
-                    return None
-            else:
-                print("Error: Could not find 'index' or 'title' in the JSON data.")
-                return None
-    except FileNotFoundError:
-        print(f"Error: JSON file not found at {json_file_path}")
-        return None
-    except json.JSONDecodeError:
-        print(f"Error: Could not decode JSON from {json_file_path}")
-        return None
+        episode_number = episode_match.group(1)
+        remaining_title = episode_match.group(2).strip()
+        formatted_title = f"Side Stories {chapter_number} • Episode {episode_number} ‒ {remaining_title} ‒ [Release Discussion]"
+        return {"slug": latest_slug, "chapter_number": chapter_number, "title": formatted_title}
     except Exception as e:
-        print(f"An unexpected error occurred while reading JSON: {e}")
+        print(f"An unexpected error occurred while reading chapters: {e}")
         return None
 
 if __name__ == "__main__":
-    extracted_title = extract_title_from_json(json_file_path)
+    latest = find_latest_chapter(CHAPTERS_DIR)
+    extracted_title = latest["title"] if latest else None
     current_date = datetime.now().strftime("%d-%m-%Y")
 
     if not all([client_id, client_secret, user_agent, username, password, subreddit_name]):
         print("Error: Reddit API credentials or subreddit name not fully set. Cannot proceed.")
     elif extracted_title:
+        chapter_url = f"https://orv.pages.dev/read/cont/mtl/{latest['slug']}/"
         reddit = praw.Reddit(
             client_id=client_id,
             client_secret=client_secret,
@@ -157,13 +157,13 @@ ___
 
 * [Munpia](https://link.munpia.com/n/104753)
 * [Naver](http://naver.me/5eOtt9rN)
-* [ORV-Reader](https://orv.pages.dev/stories/cont/read/ch_{chapter_number}) (edited MTL)
+* [ORV-Reader]({chapter_url}) (edited MTL)
 * [Download EPUB](https://orv.pages.dev/download) (edited MTL)
 ___
 
 All Discussions: [Github](https://github.com/Bittu5134/ORV-Reader/discussions) \\
 Previous Posts: [Reddit](https://www.reddit.com/r/OmniscientReader/search/?q=author%3Arealnpc_+title%3Adiscussion&type=posts&sort=new) \\
-Chapter Comments: [ORV-Reader](https://orv.pages.dev/stories/cont/read/ch_{chapter_number}#comments)
+Chapter Comments: [ORV-Reader]({chapter_url}#comments)
 
 ___
 

@@ -1,0 +1,246 @@
+/* Legacy EPUB 2 Stylesheet (older Kindles / Kobos - no vh, no opacity, no CSS vars) */
+
+@page {
+  margin: 8px;
+}
+
+html {
+  font-family: Georgia, serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  width: auto;
+  max-width: 92%;
+  text-indent: 0;
+  margin: 1.1em auto 0.9em auto;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #000000;
+  font-variant: small-caps;
+  page-break-after: avoid;
+  page-break-inside: avoid;
+}
+
+h1 {
+  font-size: 1.75em;
+  page-break-before: always;
+}
+
+h2 {
+  font-size: 1.45em;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+h4,
+h5,
+h6 {
+  border-bottom: none;
+  font-size: 1.05em;
+}
+
+p {
+  widows: 2;
+  orphans: 2;
+  margin: 0.8em 0;
+  line-height: 1.45;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #000000;
+  width: 35%;
+  margin: 1.8em auto;
+  page-break-inside: avoid;
+}
+
+.epub-sep {
+  text-align: center;
+  margin: 1.4em auto 0.5em auto;
+  font-size: 1.15em;
+  page-break-after: avoid;
+}
+
+.epub-footer {
+  text-align: center;
+  font-size: 0.85em;
+  margin: 0.4em auto 1.2em auto;
+  page-break-before: avoid;
+}
+
+/* Hide only the heading text — never collapse enclosing <section class="epub-invis"> (fixes #2843) */
+h1.epub-invis,
+h2.epub-invis,
+section.epub-invis > h1,
+section.epub-invis > h2 {
+  display: none;
+}
+
+.epub-page-break {
+  page-break-before: always;
+}
+
+.epub-no-break {
+  page-break-inside: avoid;
+}
+
+.epub-small {
+  font-size: 0.8em;
+}
+
+figure {
+  display: block;
+  margin: 1em auto;
+  width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+}
+
+img {
+  max-width: 100%;
+  max-height: 85%;
+  height: auto;
+  display: block;
+  margin: 0.6em auto;
+  page-break-inside: avoid;
+}
+
+figcaption {
+  font-size: 0.85em;
+  text-align: center;
+  font-style: italic;
+  margin: 0.25em auto 0.8em auto;
+  line-height: 1.25;
+  page-break-before: avoid;
+}
+
+.hidden-caption + figcaption {
+  display: none;
+}
+
+figure.gallery-plate {
+  page-break-before: always;
+  page-break-inside: avoid;
+}
+
+img.plate-cutout {
+  background-color: #ffffff;
+  padding: 4px;
+}
+
+.vol-cover-wrap {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  page-break-before: always;
+  page-break-after: always;
+}
+
+/* --- ORV blocks (made by scripts/assets/orv.lua, see contributing.md) ---
+   Borders use currentColor so e-reader light, sepia and dark themes keep working. */
+.orv_system,
+.orv_window,
+.orv_box,
+.orv_constellation,
+.orv_outergod,
+.orv_quote,
+.orv_notice {
+  margin: 0.9em auto;
+}
+
+.orv_system p,
+.orv_window p,
+.orv_box p,
+.orv_constellation p,
+.orv_outergod p,
+.orv_quote p,
+.orv_notice p {
+  text-indent: 0;
+  margin: 0.25em 0;
+}
+
+/* [System messages]: a centred box */
+.orv_system {
+  width: 85%;
+  padding: 0.35em 0.7em;
+  border: 1px solid;
+  text-align: center;
+}
+
+/* Scenario and status windows: a framed panel with a title bar */
+.orv_window {
+  width: 90%;
+  padding: 0.5em 0.8em;
+  border: 2px solid;
+  text-align: left;
+}
+
+.orv_window .orv_system {
+  width: 95%;
+}
+
+.orv_window_title p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding-bottom: 0.3em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid;
+}
+
+/* [Constellation speech]: brackets on both sides */
+.orv_constellation {
+  width: 85%;
+  padding: 0.2em 0.9em;
+  border-left: 0.2em solid;
+  border-right: 0.2em solid;
+  text-align: center;
+}
+
+/* 【Outer God speech】: a rounded double frame */
+.orv_outergod {
+  width: 85%;
+  padding: 0.35em 1em;
+  border: 3px double;
+  text-align: center;
+}
+
+/* 「Quotes and book passages」: rules above and below */
+.orv_quote {
+  width: 85%;
+  padding: 0.3em 0.6em;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+  text-align: center;
+}
+
+/* Translator and editor notes */
+.orv_notice p {
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+.orv_notice p:first-child:before {
+  content: "Note: ";
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Generic boxes */
+.orv_box {
+  padding: 0.4em 0.8em;
+  border: 1px solid;
+}

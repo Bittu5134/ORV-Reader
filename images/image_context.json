@@ -1,0 +1,6365 @@
+{
+  "schema_version": 2,
+  "art_fields": "Hand-curated, read by scripts/build_gallery.py for the /gallery page; kept across rebuilds. kind: official | fan | unsorted (unsorted shows only under All). artist/source: credited on the page, leave blank if unknown and never guess. credit_basis: the evidence for a credit (not shown). title, category (scenes | characters | artworks | locations | artifacts | pathways), tags (fixed list in build_gallery.py TAGS), characters / no_characters (slugs from scripts/assets/characters.json). Loose art only: book (orv | cont | side), volume (part number), chapter.",
+  "summary": {
+    "total_images": 210,
+    "with_visual_context": 0,
+    "by_role": {
+      "cover": 206,
+      "unreferenced": 4
+    },
+    "with_art": 11
+  },
+  "images": [
+    {
+      "path": "images/cont/book/cover_part_6_553.jpg",
+      "filename": "cover_part_6_553.jpg",
+      "book": "cont",
+      "folder": "book",
+      "role": "cover",
+      "width": 1127,
+      "height": 1614,
+      "aspect": 0.7,
+      "size_kb": 243.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0553.md",
+          "chapter_num": 553,
+          "chapter_title": "Prologue. Side Story Notice",
+          "category": "\"Part 6\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 6",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/sample/0553.md",
+          "chapter_num": 553,
+          "chapter_title": "Prologue. Side Story Notice",
+          "category": "\"Part 6\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 6",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "001"
+    },
+    {
+      "path": "images/cont/0795_jeahwan_monarch_slayer_the_world_after.png",
+      "filename": "0795_jeahwan_monarch_slayer_the_world_after.png",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 638,
+      "height": 799,
+      "aspect": 0.8,
+      "size_kb": 540.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0795.md",
+          "chapter_num": 795,
+          "chapter_title": "Episode 38 Chance (1)",
+          "category": "\"Part 7\"",
+          "line": 372,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jeahwan Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "002"
+    },
+    {
+      "path": "images/cont/book/cover_part_7_795.jpg",
+      "filename": "cover_part_7_795.jpg",
+      "book": "cont",
+      "folder": "book",
+      "role": "cover",
+      "width": 1100,
+      "height": 1568,
+      "aspect": 0.7,
+      "size_kb": 350.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0795.md",
+          "chapter_num": 795,
+          "chapter_title": "Episode 38 Chance (1)",
+          "category": "\"Part 7\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 7",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "003"
+    },
+    {
+      "path": "images/cont/0797_jeahwan_angry_monarch_slayer_the_world.jpg",
+      "filename": "0797_jeahwan_angry_monarch_slayer_the_world.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 720,
+      "height": 1279,
+      "aspect": 0.56,
+      "size_kb": 144.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0797.md",
+          "chapter_num": 797,
+          "chapter_title": "Episode 38 Chance (3)",
+          "category": "\"Part 7\"",
+          "line": 214,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jeahwan-angry Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "004"
+    },
+    {
+      "path": "images/cont/0799_jeahwan_clothed_monarch_slayer_the.jpg",
+      "filename": "0799_jeahwan_clothed_monarch_slayer_the.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 548,
+      "height": 1200,
+      "aspect": 0.46,
+      "size_kb": 88.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0799.md",
+          "chapter_num": 799,
+          "chapter_title": "Episode 38 Chance (5)",
+          "category": "\"Part 7\"",
+          "line": 124,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jeahwan-clothed Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "005"
+    },
+    {
+      "path": "images/cont/0830_chunghuh_god_of_despair_the_world_after.png",
+      "filename": "0830_chunghuh_god_of_despair_the_world_after.png",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 798,
+      "height": 1022,
+      "aspect": 0.78,
+      "size_kb": 965.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0830.md",
+          "chapter_num": 830,
+          "chapter_title": "Episode 42 Destination (6)",
+          "category": "\"Part 7\"",
+          "line": 384,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Chunghuh Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "006"
+    },
+    {
+      "path": "images/cont/0830_karlton_silver_binding_the_world_after.jpg",
+      "filename": "0830_karlton_silver_binding_the_world_after.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1571,
+      "aspect": 0.47,
+      "size_kb": 151.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0830.md",
+          "chapter_num": 830,
+          "chapter_title": "Episode 42 Destination (6)",
+          "category": "\"Part 7\"",
+          "line": 392,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Karlton Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "007"
+    },
+    {
+      "path": "images/cont/0830_ryunard_naked_saint_the_world_after_the.jpg",
+      "filename": "0830_ryunard_naked_saint_the_world_after_the.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 717,
+      "height": 1019,
+      "aspect": 0.7,
+      "size_kb": 207.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0830.md",
+          "chapter_num": 830,
+          "chapter_title": "Episode 42 Destination (6)",
+          "category": "\"Part 7\"",
+          "line": 388,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Ryunard Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "008"
+    },
+    {
+      "path": "images/cont/0844_manri_shintong_heo_poong_murim_dumpling.jpg",
+      "filename": "0844_manri_shintong_heo_poong_murim_dumpling.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 720,
+      "height": 620,
+      "aspect": 1.16,
+      "size_kb": 94.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "cont",
+          "chapter_file": "chapters/cont/mtl/0844.md",
+          "chapter_num": 844,
+          "chapter_title": "Episode 45 Ten Evils (2)",
+          "category": "\"Part 7\"",
+          "line": 64,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Murim Dumpling Master Image",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "art": {
+        "tags": [
+          "crossover"
+        ]
+      },
+      "id": "009"
+    },
+    {
+      "path": "images/cont/cover.jpg",
+      "filename": "cover.jpg",
+      "book": "cont",
+      "folder": "",
+      "role": "cover",
+      "width": 800,
+      "height": 1142,
+      "aspect": 0.7,
+      "size_kb": 309.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "id": "010"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_002_vol_1_episodes_01_06.jpg",
+      "filename": "cover_part_1_002_vol_1_episodes_01_06.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 246.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0001.md",
+          "chapter_num": 1,
+          "chapter_title": "Prologue - Three Ways to Survive in a Ruined World.",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 1 (Episodes 01-06)",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0001.md",
+          "chapter_num": 1,
+          "chapter_title": "Prologue - Three Ways to Survive in a Ruined World.",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 1 (Episodes 01-06)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "011"
+    },
+    {
+      "path": "images/orv/0002_in_short_my_life_was_like_this_kim.jpg",
+      "filename": "0002_in_short_my_life_was_like_this_kim.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 130.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 24,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "In short, my life was like this Kim Dokja, 28 years old, single",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 26,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "In short, my life was like this Kim Dokja, 28 years old, single",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "012"
+    },
+    {
+      "path": "images/orv/0002_yoo_sangah_smiled_brightly.jpg",
+      "filename": "0002_yoo_sangah_smiled_brightly.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 750,
+      "height": 1089,
+      "aspect": 0.69,
+      "size_kb": 111.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 56,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Sangah smiled brightly",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 58,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Sangah smiled brightly",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "013"
+    },
+    {
+      "path": "images/orv/book/cover_001_episodes_00_35.jpg",
+      "filename": "cover_001_episodes_00_35.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 2000,
+      "height": 2792,
+      "aspect": 0.72,
+      "size_kb": 836.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 00-35)",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0002.md",
+          "chapter_num": 2,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, I",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 00-35)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "014"
+    },
+    {
+      "path": "images/orv/0006_i_wiped_at_the_blood_on_my_cheeks_the.jpg",
+      "filename": "0006_i_wiped_at_the_blood_on_my_cheeks_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1019,
+      "aspect": 0.72,
+      "size_kb": 89.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0006.md",
+          "chapter_num": 6,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, V",
+          "category": "\"Part 1\"",
+          "line": 312,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I wiped at the blood on my cheeks. The bloodwasn't erased. It turned out to be blood on the window",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0006.md",
+          "chapter_num": 6,
+          "chapter_title": "Ep. 1 – Starting the Paid Service, V",
+          "category": "\"Part 1\"",
+          "line": 314,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I wiped at the blood on my cheeks. The bloodwasn't erased. It turned out to be blood on the window",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "015"
+    },
+    {
+      "path": "images/orv/0009_there_was_a_sound_like_a_huge_spring.jpg",
+      "filename": "0009_there_was_a_sound_like_a_huge_spring.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 221.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0009.md",
+          "chapter_num": 9,
+          "chapter_title": "Ep. 2 – Protagonist, III",
+          "category": "\"Part 1\"",
+          "line": 86,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "lee hyusung breaking open the door",
+          "context_before": "",
+          "context_after": ""
+        },
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/sample/0009.md",
+          "chapter_num": 9,
+          "chapter_title": "Ep. 2 – Protagonist, III",
+          "category": "\"Part 1\"",
+          "line": 88,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "lee hyusung breaking open the door",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "016"
+    },
+    {
+      "path": "images/orv/0016_i_plunged_into_the_han_river.jpg",
+      "filename": "0016_i_plunged_into_the_han_river.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4000,
+      "height": 4000,
+      "aspect": 1.0,
+      "size_kb": 1497.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0016.md",
+          "chapter_num": 16,
+          "chapter_title": "Ep. 4 – Line of Hypocrisy, I",
+          "category": "\"Part 1\"",
+          "line": 62,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I plunged into the Han River",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "017"
+    },
+    {
+      "path": "images/orv/0025_at_that_moment_someone_moved_ahead_of.jpg",
+      "filename": "0025_at_that_moment_someone_moved_ahead_of.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 194.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0025.md",
+          "chapter_num": 25,
+          "chapter_title": "Ep. 6 – Judgment Time, II",
+          "category": "\"Part 1\"",
+          "line": 190,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "At that moment, someone moved ahead of me and stuck their blade into the fallen Cheoldoo Group members",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "018"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_026_vol_2_episodes_06_10.jpg",
+      "filename": "cover_part_1_026_vol_2_episodes_06_10.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 554.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0026.md",
+          "chapter_num": 26,
+          "chapter_title": "Ep. 6 – Judgment Time, III",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 2 (Episodes 06-10)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "019"
+    },
+    {
+      "path": "images/orv/0027_as_scheduled_it_was_the_sponsor_behind.jpg",
+      "filename": "0027_as_scheduled_it_was_the_sponsor_behind.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 771,
+      "aspect": 1.3,
+      "size_kb": 207.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0027.md",
+          "chapter_num": 27,
+          "chapter_title": "Ep. 6 – Judgment Time, IV",
+          "category": "\"Part 1\"",
+          "line": 336,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "As scheduled, it was the sponsor behind Lee Jihye. She was a must in future maritime wars",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "020"
+    },
+    {
+      "path": "images/orv/0040_the_character_lee_jihye_has_activated.jpg",
+      "filename": "0040_the_character_lee_jihye_has_activated.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 251.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0040.md",
+          "chapter_num": 40,
+          "chapter_title": "Ep. 9 – Omniscient Sunfish, IV",
+          "category": "\"Part 1\"",
+          "line": 296,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The character 'Lee Jihye' has activated the stigma 'Ghost Fleet Lv. 1!",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "021"
+    },
+    {
+      "path": "images/orv/0041_yoo_joonghyuk_emanated_the_whitish_aura.jpg",
+      "filename": "0041_yoo_joonghyuk_emanated_the_whitish_aura.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 210.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0041.md",
+          "chapter_num": 41,
+          "chapter_title": "Ep. 9 – Omniscient Sunfish, V",
+          "category": "\"Part 1\"",
+          "line": 18,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk emanated the whitish aura and slowly turned towards me",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "022"
+    },
+    {
+      "path": "images/orv/0042_it_was_like_a_gigantic_praying_mantis.jpg",
+      "filename": "0042_it_was_like_a_gigantic_praying_mantis.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 175.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0042.md",
+          "chapter_num": 42,
+          "chapter_title": "Ep. 9 – Omniscient Sunfish, VI",
+          "category": "\"Part 1\"",
+          "line": 132,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It was like a gigantic praying mantis, the insect king of great size",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "023"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_048_vol_3_episodes_11_15.jpg",
+      "filename": "cover_part_1_048_vol_3_episodes_11_15.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 377.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0048.md",
+          "chapter_num": 48,
+          "chapter_title": "Ep. 10 – Future War, VI",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 3 (Episodes 11-15)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "024"
+    },
+    {
+      "path": "images/orv/0055_the_blade_moved_silently_no_one_could.jpg",
+      "filename": "0055_the_blade_moved_silently_no_one_could.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 206.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0055.md",
+          "chapter_num": 55,
+          "chapter_title": "Ep. 12 – First Person Protagonist's Point of View, I",
+          "category": "\"Part 1\"",
+          "line": 300,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The blade moved silently. No one could see anything",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "025"
+    },
+    {
+      "path": "images/orv/0071_however_it_was_too_late_there_was_a.jpg",
+      "filename": "0071_however_it_was_too_late_there_was_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 253.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0071.md",
+          "chapter_num": 71,
+          "chapter_title": "Ep. 15 – A Kingless World, I",
+          "category": "\"Part 1\"",
+          "line": 152,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "However, it was too late. There was a sound like a sonic boom",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "026"
+    },
+    {
+      "path": "images/orv/0072_i_swung_the_sword_towards_the_absolute.jpg",
+      "filename": "0072_i_swung_the_sword_towards_the_absolute.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 348.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0072.md",
+          "chapter_num": 72,
+          "chapter_title": "Ep. 15 – A Kingless World, II",
+          "category": "\"Part 1\"",
+          "line": 280,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I swung the sword towards the Absolute Throne. There was a loud sound and fire flared",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "027"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_073_vol_4_episodes_15_19.jpg",
+      "filename": "cover_part_1_073_vol_4_episodes_15_19.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 439.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0073.md",
+          "chapter_num": 73,
+          "chapter_title": "Ep. 15 – A Kingless World, III",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 4 (Episodes 15-19)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "028"
+    },
+    {
+      "path": "images/orv/0074_old_gentleman_s_close_combat_suit.jpg",
+      "filename": "0074_old_gentleman_s_close_combat_suit.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 988,
+      "height": 2084,
+      "aspect": 0.47,
+      "size_kb": 165.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0074.md",
+          "chapter_num": 74,
+          "chapter_title": "Ep. 15 – A Kingless World, IV",
+          "category": "\"Part 1\"",
+          "line": 262,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Old Gentleman's Close Combat Suit",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "029"
+    },
+    {
+      "path": "images/orv/0074_we_took_their_lives_slowly_and.jpg",
+      "filename": "0074_we_took_their_lives_slowly_and.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 184.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0074.md",
+          "chapter_num": 74,
+          "chapter_title": "Ep. 15 – A Kingless World, IV",
+          "category": "\"Part 1\"",
+          "line": 214,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "We took their lives slowly and carefully until only a few survivors were left",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "030"
+    },
+    {
+      "path": "images/orv/0082_i_hadn_t_met_her_in_two_days_yet_she.jpg",
+      "filename": "0082_i_hadn_t_met_her_in_two_days_yet_she.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 242.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0082.md",
+          "chapter_num": 82,
+          "chapter_title": "Ep. 17 – SSS-grade Talent, I",
+          "category": "\"Part 1\"",
+          "line": 352,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I hadn't met her in two days yet she was completely different from the girl I knew",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "031"
+    },
+    {
+      "path": "images/orv/0082_she_isn_t_the_person_i_remember_i_knew.jpg",
+      "filename": "0082_she_isn_t_the_person_i_remember_i_knew.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1400,
+      "aspect": 0.71,
+      "size_kb": 153.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0082.md",
+          "chapter_num": 82,
+          "chapter_title": "Ep. 17 – SSS-grade Talent, I",
+          "category": "\"Part 1\"",
+          "line": 210,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She isn't the person I remember. I knew it",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "032"
+    },
+    {
+      "path": "images/orv/0083_one_of_the_10_evils_the_poisoner_lee.jpg",
+      "filename": "0083_one_of_the_10_evils_the_poisoner_lee.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 225.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0083.md",
+          "chapter_num": 83,
+          "chapter_title": "Ep. 17 – SSS-grade Talent, II",
+          "category": "\"Part 1\"",
+          "line": 262,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "One of the 10 Evils, the Poisoner Lee Seolhwa asked",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "033"
+    },
+    {
+      "path": "images/orv/0097_of_course_she_wasn_t_a_heroine_candidate.jpg",
+      "filename": "0097_of_course_she_wasn_t_a_heroine_candidate.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4000,
+      "height": 4880,
+      "aspect": 0.82,
+      "size_kb": 1460.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0097.md",
+          "chapter_num": 97,
+          "chapter_title": "Ep. 19 – Singularity, V",
+          "category": "\"Part 1\"",
+          "line": 138,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Of course, she wasn't a heroine candidate",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "034"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_097_vol_5_episodes_19_23.jpg",
+      "filename": "cover_part_1_097_vol_5_episodes_19_23.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 514.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0097.md",
+          "chapter_num": 97,
+          "chapter_title": "Ep. 19 – Singularity, V",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 5 (Episodes 19-23)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "035"
+    },
+    {
+      "path": "images/orv/0105_the_two_different_times_were_facing.jpg",
+      "filename": "0105_the_two_different_times_were_facing.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 291.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0105.md",
+          "chapter_num": 105,
+          "chapter_title": "Ep. 21 – Things That Can't Be Changed, III",
+          "category": "\"Part 1\"",
+          "line": 72,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The two different times were facing each other",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "036"
+    },
+    {
+      "path": "images/orv/0114_she_pointed_to_the_steak_she_just_cut.jpg",
+      "filename": "0114_she_pointed_to_the_steak_she_just_cut.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 199.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0114.md",
+          "chapter_num": 114,
+          "chapter_title": "Ep. 22 - Three Promises, VI",
+          "category": "\"Part 1\"",
+          "line": 198,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She pointed to the steak she just cut",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "037"
+    },
+    {
+      "path": "images/orv/0119_yoo_sangah_wasn_t_looking_at_me_thus_i.jpg",
+      "filename": "0119_yoo_sangah_wasn_t_looking_at_me_thus_i.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 150.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0119.md",
+          "chapter_num": 119,
+          "chapter_title": "Ep. 23 - Abandoned World, IV",
+          "category": "\"Part 1\"",
+          "line": 270,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Sangah wasn't looking at me. Thus, I wasn't looking at her either",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "038"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_121_vol_6_episodes_24_28.jpg",
+      "filename": "cover_part_1_121_vol_6_episodes_24_28.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 562.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0121.md",
+          "chapter_num": 121,
+          "chapter_title": "Ep. 24 - Things that Can Be Changed, I",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 6 (Episodes 24-28)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "039"
+    },
+    {
+      "path": "images/orv/0127_kyrgios_rodgraim_of_peace_land_he_was.jpg",
+      "filename": "0127_kyrgios_rodgraim_of_peace_land_he_was.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 670,
+      "height": 1024,
+      "aspect": 0.65,
+      "size_kb": 115.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0127.md",
+          "chapter_num": 127,
+          "chapter_title": "Ep. 25 - Those Who Face a God, I",
+          "category": "\"Part 1\"",
+          "line": 292,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Kyrgios Rodgraim of Peace Land. He was one of the strongest returnees in Ways of Survival",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "040"
+    },
+    {
+      "path": "images/orv/0130_i_looked_back_and_saw_three_snake_heads.jpg",
+      "filename": "0130_i_looked_back_and_saw_three_snake_heads.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 285.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0130.md",
+          "chapter_num": 130,
+          "chapter_title": "Ep. 25 - Those Who Face a God, IV",
+          "category": "\"Part 1\"",
+          "line": 158,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I looked back and saw three snake heads falling to the ground",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "041"
+    },
+    {
+      "path": "images/orv/0130_lightning_stretched_out_as_kyrgios.jpg",
+      "filename": "0130_lightning_stretched_out_as_kyrgios.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 264.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0130.md",
+          "chapter_num": 130,
+          "chapter_title": "Ep. 25 - Those Who Face a God, IV",
+          "category": "\"Part 1\"",
+          "line": 250,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Lightning stretched out as Kyrgios soared towards the sky",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "042"
+    },
+    {
+      "path": "images/orv/0136_a_fearsome_killing_intent_was_released.jpg",
+      "filename": "0136_a_fearsome_killing_intent_was_released.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 332.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0136.md",
+          "chapter_num": 136,
+          "chapter_title": "Ep. 26 - Scenario Destroyer, VI",
+          "category": "\"Part 1\"",
+          "line": 30,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "A fearsome killing intent was released from Nirvana's body and a huge mandala appeared behind him",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "043"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_143_vol_7_episodes_28_32.jpg",
+      "filename": "cover_part_1_143_vol_7_episodes_28_32.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 355.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0143.md",
+          "chapter_num": 143,
+          "chapter_title": "Ep. 28 - The Ultimate Sacrifice, III",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 7 (Episodes 28-32)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "044"
+    },
+    {
+      "path": "images/orv/0144_she_stretched_out_a_finger_and_touched.jpg",
+      "filename": "0144_she_stretched_out_a_finger_and_touched.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 205.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0144.md",
+          "chapter_num": 144,
+          "chapter_title": "Ep. 28 - The Ultimate Sacrifice, IV",
+          "category": "\"Part 1\"",
+          "line": 100,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She stretched out a finger and touched Kim Dokja's mouth",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "045"
+    },
+    {
+      "path": "images/orv/0145_hahaha_you_are_caught.jpg",
+      "filename": "0145_hahaha_you_are_caught.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2400,
+      "height": 3488,
+      "aspect": 0.69,
+      "size_kb": 2802.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0145.md",
+          "chapter_num": 145,
+          "chapter_title": "Ep. 28 - The Ultimate Sacrifice, V",
+          "category": "\"Part 1\"",
+          "line": 104,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Hahaha! You are caught!",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "046"
+    },
+    {
+      "path": "images/orv/0148_there_was_a_mischievous_look_on_the.jpg",
+      "filename": "0148_there_was_a_mischievous_look_on_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1502,
+      "aspect": 0.49,
+      "size_kb": 177.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0148.md",
+          "chapter_num": 148,
+          "chapter_title": "Ep. 29 - Constellation Banquet, III",
+          "category": "\"Part 1\"",
+          "line": 8,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "There was a mischievous look on the face covered with white-gold hair",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "047"
+    },
+    {
+      "path": "images/orv/0150_uriel_pulled_me_into_a_surprise_embrace.jpg",
+      "filename": "0150_uriel_pulled_me_into_a_surprise_embrace.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 220.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0150.md",
+          "chapter_num": 150,
+          "chapter_title": "Ep. 29 - Constellation Banquet, V",
+          "category": "\"Part 1\"",
+          "line": 154,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Uriel pulled me into a surprise embrace",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "048"
+    },
+    {
+      "path": "images/orv/0157_yoo_mia_watched_her_brother_who_had.jpg",
+      "filename": "0157_yoo_mia_watched_her_brother_who_had.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 639,
+      "height": 800,
+      "aspect": 0.8,
+      "size_kb": 59.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0157.md",
+          "chapter_num": 157,
+          "chapter_title": "Ep. 31 - Tomb of the Scenario, I",
+          "category": "\"Part 1\"",
+          "line": 232,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "158 - 1711",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "049"
+    },
+    {
+      "path": "images/orv/0161_nope_only_heewon_ssi_is_eligible_for.jpg",
+      "filename": "0161_nope_only_heewon_ssi_is_eligible_for.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 198.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0161.md",
+          "chapter_num": 161,
+          "chapter_title": "Ep. 31 - Tomb of the Scenario, V",
+          "category": "\"Part 1\"",
+          "line": 160,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Nope, only Heewon-ssi is eligible for this sword",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "050"
+    },
+    {
+      "path": "images/orv/book/cover_part_1_166_vol_8_episodes_32_35.jpg",
+      "filename": "cover_part_1_166_vol_8_episodes_32_35.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 458.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0166.md",
+          "chapter_num": 166,
+          "chapter_title": "Ep. 32 - Kim Dokja's Love, V",
+          "category": "\"Part 1\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 1, Volume 8 (Episodes 32-35)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "051"
+    },
+    {
+      "path": "images/orv/0168_the_two_children_had_done_it_after_all.jpg",
+      "filename": "0168_the_two_children_had_done_it_after_all.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 214.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0168.md",
+          "chapter_num": 168,
+          "chapter_title": "Ep. 32 - Kim Dokja's Love, VII",
+          "category": "\"Part 1\"",
+          "line": 76,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The two children had done it after all",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "052"
+    },
+    {
+      "path": "images/orv/0180_someone_has_to_live_as_a_murderer.jpg",
+      "filename": "0180_someone_has_to_live_as_a_murderer.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 246.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0180.md",
+          "chapter_num": 180,
+          "chapter_title": "Ep. 34 - Unable to be Eaten, II",
+          "category": "\"Part 1\"",
+          "line": 266,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Someone has to live as a murderer",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "053"
+    },
+    {
+      "path": "images/orv/0180_the_little_boy_hiding_in_the_room_stuck.jpg",
+      "filename": "0180_the_little_boy_hiding_in_the_room_stuck.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2330,
+      "height": 1298,
+      "aspect": 1.8,
+      "size_kb": 114.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0180.md",
+          "chapter_num": 180,
+          "chapter_title": "Ep. 34 - Unable to be Eaten, II",
+          "category": "\"Part 1\"",
+          "line": 212,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The little boy hiding in the room stuck out his head",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "054"
+    },
+    {
+      "path": "images/orv/0188_it_was_my_story_i_laughed_as_yoo.jpg",
+      "filename": "0188_it_was_my_story_i_laughed_as_yoo.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1535,
+      "height": 2220,
+      "aspect": 0.69,
+      "size_kb": 209.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0188.md",
+          "chapter_num": 188,
+          "chapter_title": "Ep. 35 - The 73rd Demon King, VII",
+          "category": "\"Part 1\"",
+          "line": 216,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It was my story. I laughed as Yoo Joonghyuk's sword pierced my heart",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "055"
+    },
+    {
+      "path": "images/orv/book/cover_part_2_189_vol_1_episodes_36_41.jpg",
+      "filename": "cover_part_2_189_vol_1_episodes_36_41.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1284,
+      "height": 1827,
+      "aspect": 0.7,
+      "size_kb": 1172.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0189.md",
+          "chapter_num": 189,
+          "chapter_title": "Ep. 36 - Story Horizon, I",
+          "category": "\"Part 2\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 2, Volume 1 (Episodes 36-41)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "056"
+    },
+    {
+      "path": "images/orv/0190_are_you_the_demon_king_of_salvation.jpg",
+      "filename": "0190_are_you_the_demon_king_of_salvation.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1462,
+      "height": 2048,
+      "aspect": 0.71,
+      "size_kb": 228.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0190.md",
+          "chapter_num": 190,
+          "chapter_title": "Ep. 36 - Story Horizon, II",
+          "category": "\"Part 2\"",
+          "line": 262,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Are you the Demon King of Salvation",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "057"
+    },
+    {
+      "path": "images/orv/book/cover_190_episodes_36_53.jpg",
+      "filename": "cover_190_episodes_36_53.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 731,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 188.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0190.md",
+          "chapter_num": 190,
+          "chapter_title": "Ep. 36 - Story Horizon, II",
+          "category": "\"Part 2\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 36-53)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "058"
+    },
+    {
+      "path": "images/orv/0208_even_so_dokja_ssi_is_still_dokja_ssi.jpg",
+      "filename": "0208_even_so_dokja_ssi_is_still_dokja_ssi.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 728,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 93.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0208.md",
+          "chapter_num": 208,
+          "chapter_title": "Ep. 39 - Unidentified Wall, V",
+          "category": "\"Part 2\"",
+          "line": 114,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Even so, Dokja-ssi is still Dokja-ssi",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "059"
+    },
+    {
+      "path": "images/orv/0209_jang_hayoung_was_a_good_candidate_to_be.jpg",
+      "filename": "0209_jang_hayoung_was_a_good_candidate_to_be.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 639,
+      "height": 899,
+      "aspect": 0.71,
+      "size_kb": 79.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0209.md",
+          "chapter_num": 209,
+          "chapter_title": "Ep. 39 - Unidentified Wall, VI",
+          "category": "\"Part 2\"",
+          "line": 10,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "jang hayoung was a good candidate to be a fighter even without the unidentified wall",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "060"
+    },
+    {
+      "path": "images/orv/0211_the_star_stream_is_watching_the_birth.jpg",
+      "filename": "0211_the_star_stream_is_watching_the_birth.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 861,
+      "height": 1200,
+      "aspect": 0.72,
+      "size_kb": 84.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0211.md",
+          "chapter_num": 211,
+          "chapter_title": "Ep. 40 - Hatching, II",
+          "category": "\"Part 2\"",
+          "line": 206,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The Star Stream is watching the birth of a new streamer",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "061"
+    },
+    {
+      "path": "images/orv/0212_yoo_joonghyuk_frowned_at_the_sight_and.jpg",
+      "filename": "0212_yoo_joonghyuk_frowned_at_the_sight_and.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1920,
+      "height": 1393,
+      "aspect": 1.38,
+      "size_kb": 619.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0212.md",
+          "chapter_num": 212,
+          "chapter_title": "Ep. 40 - Hatching, III",
+          "category": "\"Part 2\"",
+          "line": 244,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk frowned at the sight and asked",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "062"
+    },
+    {
+      "path": "images/orv/book/cover_part_2_221_vol_2_episodes_42_47.jpg",
+      "filename": "cover_part_2_221_vol_2_episodes_42_47.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 708,
+      "height": 1024,
+      "aspect": 0.69,
+      "size_kb": 84.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0221.md",
+          "chapter_num": 221,
+          "chapter_title": "Ep. 42 - Asmodeus, I",
+          "category": "\"Part 2\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 2, Volume 2 (Episodes 42-47)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "063"
+    },
+    {
+      "path": "images/orv/0223_asmodeus_s_small_fingers_snapped.jpg",
+      "filename": "0223_asmodeus_s_small_fingers_snapped.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2916,
+      "height": 4096,
+      "aspect": 0.71,
+      "size_kb": 1544.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0223.md",
+          "chapter_num": 223,
+          "chapter_title": "Ep. 42 - Asmodeus, III",
+          "category": "\"Part 2\"",
+          "line": 192,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Asmodeus's small fingers snapped",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "064"
+    },
+    {
+      "path": "images/orv/0226_as_i_listened_i_felt_somewhat_sweet_sad.jpg",
+      "filename": "0226_as_i_listened_i_felt_somewhat_sweet_sad.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1460,
+      "height": 1460,
+      "aspect": 1.0,
+      "size_kb": 186.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0226.md",
+          "chapter_num": 226,
+          "chapter_title": "Ep. 42 - Asmodeus, VI",
+          "category": "\"Part 2\"",
+          "line": 212,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "As I listened, I felt somewhat sweet, sad and nostalgic",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "065"
+    },
+    {
+      "path": "images/orv/0229_i_smiled_and_replied.jpg",
+      "filename": "0229_i_smiled_and_replied.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1000,
+      "aspect": 1.0,
+      "size_kb": 85.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0229.md",
+          "chapter_num": 229,
+          "chapter_title": "Ep. 43 - Breaking the Sky Sword Saint, III",
+          "category": "\"Part 2\"",
+          "line": 248,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I smiled and replied",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "066"
+    },
+    {
+      "path": "images/orv/0231_yoo_joonghyuk_ate_the_dumpling_with_an.jpg",
+      "filename": "0231_yoo_joonghyuk_ate_the_dumpling_with_an.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4144,
+      "height": 2296,
+      "aspect": 1.8,
+      "size_kb": 885.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0231.md",
+          "chapter_num": 231,
+          "chapter_title": "Ep. 43 - Breaking the Sky Sword Saint, V",
+          "category": "\"Part 2\"",
+          "line": 18,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk ate the dumpling with an unapologetic face and continued talking",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "067"
+    },
+    {
+      "path": "images/orv/0231_yoo_joonghyuk_s_complexion_changed_at.jpg",
+      "filename": "0231_yoo_joonghyuk_s_complexion_changed_at.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2076,
+      "height": 1100,
+      "aspect": 1.89,
+      "size_kb": 182.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0231.md",
+          "chapter_num": 231,
+          "chapter_title": "Ep. 43 - Breaking the Sky Sword Saint, V",
+          "category": "\"Part 2\"",
+          "line": 42,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk's complexion changed at my words",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "068"
+    },
+    {
+      "path": "images/orv/0232_yoo_joonghyuk_s_feet_only_hit_empty_air.jpg",
+      "filename": "0232_yoo_joonghyuk_s_feet_only_hit_empty_air.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2890,
+      "height": 4065,
+      "aspect": 0.71,
+      "size_kb": 3409.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0232.md",
+          "chapter_num": 232,
+          "chapter_title": "Ep. 43 - Breaking the Sky Sword Saint, VI",
+          "category": "\"Part 2\"",
+          "line": 104,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk's feet only hit empty air",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "069"
+    },
+    {
+      "path": "images/orv/0235_you_can_never_tell_that_guy_out_there.jpg",
+      "filename": "0235_you_can_never_tell_that_guy_out_there.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 948,
+      "height": 1798,
+      "aspect": 0.53,
+      "size_kb": 1076.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0235.md",
+          "chapter_num": 235,
+          "chapter_title": "Ep. 44 - Swindler, III",
+          "category": "\"Part 2\"",
+          "line": 116,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "You can never tell that guy out there",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "070"
+    },
+    {
+      "path": "images/orv/0239_anna_croft_came_to_this_place_knowing_it.jpg",
+      "filename": "0239_anna_croft_came_to_this_place_knowing_it.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1437,
+      "height": 2006,
+      "aspect": 0.72,
+      "size_kb": 217.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0239.md",
+          "chapter_num": 239,
+          "chapter_title": "Ep. 45 - Gourmet Association, III",
+          "category": "\"Part 2\"",
+          "line": 144,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Anna Croft came to this place knowing it",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "071"
+    },
+    {
+      "path": "images/orv/0245_the_screen_was_completely_obscured_by.jpg",
+      "filename": "0245_the_screen_was_completely_obscured_by.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 730,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 114.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0245.md",
+          "chapter_num": 245,
+          "chapter_title": "Ep. 46 - New Story, II",
+          "category": "\"Part 2\"",
+          "line": 202,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The screen was completely obscured by the more than 100 constellations gathered in front of it",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "072"
+    },
+    {
+      "path": "images/orv/0247_it_had_been_a_week_since_i_went_to_the.jpg",
+      "filename": "0247_it_had_been_a_week_since_i_went_to_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 5702,
+      "height": 2942,
+      "aspect": 1.94,
+      "size_kb": 3127.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0247.md",
+          "chapter_num": 247,
+          "chapter_title": "Ep. 47 - Demon King Selection, I",
+          "category": "\"Part 2\"",
+          "line": 6,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It had been a week since I went to the Gourmet Association",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "073"
+    },
+    {
+      "path": "images/orv/0247_thus_i_was_stressed_because_i_was_left.jpg",
+      "filename": "0247_thus_i_was_stressed_because_i_was_left.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 560,
+      "height": 1024,
+      "aspect": 0.55,
+      "size_kb": 104.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0247.md",
+          "chapter_num": 247,
+          "chapter_title": "Ep. 47 - Demon King Selection, I",
+          "category": "\"Part 2\"",
+          "line": 172,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Thus, I was stressed because I was left alone with Yoo Joonghyuk in the training field",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "074"
+    },
+    {
+      "path": "images/orv/0248_the_breaking_the_sky_sword_saint_stared.jpg",
+      "filename": "0248_the_breaking_the_sky_sword_saint_stared.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 729,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 86.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0248.md",
+          "chapter_num": 248,
+          "chapter_title": "Ep. 47 - Demon King Selection, II",
+          "category": "\"Part 2\"",
+          "line": 10,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The Breaking the Sky Sword Saint stared up at the raging sky that had become dark",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "075"
+    },
+    {
+      "path": "images/orv/book/cover_part_2_255_vol_3_episodes_48_53.jpg",
+      "filename": "cover_part_2_255_vol_3_episodes_48_53.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 708,
+      "height": 1024,
+      "aspect": 0.69,
+      "size_kb": 90.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0255.md",
+          "chapter_num": 255,
+          "chapter_title": "Ep. 48 - Entrance as a Character, I",
+          "category": "\"Part 2\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 2, Volume 3 (Episodes 48-53)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "076"
+    },
+    {
+      "path": "images/orv/0262_the_ruler_of_amusement_it_is_that.jpg",
+      "filename": "0262_the_ruler_of_amusement_it_is_that.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 560,
+      "aspect": 1.79,
+      "size_kb": 224.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0262.md",
+          "chapter_num": 262,
+          "chapter_title": "Ep. 49 - The Best at Something, IV",
+          "category": "\"Part 2\"",
+          "line": 192,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The Ruler of Amusement. It is that",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "077"
+    },
+    {
+      "path": "images/orv/0262_while_this_game_was_in_progress_yoo.jpg",
+      "filename": "0262_while_this_game_was_in_progress_yoo.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2927,
+      "height": 4096,
+      "aspect": 0.71,
+      "size_kb": 423.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0262.md",
+          "chapter_num": 262,
+          "chapter_title": "Ep. 49 - The Best at Something, IV",
+          "category": "\"Part 2\"",
+          "line": 90,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "While this game was in progress, Yoo Joonghyuk wouldn't be penalized for using any types of weapons",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "078"
+    },
+    {
+      "path": "images/orv/0267_yoo_joonghyuk_s_gaze_stayed_on_kim.jpg",
+      "filename": "0267_yoo_joonghyuk_s_gaze_stayed_on_kim.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 981,
+      "aspect": 0.75,
+      "size_kb": 100.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0267.md",
+          "chapter_num": 267,
+          "chapter_title": "Ep. 50 - Dokja's Story, IV",
+          "category": "\"Part 2\"",
+          "line": 276,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk's gaze stayed on Kim Dokja's face for a moment",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "079"
+    },
+    {
+      "path": "images/orv/0267_you_will_die_forever.jpg",
+      "filename": "0267_you_will_die_forever.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 464,
+      "aspect": 1.94,
+      "size_kb": 68.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0267.md",
+          "chapter_num": 267,
+          "chapter_title": "Ep. 50 - Dokja's Story, IV",
+          "category": "\"Part 2\"",
+          "line": 306,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "268 - 2812",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "080"
+    },
+    {
+      "path": "images/orv/0270_han_myungoh_was_running_while_carrying.jpg",
+      "filename": "0270_han_myungoh_was_running_while_carrying.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1440,
+      "height": 2048,
+      "aspect": 0.7,
+      "size_kb": 147.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0270.md",
+          "chapter_num": 270,
+          "chapter_title": "Ep. 50 - Dokja's Story, VII",
+          "category": "\"Part 2\"",
+          "line": 190,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Myungoh was running while carrying him",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "081"
+    },
+    {
+      "path": "images/orv/0271_the_constellation_demon_like_judge_of.jpg",
+      "filename": "0271_the_constellation_demon_like_judge_of.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1483,
+      "aspect": 0.5,
+      "size_kb": 171.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0271.md",
+          "chapter_num": 271,
+          "chapter_title": "Ep. 50 - Dokja's Story, VIII",
+          "category": "\"Part 2\"",
+          "line": 268,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The constellation 'Demon-like Judge of Fire' has appeared in the 73rd Demon Realm",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "082"
+    },
+    {
+      "path": "images/orv/0273_cheok_jungyeong_shot_forward_towards.jpg",
+      "filename": "0273_cheok_jungyeong_shot_forward_towards.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 732,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 110.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0273.md",
+          "chapter_num": 273,
+          "chapter_title": "Ep. 51 - Giant Story, II",
+          "category": "\"Part 2\"",
+          "line": 76,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cheok Jungyeong shot forward towards the sky. Yoo Joonghyuk and I chased after him",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "083"
+    },
+    {
+      "path": "images/orv/0275_the_face_of_a_little_boy_with_red_eyes.jpg",
+      "filename": "0275_the_face_of_a_little_boy_with_red_eyes.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1511,
+      "aspect": 0.49,
+      "size_kb": 128.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0275.md",
+          "chapter_num": 275,
+          "chapter_title": "Ep. 51 - Giant Story, IV",
+          "category": "\"Part 2\"",
+          "line": 66,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The face of a little boy with red eyes underneath black hair flashed",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "084"
+    },
+    {
+      "path": "images/orv/0282_i_waited_for_you_the_one_pursuing_the.jpg",
+      "filename": "0282_i_waited_for_you_the_one_pursuing_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1495,
+      "aspect": 0.49,
+      "size_kb": 155.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0282.md",
+          "chapter_num": 282,
+          "chapter_title": "Ep. 53 - Demon King of Salvation, IV",
+          "category": "\"Part 2\"",
+          "line": 148,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I waited for you, the one pursuing the 'final chapter'",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "085"
+    },
+    {
+      "path": "images/orv/0284_i_was_suffocated_as_he_gripped_my_neck.jpg",
+      "filename": "0284_i_was_suffocated_as_he_gripped_my_neck.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1332,
+      "height": 1719,
+      "aspect": 0.77,
+      "size_kb": 152.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0284.md",
+          "chapter_num": 284,
+          "chapter_title": "Ep. 53 - Demon King of Salvation, VI",
+          "category": "\"Part 2\"",
+          "line": 218,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I was suffocated as he gripped my neck",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "086"
+    },
+    {
+      "path": "images/orv/book/cover_part_3_285_vol_1_episodes_54_59.jpg",
+      "filename": "cover_part_3_285_vol_1_episodes_54_59.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 708,
+      "height": 1024,
+      "aspect": 0.69,
+      "size_kb": 572.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0285.md",
+          "chapter_num": 285,
+          "chapter_title": "Ep. 54 - Demon King Slayer, I",
+          "category": "\"Part 3\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 3, Volume 1 (Episodes 54-59)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "087"
+    },
+    {
+      "path": "images/orv/book/cover_286_episodes_54_70.jpg",
+      "filename": "cover_286_episodes_54_70.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1435,
+      "height": 2013,
+      "aspect": 0.71,
+      "size_kb": 1499.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0286.md",
+          "chapter_num": 286,
+          "chapter_title": "Ep. 54 - Demon King Slayer, II",
+          "category": "\"Part 3\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 54-70)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "088"
+    },
+    {
+      "path": "images/orv/0287_i_released_yoo_joonghyuk_s_hands_and.jpg",
+      "filename": "0287_i_released_yoo_joonghyuk_s_hands_and.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1198,
+      "height": 566,
+      "aspect": 2.12,
+      "size_kb": 164.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0287.md",
+          "chapter_num": 287,
+          "chapter_title": "Ep. 54 - Demon King Slayer, III",
+          "category": "\"Part 3\"",
+          "line": 248,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I released Yoo Joonghyuk's hands and told him",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "089"
+    },
+    {
+      "path": "images/orv/0290_i_looked_at_the_woman_with_a_bob_cut.jpg",
+      "filename": "0290_i_looked_at_the_woman_with_a_bob_cut.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1400,
+      "height": 2120,
+      "aspect": 0.66,
+      "size_kb": 243.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0290.md",
+          "chapter_num": 290,
+          "chapter_title": "Ep. 54 - Demon King Slayer, VI",
+          "category": "\"Part 3\"",
+          "line": 260,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I looked at the woman with a bob cut and asked, Are you Han Sooyoung's avatar",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "090"
+    },
+    {
+      "path": "images/orv/0291_however_yoo_joonghyuk_didn_t_have_a.jpg",
+      "filename": "0291_however_yoo_joonghyuk_didn_t_have_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 736,
+      "aspect": 1.0,
+      "size_kb": 68.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0291.md",
+          "chapter_num": 291,
+          "chapter_title": "Ep. 55 - Happy Memories, I",
+          "category": "\"Part 3\"",
+          "line": 236,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "However, Yoo Joonghyuk didn't have a proper consciousness and didn't know what this feeling was",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "091"
+    },
+    {
+      "path": "images/orv/0293_han_sooyoung_looked_at_such_a_yoo.jpg",
+      "filename": "0293_han_sooyoung_looked_at_such_a_yoo.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1500,
+      "height": 2096,
+      "aspect": 0.72,
+      "size_kb": 582.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0293.md",
+          "chapter_num": 293,
+          "chapter_title": "Ep. 55 - Happy Memories, III",
+          "category": "\"Part 3\"",
+          "line": 234,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung looked at such a Yoo Joonghyuk",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "092"
+    },
+    {
+      "path": "images/orv/0297_the_white_coat_fitted_to_his_body_like.jpg",
+      "filename": "0297_the_white_coat_fitted_to_his_body_like.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1200,
+      "height": 1678,
+      "aspect": 0.72,
+      "size_kb": 185.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0297.md",
+          "chapter_num": 297,
+          "chapter_title": "Ep. 56 - Reader and Writer, III",
+          "category": "\"Part 3\"",
+          "line": 250,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The white coat fitted to his body like it was made for him from the beginning",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "093"
+    },
+    {
+      "path": "images/orv/0301_lee_jihye_stared_at_me_kid_i_will_kill.jpg",
+      "filename": "0301_lee_jihye_stared_at_me_kid_i_will_kill.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1080,
+      "height": 1502,
+      "aspect": 0.72,
+      "size_kb": 166.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0301.md",
+          "chapter_num": 301,
+          "chapter_title": "Ep. 57 - Glorious Return, II",
+          "category": "\"Part 3\"",
+          "line": 272,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Lee Jihye stared at me. Kid, I will kill that squid",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "094"
+    },
+    {
+      "path": "images/orv/0301_she_is_drinking_coffee_in_the_break_room.jpg",
+      "filename": "0301_she_is_drinking_coffee_in_the_break_room.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 736,
+      "aspect": 1.0,
+      "size_kb": 58.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0301.md",
+          "chapter_num": 301,
+          "chapter_title": "Ep. 57 - Glorious Return, II",
+          "category": "\"Part 3\"",
+          "line": 46,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She is drinking coffee in the break room",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "095"
+    },
+    {
+      "path": "images/orv/0308_a_girl_sucking_on_candy_suddenly.jpg",
+      "filename": "0308_a_girl_sucking_on_candy_suddenly.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 850,
+      "height": 1024,
+      "aspect": 0.83,
+      "size_kb": 115.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0308.md",
+          "chapter_num": 308,
+          "chapter_title": "Ep. 58 - Context of the Constellations, IV",
+          "category": "\"Part 3\"",
+          "line": 126,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "A girl sucking on candy suddenly pointed at me and declared, Squid",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "096"
+    },
+    {
+      "path": "images/orv/0312_jung_heewon_stepped_through_the_dirt.jpg",
+      "filename": "0312_jung_heewon_stepped_through_the_dirt.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 749,
+      "height": 1049,
+      "aspect": 0.71,
+      "size_kb": 224.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0312.md",
+          "chapter_num": 312,
+          "chapter_title": "Ep. 59 - Kim Dokja's Company, III",
+          "category": "\"Part 3\"",
+          "line": 10,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jung Heewon stepped through the dirt and pointed the Sword of Judgment at Han Sooyoung",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "097"
+    },
+    {
+      "path": "images/orv/0315_she_was_different_from_when_i_had_seen.jpg",
+      "filename": "0315_she_was_different_from_when_i_had_seen.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1200,
+      "height": 785,
+      "aspect": 1.53,
+      "size_kb": 194.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0315.md",
+          "chapter_num": 315,
+          "chapter_title": "Ep. 59 - Kim Dokja's Company, VI",
+          "category": "\"Part 3\"",
+          "line": 68,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She was different from when I had seen her at the Constellation Banquet",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "098"
+    },
+    {
+      "path": "images/orv/book/cover_part_3_316_vol_2_episodes_60_64.jpg",
+      "filename": "cover_part_3_316_vol_2_episodes_60_64.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 708,
+      "height": 1024,
+      "aspect": 0.69,
+      "size_kb": 776.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0316.md",
+          "chapter_num": 316,
+          "chapter_title": "Ep. 60 - Taste of Ruin, I",
+          "category": "\"Part 3\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 3, Volume 2 (Episodes 60-64)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "099"
+    },
+    {
+      "path": "images/orv/0320_the_night_of_the_underworld_looked_down.jpg",
+      "filename": "0320_the_night_of_the_underworld_looked_down.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 731,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 101.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0320.md",
+          "chapter_num": 320,
+          "chapter_title": "Ep. 60 - Taste of Ruin, V",
+          "category": "\"Part 3\"",
+          "line": 224,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The night of the Underworld looked down at me",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "100"
+    },
+    {
+      "path": "images/orv/0326_just_a_moment_please_lend_me_your.jpg",
+      "filename": "0326_just_a_moment_please_lend_me_your.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 573,
+      "height": 800,
+      "aspect": 0.72,
+      "size_kb": 110.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0326.md",
+          "chapter_num": 326,
+          "chapter_title": "Ep. 61 - Gigantomachia, VI",
+          "category": "\"Part 3\"",
+          "line": 214,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Just a moment. Please lend me your strength",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "101"
+    },
+    {
+      "path": "images/orv/0330_pluto_appeared_in_the_sky_and_blocked.jpg",
+      "filename": "0330_pluto_appeared_in_the_sky_and_blocked.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2916,
+      "height": 4080,
+      "aspect": 0.71,
+      "size_kb": 282.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0330.md",
+          "chapter_num": 330,
+          "chapter_title": "Ep. 62 - God's Enemy, III",
+          "category": "\"Part 3\"",
+          "line": 176,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Pluto appeared in the sky and blocked Heracles' fist",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "102"
+    },
+    {
+      "path": "images/orv/0331_thus_this_one_chance_couldn_t_fail_we.jpg",
+      "filename": "0331_thus_this_one_chance_couldn_t_fail_we.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 571,
+      "height": 800,
+      "aspect": 0.71,
+      "size_kb": 89.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0331.md",
+          "chapter_num": 331,
+          "chapter_title": "Ep. 62 - God's Enemy, IV",
+          "category": "\"Part 3\"",
+          "line": 280,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Thus, this one chance couldn't fail. We threw the spear at the same time",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "103"
+    },
+    {
+      "path": "images/orv/0337_it_had_a_lemon_flavour_i_ate_the_candy.jpg",
+      "filename": "0337_it_had_a_lemon_flavour_i_ate_the_candy.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1631,
+      "height": 2229,
+      "aspect": 0.73,
+      "size_kb": 686.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0337.md",
+          "chapter_num": 337,
+          "chapter_title": "Ep. 63 - End of the Myth, IV",
+          "category": "\"Part 3\"",
+          "line": 228,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It had a lemon flavour. I ate the candy and Han Sooyoung looked at me quietly",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "104"
+    },
+    {
+      "path": "images/orv/0338_yoo_joonghyuk_of_this_round_is_passed.jpg",
+      "filename": "0338_yoo_joonghyuk_of_this_round_is_passed.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2174,
+      "height": 1224,
+      "aspect": 1.78,
+      "size_kb": 1125.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0338.md",
+          "chapter_num": 338,
+          "chapter_title": "Ep. 63 - End of the Myth, V",
+          "category": "\"Part 3\"",
+          "line": 266,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "'Yoo Joonghyuk' of this round is passed onto others",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "105"
+    },
+    {
+      "path": "images/orv/0342_there_are_some_things_in_the_world_you.jpg",
+      "filename": "0342_there_are_some_things_in_the_world_you.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1498,
+      "height": 2098,
+      "aspect": 0.71,
+      "size_kb": 799.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0342.md",
+          "chapter_num": 342,
+          "chapter_title": "Ep. 64 - A Road That Isn't a Road, III",
+          "category": "\"Part 3\"",
+          "line": 228,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "There are some things in the world you don't know about, you idiot",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "106"
+    },
+    {
+      "path": "images/orv/book/cover_part_3_345_vol_3_episodes_65_70.jpg",
+      "filename": "cover_part_3_345_vol_3_episodes_65_70.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 708,
+      "height": 1024,
+      "aspect": 0.69,
+      "size_kb": 578.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0345.md",
+          "chapter_num": 345,
+          "chapter_title": "Ep. 65 - Good and Evil, I",
+          "category": "\"Part 3\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 3, Volume 3 (Episodes 65-70)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "107"
+    },
+    {
+      "path": "images/orv/0349_once_the_preparations_were_over_i.jpg",
+      "filename": "0349_once_the_preparations_were_over_i.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1500,
+      "height": 2100,
+      "aspect": 0.71,
+      "size_kb": 236.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0349.md",
+          "chapter_num": 349,
+          "chapter_title": "Ep. 65 - Good and Evil, V",
+          "category": "\"Part 3\"",
+          "line": 162,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Once the preparations were over, I walked over the opening bridge with my companions",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "108"
+    },
+    {
+      "path": "images/orv/0355_in_that_story_i_met_them.jpg",
+      "filename": "0355_in_that_story_i_met_them.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4856,
+      "height": 1622,
+      "aspect": 2.99,
+      "size_kb": 2718.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0355.md",
+          "chapter_num": 355,
+          "chapter_title": "Ep. 66 - Beyond Good and Evil, V",
+          "category": "\"Part 3\"",
+          "line": 18,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "In that story, I met them",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "109"
+    },
+    {
+      "path": "images/orv/0367_as_the_ginormous_storm_of_magical.jpg",
+      "filename": "0367_as_the_ginormous_storm_of_magical.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4096,
+      "height": 2490,
+      "aspect": 1.64,
+      "size_kb": 3758.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0367.md",
+          "chapter_num": 367,
+          "chapter_title": "Ep. 69 - Archangel Hunting, III",
+          "category": "\"Part 3\"",
+          "line": 80,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "As the ginormous storm of magical energy raged around me",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "110"
+    },
+    {
+      "path": "images/orv/0367_because_anna_croft_had_cut_her_palm.jpg",
+      "filename": "0367_because_anna_croft_had_cut_her_palm.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1466,
+      "height": 2048,
+      "aspect": 0.72,
+      "size_kb": 208.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0367.md",
+          "chapter_num": 367,
+          "chapter_title": "Ep. 69 - Archangel Hunting, III",
+          "category": "\"Part 3\"",
+          "line": 286,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Because… Anna Croft had cut her palm open to feed me her own blood",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "111"
+    },
+    {
+      "path": "images/orv/0369_looks_like_this_regression_will_end_up.jpg",
+      "filename": "0369_looks_like_this_regression_will_end_up.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1100,
+      "height": 604,
+      "aspect": 1.82,
+      "size_kb": 312.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0369.md",
+          "chapter_num": 369,
+          "chapter_title": "Ep. 70 - A Story that Can't Be Shared, I",
+          "category": "\"Part 3\"",
+          "line": 122,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Looks like this regression will end up as a failure if this keeps up, huh",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "112"
+    },
+    {
+      "path": "images/orv/0371_even_still_wouldn_t_we_have_tried_to.jpg",
+      "filename": "0371_even_still_wouldn_t_we_have_tried_to.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1500,
+      "aspect": 0.67,
+      "size_kb": 128.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0371.md",
+          "chapter_num": 371,
+          "chapter_title": "Ep. 70 - A Story that Can't Be Shared, III",
+          "category": "\"Part 3\"",
+          "line": 310,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Even still, wouldn't we have tried to call each other some times",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "113"
+    },
+    {
+      "path": "images/orv/0371_it_was_then_a_bright_light_from_a.jpg",
+      "filename": "0371_it_was_then_a_bright_light_from_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2284,
+      "height": 3200,
+      "aspect": 0.71,
+      "size_kb": 373.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0371.md",
+          "chapter_num": 371,
+          "chapter_title": "Ep. 70 - A Story that Can't Be Shared, III",
+          "category": "\"Part 3\"",
+          "line": 172,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It was then, a bright light from a lantern lit up in front of my eyes",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "114"
+    },
+    {
+      "path": "images/orv/0372_hey_why_are_you_crying_like_that.jpg",
+      "filename": "0372_hey_why_are_you_crying_like_that.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1500,
+      "height": 2102,
+      "aspect": 0.71,
+      "size_kb": 538.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0372.md",
+          "chapter_num": 372,
+          "chapter_title": "Ep. 70 - A Story that Can't Be Shared, IV",
+          "category": "\"Part 3\"",
+          "line": 212,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Hey, why are you crying like that",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "115"
+    },
+    {
+      "path": "images/orv/book/cover_part_4_373_vol_1_episodes_71_75.jpg",
+      "filename": "cover_part_4_373_vol_1_episodes_71_75.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1658,
+      "height": 2400,
+      "aspect": 0.69,
+      "size_kb": 324.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0373.md",
+          "chapter_num": 373,
+          "chapter_title": "Ep. 71 - 50 years later, I",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 4, Volume 1 (Episodes 71-75)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "116"
+    },
+    {
+      "path": "images/orv/book/cover_374_episodes_71_98.jpg",
+      "filename": "cover_374_episodes_71_98.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1750,
+      "height": 2484,
+      "aspect": 0.7,
+      "size_kb": 1024.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0374.md",
+          "chapter_num": 374,
+          "chapter_title": "Ep. 71 - 50 years later, II",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 71-98)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "117"
+    },
+    {
+      "path": "images/orv/0375_i_stared_at_the_face_of_this_king.jpg",
+      "filename": "0375_i_stared_at_the_face_of_this_king.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 728,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 117.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0375.md",
+          "chapter_num": 375,
+          "chapter_title": "Ep. 71 - 50 years later, III",
+          "category": "\"Part 4\"",
+          "line": 274,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I stared at the face of this king",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "118"
+    },
+    {
+      "path": "images/orv/0375_you_fool_you_must_be_kim_dokja.jpg",
+      "filename": "0375_you_fool_you_must_be_kim_dokja.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 911,
+      "aspect": 0.81,
+      "size_kb": 69.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0375.md",
+          "chapter_num": 375,
+          "chapter_title": "Ep. 71 - 50 years later, III",
+          "category": "\"Part 4\"",
+          "line": 354,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "You fool. You must be Kim Dokja",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "119"
+    },
+    {
+      "path": "images/orv/0380_han_sooyoung_glanced_at_the_corner_of.jpg",
+      "filename": "0380_han_sooyoung_glanced_at_the_corner_of.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 736,
+      "height": 1042,
+      "aspect": 0.71,
+      "size_kb": 116.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0380.md",
+          "chapter_num": 380,
+          "chapter_title": "Ep. 72 - Three Methods, IV",
+          "category": "\"Part 4\"",
+          "line": 242,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung glanced at the corner of the room and spoke up",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "120"
+    },
+    {
+      "path": "images/orv/0389_he_had_always_been_looking_at_me.jpg",
+      "filename": "0389_he_had_always_been_looking_at_me.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 575,
+      "height": 800,
+      "aspect": 0.72,
+      "size_kb": 77.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0389.md",
+          "chapter_num": 389,
+          "chapter_title": "Ep. 74 - Great War of Saints and Demons, IV",
+          "category": "\"Part 4\"",
+          "line": 318,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "He had always been looking at me",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "121"
+    },
+    {
+      "path": "images/orv/0390_he_pointed_his_weapon_at_her_as_she.jpg",
+      "filename": "0390_he_pointed_his_weapon_at_her_as_she.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2048,
+      "height": 1234,
+      "aspect": 1.66,
+      "size_kb": 141.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0390.md",
+          "chapter_num": 390,
+          "chapter_title": "Ep. 74 - Great War of Saints and Demons, V",
+          "category": "\"Part 4\"",
+          "line": 148,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "He pointed his weapon at her as she remained composed in her spot",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "122"
+    },
+    {
+      "path": "images/orv/0391_even_as_the_arrows_pierced_his_side.jpg",
+      "filename": "0391_even_as_the_arrows_pierced_his_side.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2296,
+      "height": 3184,
+      "aspect": 0.72,
+      "size_kb": 1499.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0391.md",
+          "chapter_num": 391,
+          "chapter_title": "Ep. 74 - Great War of Saints and Demons, VI",
+          "category": "\"Part 4\"",
+          "line": 48,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Even as the arrows pierced his side, shoulders, and thighs",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "123"
+    },
+    {
+      "path": "images/orv/0396_and_then_the_ring_of_chaos_materialised.jpg",
+      "filename": "0396_and_then_the_ring_of_chaos_materialised.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1298,
+      "height": 1000,
+      "aspect": 1.3,
+      "size_kb": 261.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0396.md",
+          "chapter_num": 396,
+          "chapter_title": "Ep. 75 - A certain heart, III",
+          "category": "\"Part 4\"",
+          "line": 320,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "And then, the Ring of Chaos materialised within Jung Heewon's eyes as she took in the sight of the Demon Kings",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "124"
+    },
+    {
+      "path": "images/orv/0397_she_plopped_down_to_the_ground_as_the.jpg",
+      "filename": "0397_she_plopped_down_to_the_ground_as_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1470,
+      "height": 1838,
+      "aspect": 0.8,
+      "size_kb": 778.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0397.md",
+          "chapter_num": 397,
+          "chapter_title": "Ep. 75 - A certain heart, IV",
+          "category": "\"Part 4\"",
+          "line": 372,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She plopped down to the ground as the ripples from the explosion swallowed up the whole battlefield",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "125"
+    },
+    {
+      "path": "images/orv/0397_sparks_danced_wildly_around_her_figure.jpg",
+      "filename": "0397_sparks_danced_wildly_around_her_figure.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 733,
+      "aspect": 1.23,
+      "size_kb": 97.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0397.md",
+          "chapter_num": 397,
+          "chapter_title": "Ep. 75 - A certain heart, IV",
+          "category": "\"Part 4\"",
+          "line": 50,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Sparks danced wildly around her figure as she gripped the",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "126"
+    },
+    {
+      "path": "images/orv/book/cover_part_4_399_vol_2_episodes_76_80.jpg",
+      "filename": "cover_part_4_399_vol_2_episodes_76_80.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1658,
+      "height": 2400,
+      "aspect": 0.69,
+      "size_kb": 335.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0399.md",
+          "chapter_num": 399,
+          "chapter_title": "Ep. 76 - Book of Revelation, I",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 4, Volume 2 (Episodes 76-80)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "127"
+    },
+    {
+      "path": "images/orv/0403_han_sooyoung_and_yoo_joonghyuk_two_very.jpg",
+      "filename": "0403_han_sooyoung_and_yoo_joonghyuk_two_very.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1080,
+      "height": 1397,
+      "aspect": 0.77,
+      "size_kb": 762.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0403.md",
+          "chapter_num": 403,
+          "chapter_title": "Ep. 76 - Book of Revelation, V",
+          "category": "\"Part 4\"",
+          "line": 166,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung and Yoo Joonghyuk, two very different people",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "128"
+    },
+    {
+      "path": "images/orv/0405_it_literally_transformed_into_a_15_year.jpg",
+      "filename": "0405_it_literally_transformed_into_a_15_year.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1472,
+      "height": 2640,
+      "aspect": 0.56,
+      "size_kb": 330.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0405.md",
+          "chapter_num": 405,
+          "chapter_title": "Ep. 77 - Final Dragon, II",
+          "category": "\"Part 4\"",
+          "line": 50,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It literally transformed into a 15-year-old boy in an instant and through the Dragon Voice magic",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "129"
+    },
+    {
+      "path": "images/orv/0407_and_the_existence_that_appeared_now_was.jpg",
+      "filename": "0407_and_the_existence_that_appeared_now_was.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1125,
+      "height": 2000,
+      "aspect": 0.56,
+      "size_kb": 202.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0407.md",
+          "chapter_num": 407,
+          "chapter_title": "Ep. 77 - Final Dragon, IV",
+          "category": "\"Part 4\"",
+          "line": 356,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "And the existence that appeared now was a grand being who could handle such Probability all by himself",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "130"
+    },
+    {
+      "path": "images/orv/book/cover_409.jpg",
+      "filename": "cover_409.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1240,
+      "height": 1831,
+      "aspect": 0.68,
+      "size_kb": 169.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0409.md",
+          "chapter_num": 409,
+          "chapter_title": "Ep. 78 - Twist/轉, I",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cover art (Chapter 409)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "131"
+    },
+    {
+      "path": "images/orv/0410_jang_hayoung_extended_her_hand_out_and.jpg",
+      "filename": "0410_jang_hayoung_extended_her_hand_out_and.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1150,
+      "height": 1600,
+      "aspect": 0.72,
+      "size_kb": 187.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0410.md",
+          "chapter_num": 410,
+          "chapter_title": "Ep. 78 - Twist/轉, II",
+          "category": "\"Part 4\"",
+          "line": 292,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jang Hayoung extended her hand out and the world's heaviest staff found itself in her grip in the next moment",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "132"
+    },
+    {
+      "path": "images/orv/0414_however_his_sword_came_to_a_dead_stop.jpg",
+      "filename": "0414_however_his_sword_came_to_a_dead_stop.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1126,
+      "height": 1574,
+      "aspect": 0.72,
+      "size_kb": 190.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0414.md",
+          "chapter_num": 414,
+          "chapter_title": "Ep. 78 - Twist/轉, VI",
+          "category": "\"Part 4\"",
+          "line": 238,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "However, his sword came to a dead stop after a loud, sharp metallic clang resounded out",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "133"
+    },
+    {
+      "path": "images/orv/0414_you_should_know_very_well_that_i_hate.jpg",
+      "filename": "0414_you_should_know_very_well_that_i_hate.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1240,
+      "height": 1831,
+      "aspect": 0.68,
+      "size_kb": 216.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0414.md",
+          "chapter_num": 414,
+          "chapter_title": "Ep. 78 - Twist/轉, VI",
+          "category": "\"Part 4\"",
+          "line": 104,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "You should know very well that I hate that question",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "134"
+    },
+    {
+      "path": "images/orv/0416_the_being_i_thought_i_d_not_get_to_meet.jpg",
+      "filename": "0416_the_being_i_thought_i_d_not_get_to_meet.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1122,
+      "height": 1588,
+      "aspect": 0.71,
+      "size_kb": 220.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0416.md",
+          "chapter_num": 416,
+          "chapter_title": "Ep. 79 - The Secretive Plotter, I",
+          "category": "\"Part 4\"",
+          "line": 340,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The being I thought I'd not get to meet again was sitting right on that throne",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "135"
+    },
+    {
+      "path": "images/orv/0417_i_m_merely_treating_you_the_way_that.jpg",
+      "filename": "0417_i_m_merely_treating_you_the_way_that.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 1460,
+      "aspect": 0.62,
+      "size_kb": 148.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0417.md",
+          "chapter_num": 417,
+          "chapter_title": "Ep. 79 - The Secretive Plotter, II",
+          "category": "\"Part 4\"",
+          "line": 76,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I'm merely treating you the way that fits with your choice to appear as Yoo Joonghyuk",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "136"
+    },
+    {
+      "path": "images/orv/book/cover_part_4_428_vol_3_episodes_81_86.jpg",
+      "filename": "cover_part_4_428_vol_3_episodes_81_86.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1658,
+      "height": 2400,
+      "aspect": 0.69,
+      "size_kb": 1356.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0428.md",
+          "chapter_num": 428,
+          "chapter_title": "Ep. 81 - A dumpling's reminiscence, I",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 4, Volume 3 (Episodes 81-86)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "137"
+    },
+    {
+      "path": "images/orv/0429_han_sooyoung_looked_at_the_message.jpg",
+      "filename": "0429_han_sooyoung_looked_at_the_message.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1128,
+      "height": 1824,
+      "aspect": 0.62,
+      "size_kb": 217.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0429.md",
+          "chapter_num": 429,
+          "chapter_title": "Ep. 81 - A dumpling's reminiscence, II",
+          "category": "\"Part 4\"",
+          "line": 42,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung looked at the message floating up before her eyes and scrolled to the next page",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "138"
+    },
+    {
+      "path": "images/orv/0429_that_i_wouldn_t_have_minded_this_story.jpg",
+      "filename": "0429_that_i_wouldn_t_have_minded_this_story.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1381,
+      "height": 2168,
+      "aspect": 0.64,
+      "size_kb": 854.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0429.md",
+          "chapter_num": 429,
+          "chapter_title": "Ep. 81 - A dumpling's reminiscence, II",
+          "category": "\"Part 4\"",
+          "line": 396,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "That I wouldn't have minded this story going on for a little while longer",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "139"
+    },
+    {
+      "path": "images/orv/0432_lee_jihye_wearing_a_t_shirt_with_a.jpg",
+      "filename": "0432_lee_jihye_wearing_a_t_shirt_with_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1126,
+      "height": 1574,
+      "aspect": 0.72,
+      "size_kb": 222.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0432.md",
+          "chapter_num": 432,
+          "chapter_title": "Ep. 82 - Outer God, I",
+          "category": "\"Part 4\"",
+          "line": 332,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Lee Jihye, wearing a T-shirt with a large butterfly printed on it and chewing on bubblegum",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "140"
+    },
+    {
+      "path": "images/orv/0437_i_placed_my_hand_on_top_of_his_head.jpg",
+      "filename": "0437_i_placed_my_hand_on_top_of_his_head.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 605,
+      "height": 852,
+      "aspect": 0.71,
+      "size_kb": 93.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0437.md",
+          "chapter_num": 437,
+          "chapter_title": "Ep. 82 - Outer God, VI",
+          "category": "\"Part 4\"",
+          "line": 310,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I placed my hand on top of his head first",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "141"
+    },
+    {
+      "path": "images/orv/0438_your_existence_is_evolving_into_an.jpg",
+      "filename": "0438_your_existence_is_evolving_into_an.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1220,
+      "height": 595,
+      "aspect": 2.05,
+      "size_kb": 129.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0438.md",
+          "chapter_num": 438,
+          "chapter_title": "Ep. 82 - Outer God, VII",
+          "category": "\"Part 4\"",
+          "line": 420,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Your existence is evolving into an Outer God",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "142"
+    },
+    {
+      "path": "images/orv/0442_the_spot_where_kim_dokja_had_been.jpg",
+      "filename": "0442_the_spot_where_kim_dokja_had_been.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1142,
+      "height": 1600,
+      "aspect": 0.71,
+      "size_kb": 214.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0442.md",
+          "chapter_num": 442,
+          "chapter_title": "Ep. 83 - Dokja's Incarnation, IV",
+          "category": "\"Part 4\"",
+          "line": 18,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The spot where Kim Dokja had been standing only until a moment ago was now occupied by a tall man",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "143"
+    },
+    {
+      "path": "images/orv/0444_confronted_by_the_unfathomable_life.jpg",
+      "filename": "0444_confronted_by_the_unfathomable_life.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "size_kb": 322.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0444.md",
+          "chapter_num": 444,
+          "chapter_title": "Ep. 83 - Dokja's Incarnation, VI",
+          "category": "\"Part 4\"",
+          "line": 282,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Confronted by the unfathomable life lived by one individual, the lives of his companions all crumbled away",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "144"
+    },
+    {
+      "path": "images/orv/0444_the_loneliest_king_in_this_universe_the.jpg",
+      "filename": "0444_the_loneliest_king_in_this_universe_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 772,
+      "height": 1358,
+      "aspect": 0.57,
+      "size_kb": 248.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0444.md",
+          "chapter_num": 444,
+          "chapter_title": "Ep. 83 - Dokja's Incarnation, VI",
+          "category": "\"Part 4\"",
+          "line": 196,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The loneliest king in this universe, the white coat-wearing Yoo Joonghyuk from the 1863rd turn now stood there",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "145"
+    },
+    {
+      "path": "images/orv/0455_han_sooyoung_then_began_muttering_in_a.jpg",
+      "filename": "0455_han_sooyoung_then_began_muttering_in_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1080,
+      "height": 1475,
+      "aspect": 0.73,
+      "size_kb": 207.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0455.md",
+          "chapter_num": 455,
+          "chapter_title": "Ep. 86 - The square circle, II",
+          "category": "\"Part 4\"",
+          "line": 34,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung then began muttering in a reverential voice",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "146"
+    },
+    {
+      "path": "images/orv/book/cover_455.jpg",
+      "filename": "cover_455.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1110,
+      "height": 2400,
+      "aspect": 0.46,
+      "size_kb": 506.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0455.md",
+          "chapter_num": 455,
+          "chapter_title": "Ep. 86 - The square circle, II",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cover art (Chapter 455)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "147"
+    },
+    {
+      "path": "images/orv/0458_these_two_palms_may_have_overlapped.jpg",
+      "filename": "0458_these_two_palms_may_have_overlapped.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1142,
+      "height": 1600,
+      "aspect": 0.71,
+      "size_kb": 143.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0458.md",
+          "chapter_num": 458,
+          "chapter_title": "Ep. 86 - The square circle, V",
+          "category": "\"Part 4\"",
+          "line": 34,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "These two palms may have overlapped after transcending time and space",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "148"
+    },
+    {
+      "path": "images/orv/book/cover_part_4_459_vol_4_episodes_87_92.jpg",
+      "filename": "cover_part_4_459_vol_4_episodes_87_92.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1658,
+      "height": 2400,
+      "aspect": 0.69,
+      "size_kb": 827.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0459.md",
+          "chapter_num": 459,
+          "chapter_title": "Ep. 87 - The Heart of Steel, I",
+          "category": "\"Part 4\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 4, Volume 4 (Episodes 87-92)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "149"
+    },
+    {
+      "path": "images/orv/0461_i_looked_back_and_sure_enough_yoo.jpg",
+      "filename": "0461_i_looked_back_and_sure_enough_yoo.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1400,
+      "aspect": 0.71,
+      "size_kb": 333.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0461.md",
+          "chapter_num": 461,
+          "chapter_title": "Ep. 87 - The Heart of Steel, III",
+          "category": "\"Part 4\"",
+          "line": 274,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I looked back and sure enough, Yoo Joonghyuk and his fox ears were standing there",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "150"
+    },
+    {
+      "path": "images/orv/0462_lee_hyunsung_the_order_of_your_exercise.jpg",
+      "filename": "0462_lee_hyunsung_the_order_of_your_exercise.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 566,
+      "height": 800,
+      "aspect": 0.71,
+      "size_kb": 88.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0462.md",
+          "chapter_num": 462,
+          "chapter_title": "Ep. 87 - The Heart of Steel, IV",
+          "category": "\"Part 4\"",
+          "line": 278,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Lee Hyunsung! The order of your exercise is wrong!",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "151"
+    },
+    {
+      "path": "images/orv/0463_uriel_dashed_towards_the_figure_of_the.jpg",
+      "filename": "0463_uriel_dashed_towards_the_figure_of_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 564,
+      "height": 786,
+      "aspect": 0.72,
+      "size_kb": 55.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0463.md",
+          "chapter_num": 463,
+          "chapter_title": "Ep. 88 - Myth-grade Constellation, I",
+          "category": "\"Part 4\"",
+          "line": 52,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Uriel dashed towards the figure of the Abyssal Black Flame Dragon and performed a head-lock",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "152"
+    },
+    {
+      "path": "images/orv/0466_uriel_black_flame_dragon_and_the_great.jpg",
+      "filename": "0466_uriel_black_flame_dragon_and_the_great.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1425,
+      "height": 2022,
+      "aspect": 0.7,
+      "size_kb": 1161.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0466.md",
+          "chapter_num": 466,
+          "chapter_title": "Ep. 88 - Myth-grade Constellation, IV",
+          "category": "\"Part 4\"",
+          "line": 236,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Uriel, Black Flame Dragon, and the Great Sage Heaven's Equal",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "153"
+    },
+    {
+      "path": "images/orv/0470_i_wish_to_become_someone_like_him.jpg",
+      "filename": "0470_i_wish_to_become_someone_like_him.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 3450,
+      "height": 2719,
+      "aspect": 1.27,
+      "size_kb": 2201.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0470.md",
+          "chapter_num": 470,
+          "chapter_title": "Ep. 89 - Great Apocalypse, IV",
+          "category": "\"Part 4\"",
+          "line": 174,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I wish to become someone like him",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "154"
+    },
+    {
+      "path": "images/orv/0470_it_was_the_outer_god_the_master_of_the.jpg",
+      "filename": "0470_it_was_the_outer_god_the_master_of_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1706,
+      "height": 2370,
+      "aspect": 0.72,
+      "size_kb": 888.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0470.md",
+          "chapter_num": 470,
+          "chapter_title": "Ep. 89 - Great Apocalypse, IV",
+          "category": "\"Part 4\"",
+          "line": 88,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "It was the Outer God, the 'Master of the Sunken Island'",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "155"
+    },
+    {
+      "path": "images/orv/0471_on_top_of_this_wall_the_one_eyed_yoo.jpg",
+      "filename": "0471_on_top_of_this_wall_the_one_eyed_yoo.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 954,
+      "height": 1200,
+      "aspect": 0.8,
+      "size_kb": 185.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0471.md",
+          "chapter_num": 471,
+          "chapter_title": "Ep. 89 - Great Apocalypse, V",
+          "category": "\"Part 4\"",
+          "line": 118,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "On top of this wall, the one-eyed Yoo Joonghyuk and his lone arm were staring at the battlefield",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "156"
+    },
+    {
+      "path": "images/orv/0477_the_golden_hued_status_settled_on_top.jpg",
+      "filename": "0477_the_golden_hued_status_settled_on_top.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2048,
+      "height": 1024,
+      "aspect": 2.0,
+      "size_kb": 273.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0477.md",
+          "chapter_num": 477,
+          "chapter_title": "Ep. 91 - One Single Story, I",
+          "category": "\"Part 4\"",
+          "line": 344,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The golden-hued Status settled on top of my coat",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "157"
+    },
+    {
+      "path": "images/orv/0479_cheongil_high_school_was_now_leaking.jpg",
+      "filename": "0479_cheongil_high_school_was_now_leaking.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2168,
+      "height": 3198,
+      "aspect": 0.68,
+      "size_kb": 961.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0479.md",
+          "chapter_num": 479,
+          "chapter_title": "Ep. 91 - One Single Story, III",
+          "category": "\"Part 4\"",
+          "line": 296,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cheongil High School, was now leaking out from its hidden spot beneath his mask",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "158"
+    },
+    {
+      "path": "images/orv/0479_however_the_999th_turn_s_kim_namwoon.jpg",
+      "filename": "0479_however_the_999th_turn_s_kim_namwoon.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 572,
+      "height": 800,
+      "aspect": 0.71,
+      "size_kb": 88.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0479.md",
+          "chapter_num": 479,
+          "chapter_title": "Ep. 91 - One Single Story, III",
+          "category": "\"Part 4\"",
+          "line": 354,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "However, the 999th turn's Kim Namwoon remained on his knees",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "159"
+    },
+    {
+      "path": "images/orv/0482_about_earth_s_saviour_the_demon_king_of.jpg",
+      "filename": "0482_about_earth_s_saviour_the_demon_king_of.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 1196,
+      "aspect": 0.75,
+      "size_kb": 223.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0482.md",
+          "chapter_num": 482,
+          "chapter_title": "Ep. 92 - Final Scenario, I",
+          "category": "\"Part 4\"",
+          "line": 88,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "About Earth's saviour, the 'Demon King of Salvation'",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "160"
+    },
+    {
+      "path": "images/orv/0482_i_have_no_thoughts_of_saving_you.jpg",
+      "filename": "0482_i_have_no_thoughts_of_saving_you.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1200,
+      "height": 1366,
+      "aspect": 0.88,
+      "size_kb": 109.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0482.md",
+          "chapter_num": 482,
+          "chapter_title": "Ep. 92 - Final Scenario, I",
+          "category": "\"Part 4\"",
+          "line": 400,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I have no thoughts of saving you",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "161"
+    },
+    {
+      "path": "images/orv/0484_jung_heewon_watched_that_for_a_long.jpg",
+      "filename": "0484_jung_heewon_watched_that_for_a_long.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 735,
+      "height": 605,
+      "aspect": 1.21,
+      "size_kb": 58.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0484.md",
+          "chapter_num": 484,
+          "chapter_title": "Ep. 92 - Final Scenario, III",
+          "category": "\"Part 4\"",
+          "line": 172,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Jung Heewon watched that for a long time before placing her hand on the panel",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "162"
+    },
+    {
+      "path": "images/orv/0484_supreme_king_yoo_joonghyuk_declares_his.jpg",
+      "filename": "0484_supreme_king_yoo_joonghyuk_declares_his.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 1196,
+      "aspect": 0.75,
+      "size_kb": 233.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0484.md",
+          "chapter_num": 484,
+          "chapter_title": "Ep. 92 - Final Scenario, III",
+          "category": "\"Part 4\"",
+          "line": 14,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Supreme King Yoo Joonghyuk, declares his desperate resistance",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "163"
+    },
+    {
+      "path": "images/orv/book/cover_part_5_487_vol_1_episodes_93_99.jpg",
+      "filename": "cover_part_5_487_vol_1_episodes_93_99.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1236,
+      "height": 1800,
+      "aspect": 0.69,
+      "size_kb": 157.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0487.md",
+          "chapter_num": 487,
+          "chapter_title": "Ep. 93 - Omniscient Author's Viewpoint, I",
+          "category": "\"Part 5\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 5, Volume 1 (Episodes 93-99)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "164"
+    },
+    {
+      "path": "images/orv/0488_she_didn_t_want_to_make_that_kind_of_a.jpg",
+      "filename": "0488_she_didn_t_want_to_make_that_kind_of_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 560,
+      "aspect": 1.79,
+      "size_kb": 292.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0488.md",
+          "chapter_num": 488,
+          "chapter_title": "Ep. 93 - Omniscient Author's Viewpoint, II",
+          "category": "\"Part 5\"",
+          "line": 228,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She didn't want to make that kind of a face. She didn't want to look at Kim Dokja with that sort of eyes",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "165"
+    },
+    {
+      "path": "images/orv/0492_and_kim_dokja_was_standing_there.jpg",
+      "filename": "0492_and_kim_dokja_was_standing_there.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2558,
+      "height": 860,
+      "aspect": 2.97,
+      "size_kb": 336.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0492.md",
+          "chapter_num": 492,
+          "chapter_title": "Ep. 93 - Omniscient Author's Viewpoint, VI",
+          "category": "\"Part 5\"",
+          "line": 338,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "And Kim Dokja was standing there",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "166"
+    },
+    {
+      "path": "images/orv/0500_he_was_massacring_constellations_with_a.jpg",
+      "filename": "0500_he_was_massacring_constellations_with_a.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 750,
+      "height": 1200,
+      "aspect": 0.62,
+      "size_kb": 317.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0500.md",
+          "chapter_num": 500,
+          "chapter_title": "Ep. 95 - Gaecheon/開天, IV",
+          "category": "\"Part 5\"",
+          "line": 228,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "He was massacring Constellations with a great bow",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "167"
+    },
+    {
+      "path": "images/orv/0501_don_t_worry_heewon_ah_i_ll_make_it.jpg",
+      "filename": "0501_don_t_worry_heewon_ah_i_ll_make_it.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1472,
+      "height": 2196,
+      "aspect": 0.67,
+      "size_kb": 527.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0501.md",
+          "chapter_num": 501,
+          "chapter_title": "Ep. 96 - Demon-like Judge of Fire, I",
+          "category": "\"Part 5\"",
+          "line": 282,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Don't worry, Heewon-ah. I'll make it happen, no matter what",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "168"
+    },
+    {
+      "path": "images/orv/0503_torn_white_feathers_were_cascading.jpg",
+      "filename": "0503_torn_white_feathers_were_cascading.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1128,
+      "height": 1600,
+      "aspect": 0.7,
+      "size_kb": 182.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0503.md",
+          "chapter_num": 503,
+          "chapter_title": "Ep. 96 - Demon-like Judge of Fire, III",
+          "category": "\"Part 5\"",
+          "line": 286,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Torn white feathers were cascading downwards one by one",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "169"
+    },
+    {
+      "path": "images/orv/0507_the_broken_chains_clanged_in_the_empty.jpg",
+      "filename": "0507_the_broken_chains_clanged_in_the_empty.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1436,
+      "height": 3113,
+      "aspect": 0.46,
+      "size_kb": 903.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0507.md",
+          "chapter_num": 507,
+          "chapter_title": "Ep. 97 - The star that can't be seen, IV",
+          "category": "\"Part 5\"",
+          "line": 328,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The broken chains clanged in the empty air",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "170"
+    },
+    {
+      "path": "images/orv/0511_stories_clung_onto_me_and_stabbed_into.jpg",
+      "filename": "0511_stories_clung_onto_me_and_stabbed_into.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1456,
+      "height": 2048,
+      "aspect": 0.71,
+      "size_kb": 277.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0511.md",
+          "chapter_num": 511,
+          "chapter_title": "Ep. 98 - Have you protected all that you were supposed to protect, IV",
+          "category": "\"Part 5\"",
+          "line": 270,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Stories clung onto me and stabbed into my hand like sharp blades",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "171"
+    },
+    {
+      "path": "images/orv/0513_and_the_boy_slowly_raised_his_head_to.jpg",
+      "filename": "0513_and_the_boy_slowly_raised_his_head_to.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 729,
+      "height": 1024,
+      "aspect": 0.71,
+      "size_kb": 75.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0513.md",
+          "chapter_num": 513,
+          "chapter_title": "Ep. 99 - The Oldest Dream, II",
+          "category": "\"Part 5\"",
+          "line": 362,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "And the boy slowly raised his head to look back at me",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "172"
+    },
+    {
+      "path": "images/orv/0514_i_stared_helplessly_at_the_flying_blade.jpg",
+      "filename": "0514_i_stared_helplessly_at_the_flying_blade.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1758,
+      "aspect": 0.57,
+      "size_kb": 367.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0514.md",
+          "chapter_num": 514,
+          "chapter_title": "Ep. 99 - The Oldest Dream, III",
+          "category": "\"Part 5\"",
+          "line": 154,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I stared helplessly at the flying blade piece",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "173"
+    },
+    {
+      "path": "images/orv/0515_my_own_tragedy_couldn_t_even_compare_to.jpg",
+      "filename": "0515_my_own_tragedy_couldn_t_even_compare_to.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4096,
+      "height": 2896,
+      "aspect": 1.41,
+      "size_kb": 4189.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0515.md",
+          "chapter_num": 515,
+          "chapter_title": "Ep. 99 - The Oldest Dream, IV",
+          "category": "\"Part 5\"",
+          "line": 162,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "My own tragedy couldn't even compare to their pain",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "174"
+    },
+    {
+      "path": "images/orv/0516_the_only_person_who_didn_t_was_kim_dokja.jpg",
+      "filename": "0516_the_only_person_who_didn_t_was_kim_dokja.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1428,
+      "height": 1996,
+      "aspect": 0.72,
+      "size_kb": 343.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0516.md",
+          "chapter_num": 516,
+          "chapter_title": "Ep. 99 - The Oldest Dream, V",
+          "category": "\"Part 5\"",
+          "line": 384,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The only person who didn't was Kim Dokja",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "175"
+    },
+    {
+      "path": "images/orv/book/cover_516_episodes_99_epilogue_1.jpg",
+      "filename": "cover_516_episodes_99_epilogue_1.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1500,
+      "height": 2100,
+      "aspect": 0.71,
+      "size_kb": 402.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0516.md",
+          "chapter_num": 516,
+          "chapter_title": "Ep. 99 - The Oldest Dream, V",
+          "category": "\"Part 5\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part cover (Episodes 99-Epilogue 1)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "176"
+    },
+    {
+      "path": "images/orv/0517_my_vision_darkened_then_the_sights_of.jpg",
+      "filename": "0517_my_vision_darkened_then_the_sights_of.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1360,
+      "height": 806,
+      "aspect": 1.69,
+      "size_kb": 1429.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0517.md",
+          "chapter_num": 517,
+          "chapter_title": "Epilogue 1 - The World of Zero, I",
+          "category": "\"Part 5\"",
+          "line": 172,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "My vision darkened, then the sights of the world-line spread out like a kaleidoscope",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "177"
+    },
+    {
+      "path": "images/orv/book/cover_part_5_517_vol_2_epilogue_1_5.jpg",
+      "filename": "cover_part_5_517_vol_2_epilogue_1_5.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1060,
+      "height": 1546,
+      "aspect": 0.69,
+      "size_kb": 157.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0517.md",
+          "chapter_num": 517,
+          "chapter_title": "Epilogue 1 - The World of Zero, I",
+          "category": "\"Part 5\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Part 5, Volume 2 (Epilogue 1-5)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "178"
+    },
+    {
+      "path": "images/orv/0518_and_hell_began_from_then.jpg",
+      "filename": "0518_and_hell_began_from_then.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1680,
+      "height": 2400,
+      "aspect": 0.7,
+      "size_kb": 151.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0518.md",
+          "chapter_num": 518,
+          "chapter_title": "Epilogue 1 - The World of Zero, II",
+          "category": "\"Part 5\"",
+          "line": 84,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "And 'hell' began from then",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "179"
+    },
+    {
+      "path": "images/orv/0518_incarnation_yoo_joonghyuk_s_attribute.jpg",
+      "filename": "0518_incarnation_yoo_joonghyuk_s_attribute.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2484,
+      "height": 1846,
+      "aspect": 1.35,
+      "size_kb": 583.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0518.md",
+          "chapter_num": 518,
+          "chapter_title": "Epilogue 1 - The World of Zero, II",
+          "category": "\"Part 5\"",
+          "line": 234,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Incarnation 'Yoo Joonghyuk's' attribute, 'Pro Gamer' is awakening",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "180"
+    },
+    {
+      "path": "images/orv/0519_kim_dokja_felt_a_certain_corner_of_his.jpg",
+      "filename": "0519_kim_dokja_felt_a_certain_corner_of_his.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1991,
+      "height": 1021,
+      "aspect": 1.95,
+      "size_kb": 453.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0519.md",
+          "chapter_num": 519,
+          "chapter_title": "Epilogue 1 - The World of Zero, III",
+          "category": "\"Part 5\"",
+          "line": 340,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Kim Dokja felt a certain corner of his heart ache for some reason",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "181"
+    },
+    {
+      "path": "images/orv/0519_you_just_who_the_hell_are_you.jpg",
+      "filename": "0519_you_just_who_the_hell_are_you.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1222,
+      "height": 1000,
+      "aspect": 1.22,
+      "size_kb": 344.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0519.md",
+          "chapter_num": 519,
+          "chapter_title": "Epilogue 1 - The World of Zero, III",
+          "category": "\"Part 5\"",
+          "line": 488,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "You, just who the hell are you",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "182"
+    },
+    {
+      "path": "images/orv/0521_han_sooyoung_grabbed_yoo_sangah_s.jpg",
+      "filename": "0521_han_sooyoung_grabbed_yoo_sangah_s.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 756,
+      "height": 1058,
+      "aspect": 0.71,
+      "size_kb": 148.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0521.md",
+          "chapter_num": 521,
+          "chapter_title": "Epilogue 1 - The World of Zero, V",
+          "category": "\"Part 5\"",
+          "line": 140,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung grabbed Yoo Sangah's collars and shoved her against the wall",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "183"
+    },
+    {
+      "path": "images/orv/0522_the_running_man_soaked_from_head_to_toe.jpg",
+      "filename": "0522_the_running_man_soaked_from_head_to_toe.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2174,
+      "height": 2160,
+      "aspect": 1.01,
+      "size_kb": 255.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0522.md",
+          "chapter_num": 522,
+          "chapter_title": "Epilogue 1 - The World of Zero, VI",
+          "category": "\"Part 5\"",
+          "line": 178,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The running man soaked from head to toe in sweat glanced at her before returning his gaze back to the road",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "184"
+    },
+    {
+      "path": "images/orv/0525_tell_me_you_fool_if_i_continue_to.jpg",
+      "filename": "0525_tell_me_you_fool_if_i_continue_to.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1440,
+      "height": 2066,
+      "aspect": 0.7,
+      "size_kb": 215.0,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0525.md",
+          "chapter_num": 525,
+          "chapter_title": "Epilogue 1 - The World of Zero, IX",
+          "category": "\"Part 5\"",
+          "line": 244,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Tell me, you fool. If I continue to regress",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "185"
+    },
+    {
+      "path": "images/orv/book/cover_526.jpg",
+      "filename": "cover_526.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 800,
+      "height": 1720,
+      "aspect": 0.47,
+      "size_kb": 942.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0526.md",
+          "chapter_num": 526,
+          "chapter_title": "Epilogue 2 - Not found anywhere, I",
+          "category": "\"Part 5\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cover art (Chapter 526)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "186"
+    },
+    {
+      "path": "images/orv/0529_the_great_sage_smiled_his_pearly_white.jpg",
+      "filename": "0529_the_great_sage_smiled_his_pearly_white.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 921,
+      "height": 700,
+      "aspect": 1.32,
+      "size_kb": 58.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0529.md",
+          "chapter_num": 529,
+          "chapter_title": "Epilogue 2 - Not found anywhere, IV",
+          "category": "\"Part 5\"",
+          "line": 214,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The Great Sage smiled, his pearly-white teeth in full display",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "187"
+    },
+    {
+      "path": "images/orv/0530_the_pitch_black_particles_stained_her.jpg",
+      "filename": "0530_the_pitch_black_particles_stained_her.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1024,
+      "height": 648,
+      "aspect": 1.58,
+      "size_kb": 69.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0530.md",
+          "chapter_num": 530,
+          "chapter_title": "Epilogue 2 - Not found anywhere, V",
+          "category": "\"Part 5\"",
+          "line": 72,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The pitch-black particles stained her hand this time as well",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "188"
+    },
+    {
+      "path": "images/orv/0531_would_i_eventually_become_the_oldest.jpg",
+      "filename": "0531_would_i_eventually_become_the_oldest.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1575,
+      "height": 900,
+      "aspect": 1.75,
+      "size_kb": 94.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0531.md",
+          "chapter_num": 531,
+          "chapter_title": "Epilogue 2 - Not found anywhere, VI",
+          "category": "\"Part 5\"",
+          "line": 350,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Would I eventually become the 'Oldest Dream' I saw back then",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "189"
+    },
+    {
+      "path": "images/orv/0532_han_sooyoung_finally_figured_out_the.jpg",
+      "filename": "0532_han_sooyoung_finally_figured_out_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1200,
+      "height": 1600,
+      "aspect": 0.75,
+      "size_kb": 198.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0532.md",
+          "chapter_num": 532,
+          "chapter_title": "Epilogue 3 - Author's words, I",
+          "category": "\"Part 5\"",
+          "line": 300,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Han Sooyoung finally figured out the Dokkaebi King's true aim",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "190"
+    },
+    {
+      "path": "images/orv/book/cover_532.jpg",
+      "filename": "cover_532.jpg",
+      "book": "orv",
+      "folder": "book",
+      "role": "cover",
+      "width": 1000,
+      "height": 1392,
+      "aspect": 0.72,
+      "size_kb": 448.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0532.md",
+          "chapter_num": 532,
+          "chapter_title": "Epilogue 3 - Author's words, I",
+          "category": "\"Part 5\"",
+          "line": 2,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Cover art (Chapter 532)",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "191"
+    },
+    {
+      "path": "images/orv/0533_she_figured_it_must_ve_been_her_parents.jpg",
+      "filename": "0533_she_figured_it_must_ve_been_her_parents.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 2160,
+      "height": 3200,
+      "aspect": 0.68,
+      "size_kb": 750.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0533.md",
+          "chapter_num": 533,
+          "chapter_title": "Epilogue 3 - Author's words, II",
+          "category": "\"Part 5\"",
+          "line": 240,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She figured it must've been her parents again",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "192"
+    },
+    {
+      "path": "images/orv/0534_now_behold_isn_t_this_a_truly_perfect.jpg",
+      "filename": "0534_now_behold_isn_t_this_a_truly_perfect.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 4000,
+      "height": 3200,
+      "aspect": 1.25,
+      "size_kb": 879.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0534.md",
+          "chapter_num": 534,
+          "chapter_title": "Epilogue 3 - Author's words, III",
+          "category": "\"Part 5\"",
+          "line": 246,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Now, behold. Isn't this a truly perfect story",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "193"
+    },
+    {
+      "path": "images/orv/0535_she_spotted_kim_dokja_standing_on_the.jpg",
+      "filename": "0535_she_spotted_kim_dokja_standing_on_the.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 556,
+      "height": 800,
+      "aspect": 0.69,
+      "size_kb": 62.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0535.md",
+          "chapter_num": 535,
+          "chapter_title": "Epilogue 3 - Author's words, IV",
+          "category": "\"Part 5\"",
+          "line": 158,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "She spotted Kim Dokja standing on the platform",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "194"
+    },
+    {
+      "path": "images/orv/0537_go_on_ahead_i_shall_catch_up_to_you_soon.jpg",
+      "filename": "0537_go_on_ahead_i_shall_catch_up_to_you_soon.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 900,
+      "height": 633,
+      "aspect": 1.42,
+      "size_kb": 138.1,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0537.md",
+          "chapter_num": 537,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, II",
+          "category": "\"Part 5\"",
+          "line": 274,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Go on ahead! I shall catch up to you soon!",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "195"
+    },
+    {
+      "path": "images/orv/0539_the_sentences_protecting_kim_dokja_fell.jpg",
+      "filename": "0539_the_sentences_protecting_kim_dokja_fell.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1670,
+      "height": 1080,
+      "aspect": 1.55,
+      "size_kb": 305.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0539.md",
+          "chapter_num": 539,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, IV",
+          "category": "\"Part 5\"",
+          "line": 290,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "The sentences protecting Kim Dokja fell away one by one",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "196"
+    },
+    {
+      "path": "images/orv/0543_a_story_of_a_person_they_all_loved.jpg",
+      "filename": "0543_a_story_of_a_person_they_all_loved.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1524,
+      "height": 2526,
+      "aspect": 0.6,
+      "size_kb": 173.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0543.md",
+          "chapter_num": 543,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, VIII",
+          "category": "\"Part 5\"",
+          "line": 344,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "A story of a person they all loved",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "197"
+    },
+    {
+      "path": "images/orv/0543_great_sage_wielding_the_mic_delivered.jpg",
+      "filename": "0543_great_sage_wielding_the_mic_delivered.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 564,
+      "height": 867,
+      "aspect": 0.65,
+      "size_kb": 187.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0543.md",
+          "chapter_num": 543,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, VIII",
+          "category": "\"Part 5\"",
+          "line": 140,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Great Sage wielding the mic delivered an impassioned vibrato-filled roar",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "198"
+    },
+    {
+      "path": "images/orv/0543_two_of_them_walked_on_the_street_one.jpg",
+      "filename": "0543_two_of_them_walked_on_the_street_one.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 615,
+      "aspect": 1.63,
+      "size_kb": 94.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0543.md",
+          "chapter_num": 543,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, VIII",
+          "category": "\"Part 5\"",
+          "line": 88,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Two of them walked on the street, one sipping on the iced Americano",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "199"
+    },
+    {
+      "path": "images/orv/0545_yoo_joonghyuk_staring_at_that_spectacle.jpg",
+      "filename": "0545_yoo_joonghyuk_staring_at_that_spectacle.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1186,
+      "height": 1810,
+      "aspect": 0.66,
+      "size_kb": 121.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0545.md",
+          "chapter_num": 545,
+          "chapter_title": "Epilogue 4 - The Omniscient Reader's Viewpoint, X",
+          "category": "\"Part 5\"",
+          "line": 248,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk staring at that spectacle for a long while spoke in passing",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "200"
+    },
+    {
+      "path": "images/orv/0549_i_pray_that_we_don_t_have_to_run_into.jpg",
+      "filename": "0549_i_pray_that_we_don_t_have_to_run_into.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 529,
+      "aspect": 1.89,
+      "size_kb": 87.2,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0549.md",
+          "chapter_num": 549,
+          "chapter_title": "Epilogue 5 - The Eternity and Epilogue, IV",
+          "category": "\"Part 5\"",
+          "line": 212,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I pray that we don't have to run into each other again",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "201"
+    },
+    {
+      "path": "images/orv/0550_i_ve_completely_forgotten_about_it.jpg",
+      "filename": "0550_i_ve_completely_forgotten_about_it.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1000,
+      "height": 1220,
+      "aspect": 0.82,
+      "size_kb": 285.7,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0550.md",
+          "chapter_num": 550,
+          "chapter_title": "Epilogue 5 - The Eternity and Epilogue, V",
+          "category": "\"Part 5\"",
+          "line": 296,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "I've completely forgotten about it. There was something like that, wasn't there",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "202"
+    },
+    {
+      "path": "images/orv/0551_while_thinking_about_those_sentences.jpg",
+      "filename": "0551_while_thinking_about_those_sentences.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1080,
+      "height": 1480,
+      "aspect": 0.73,
+      "size_kb": 449.8,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0551.md",
+          "chapter_num": 551,
+          "chapter_title": "Epilogue 5 - The Eternity and Epilogue (Complete)",
+          "category": "\"Part 5\"",
+          "line": 448,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "While thinking about those sentences, Han Sooyoung grinned like an idiot",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "203"
+    },
+    {
+      "path": "images/orv/0551_yoo_joonghyuk_slowly_closed_his_eyes.jpg",
+      "filename": "0551_yoo_joonghyuk_slowly_closed_his_eyes.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 682,
+      "height": 1024,
+      "aspect": 0.67,
+      "size_kb": 113.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [
+        {
+          "book": "orv",
+          "chapter_file": "chapters/orv/fan/0551.md",
+          "chapter_num": 551,
+          "chapter_title": "Epilogue 5 - The Eternity and Epilogue (Complete)",
+          "category": "\"Part 5\"",
+          "line": 98,
+          "kind": "cover",
+          "gallery_section": "",
+          "alt": "Yoo Joonghyuk slowly closed his eyes, before opening them again",
+          "context_before": "",
+          "context_after": ""
+        }
+      ],
+      "visual": {},
+      "id": "204"
+    },
+    {
+      "path": "images/orv/cover.jpg",
+      "filename": "cover.jpg",
+      "book": "orv",
+      "folder": "",
+      "role": "cover",
+      "width": 1338,
+      "height": 1920,
+      "aspect": 0.7,
+      "size_kb": 360.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "id": "205"
+    },
+    {
+      "path": "images/side/cover.jpg",
+      "filename": "cover.jpg",
+      "book": "side",
+      "folder": "",
+      "role": "cover",
+      "width": 800,
+      "height": 1114,
+      "aspect": 0.72,
+      "size_kb": 222.4,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "id": "206"
+    },
+    {
+      "path": "images/misc/0375_you_fool_you_must_be_kim_dokja_2.jpg",
+      "filename": "0375_you_fool_you_must_be_kim_dokja_2.jpg",
+      "book": "misc",
+      "folder": "",
+      "role": "unreferenced",
+      "width": 1214,
+      "height": 2000,
+      "aspect": 0.61,
+      "size_kb": 162.9,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "art": {
+        "title": "You fool. You must be Kim Dokja (alternate 1)",
+        "tags": [
+          "alternate"
+        ]
+      },
+      "id": "207"
+    },
+    {
+      "path": "images/misc/0375_you_fool_you_must_be_kim_dokja_3.jpg",
+      "filename": "0375_you_fool_you_must_be_kim_dokja_3.jpg",
+      "book": "misc",
+      "folder": "",
+      "role": "unreferenced",
+      "width": 2898,
+      "height": 1446,
+      "aspect": 2.0,
+      "size_kb": 478.3,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "art": {
+        "title": "You fool. You must be Kim Dokja (alternate 2)",
+        "tags": [
+          "alternate"
+        ]
+      },
+      "id": "208"
+    },
+    {
+      "path": "images/misc/0519_by_the_way_ahjussi_you_think_santa.jpg",
+      "filename": "0519_by_the_way_ahjussi_you_think_santa.jpg",
+      "book": "misc",
+      "folder": "",
+      "role": "unreferenced",
+      "width": 1080,
+      "height": 1376,
+      "aspect": 0.78,
+      "size_kb": 97.5,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "art": {
+        "title": "By the way ahjussi, you think Santa Claus is a Constellation?"
+      },
+      "id": "209"
+    },
+    {
+      "path": "images/misc/han_sooyoung_fanart_1.jpg",
+      "filename": "han_sooyoung_fanart_1.jpg",
+      "book": "misc",
+      "folder": "",
+      "role": "unreferenced",
+      "width": 736,
+      "height": 1142,
+      "aspect": 0.64,
+      "size_kb": 127.6,
+      "has_alpha_cutout": false,
+      "chapter_credits_hint": [],
+      "placements": [],
+      "visual": {},
+      "art": {
+        "kind": "fan",
+        "title": "Han Sooyoung (fan art)",
+        "characters": [
+          "han_sooyoung"
+        ]
+      },
+      "id": "210"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+/* Default EPUB 3 Stylesheet (ORV-Reader) */
+
+@page {
+  margin: 10px;
+}
+
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+em,
+img,
+strong,
+sub,
+sup,
+ol,
+ul,
+li,
+figure,
+figcaption,
+section,
+header,
+nav {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+/* Do NOT hardcode text/background color so e-reader light/sepia/dark themes work natively */
+html {
+  font-family: Georgia, serif;
+}
+
+sup {
+  vertical-align: super;
+  font-size: smaller;
+}
+
+sub {
+  vertical-align: sub;
+  font-size: smaller;
+}
+
+/* Headings: centered small-caps matching the website */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  width: auto;
+  max-width: 90%;
+  text-indent: 0;
+  margin: 1.2em auto 1em auto;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid currentColor;
+  font-variant: small-caps;
+  page-break-after: avoid;
+  break-after: avoid;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+h1 {
+  margin-top: 2em;
+  font-size: 1.9em;
+  line-height: 1.35;
+  page-break-before: always;
+  break-before: page;
+}
+
+h2 {
+  font-size: 1.55em;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.25em;
+  margin-top: 1.4em;
+}
+
+h4,
+h5,
+h6 {
+  border-bottom: none;
+  font-size: 1.1em;
+}
+
+p {
+  widows: 2;
+  orphans: 2;
+  margin: 0.9em 0;
+  line-height: 1.5;
+}
+
+em,
+em em em,
+em em em em em {
+  font-style: italic;
+}
+
+em em,
+em em em em {
+  font-style: normal;
+}
+
+q {
+  quotes: "“" "”" "‘" "’";
+}
+
+ol,
+ul {
+  margin: 0.9em 0 0.9em 1.7em;
+}
+
+blockquote {
+  margin: 1em 0 1em 1.7em;
+}
+
+code {
+  font-family: Menlo, Monaco, "Lucida Console", Consolas, monospace;
+  font-size: 85%;
+  white-space: pre-wrap;
+}
+
+pre {
+  margin: 1em 0;
+  overflow: auto;
+}
+
+table {
+  margin: 1em 0;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  padding: 0.25em 0.5em;
+}
+
+/* Table of contents hierarchy */
+nav#toc > ol,
+nav#landmarks > ol {
+  padding-left: 0;
+  margin-left: 0;
+}
+
+nav#toc ol ol {
+  margin-left: 1.25em;
+  padding-left: 0;
+}
+
+nav#toc ol ol ol {
+  margin-left: 1.25em;
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+
+nav#toc ol li,
+nav#landmarks ol li {
+  list-style-type: none;
+  margin: 0.25em 0;
+  padding: 0;
+}
+
+nav#toc > ol > li {
+  margin-top: 0.7em;
+}
+
+nav#toc > ol > li > a {
+  font-weight: bold;
+}
+
+nav#toc a {
+  text-decoration: none;
+}
+
+#TOC li {
+  list-style: none;
+}
+
+#TOC a:not(:hover) {
+  text-decoration: none;
+}
+
+a.footnote-ref {
+  vertical-align: super;
+}
+
+/* Ornamental gothic scene divider (theme-safe, no hardcoded background color) */
+hr {
+  border: none;
+  border-top: 1px solid currentColor;
+  width: 35%;
+  margin: 2em auto;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+}
+
+.epub-sep {
+  text-align: center;
+  margin: 1.6em auto 0.6em auto;
+  font-size: 1.25em;
+  line-height: 1;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* Compact inline chapter footer (replaces bulky 2-bullet list) */
+.epub-footer {
+  text-align: center;
+  font-size: 0.85em;
+  margin: 0.6em auto 1.4em auto;
+  opacity: 0.8;
+  page-break-before: avoid;
+  break-before: avoid;
+}
+
+.epub-footer a {
+  text-decoration: none;
+}
+
+/* Hide only the heading text — never collapse enclosing <section class="epub-invis"> (fixes #2843) */
+h1.epub-invis,
+h2.epub-invis,
+section.epub-invis > h1,
+section.epub-invis > h2 {
+  display: none;
+}
+
+.epub-page-break {
+  page-break-before: always;
+  break-before: page;
+}
+
+.epub-no-break {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.epub-small {
+  font-size: 0.8em;
+}
+
+/* Images & captions: keep strictly together across screen sizes */
+figure {
+  display: block;
+  margin: 1.2em auto;
+  width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  max-height: 85%;
+  max-height: 80vh;
+  display: block;
+  margin: 0 auto;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure img {
+  margin-bottom: 0.35em;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+figcaption {
+  margin-top: 0.35em;
+  margin-bottom: 0.8em;
+  font-size: 0.85em;
+  text-align: center;
+  opacity: 0.85;
+  font-style: italic;
+  line-height: 1.3;
+  page-break-before: avoid;
+  break-before: avoid;
+}
+
+.hidden-caption + figcaption {
+  display: none;
+}
+
+/* Gallery plates: 1 image + caption per page for smooth e-ink pagination */
+figure.gallery-plate {
+  page-break-before: always;
+  break-before: page;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  margin: 0.5em auto;
+}
+
+figure.gallery-plate img,
+img.gallery-plate {
+  max-width: 100%;
+  max-height: 82%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+}
+
+/* Transparent/white-background concept sheets: safe light plate in dark mode */
+img.plate-cutout {
+  background-color: #f5f5f5;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+/* Full-bleed centered SVG volume covers */
+.vol-cover-wrap {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  page-break-before: always;
+  break-before: page;
+  page-break-after: always;
+  break-after: page;
+  height: 98vh;
+}
+
+.vol-cover-wrap svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#footnotes hr {
+  display: block;
+  width: 35%;
+  margin: 1.5em auto;
+}
+
+/* --- ORV blocks (made by scripts/assets/orv.lua, see contributing.md) ---
+   Borders use currentColor so e-reader light, sepia and dark themes keep working. */
+.orv_system,
+.orv_window,
+.orv_box,
+.orv_constellation,
+.orv_outergod,
+.orv_quote,
+.orv_notice {
+  margin: 0.9em auto;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.orv_system p,
+.orv_window p,
+.orv_box p,
+.orv_constellation p,
+.orv_outergod p,
+.orv_quote p,
+.orv_notice p {
+  text-indent: 0;
+  margin: 0.25em 0;
+}
+
+/* [System messages]: a centred box */
+.orv_system {
+  width: 85%;
+  padding: 0.35em 0.7em;
+  border: 1px solid;
+  border-radius: 0.3em;
+  text-align: center;
+}
+
+/* Scenario and status windows: a framed panel with a title bar */
+.orv_window {
+  width: 90%;
+  padding: 0.5em 0.8em;
+  border: 2px solid;
+  border-radius: 0.4em;
+  text-align: left;
+}
+
+.orv_window .orv_system {
+  width: 95%;
+}
+
+.orv_window_title p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding-bottom: 0.3em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid;
+}
+
+/* [Constellation speech]: brackets on both sides */
+.orv_constellation {
+  width: 85%;
+  padding: 0.2em 0.9em;
+  border-left: 0.2em solid;
+  border-right: 0.2em solid;
+  border-radius: 0.3em;
+  text-align: center;
+}
+
+/* 【Outer God speech】: a rounded double frame */
+.orv_outergod {
+  width: 85%;
+  padding: 0.35em 1em;
+  border: 3px double;
+  border-radius: 1em;
+  text-align: center;
+}
+
+/* 「Quotes and book passages」: rules above and below */
+.orv_quote {
+  width: 85%;
+  padding: 0.3em 0.6em;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+  text-align: center;
+}
+
+/* Translator and editor notes */
+.orv_notice p {
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+.orv_notice p:first-child:before {
+  content: "Note: ";
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Generic boxes */
+.orv_box {
+  padding: 0.4em 0.8em;
+  border: 1px solid;
+}
