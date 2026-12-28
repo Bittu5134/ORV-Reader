@@ -1,0 +1,167 @@
+---
+pagination:
+  data: catalog.pages
+  size: 1
+  alias: p
+  addAllPagesToCollections: false
+permalink: "{{ p.url }}.html"
+eleventyComputed:
+  title: "Ch {{ p.slug }}: {{ p.title | safe }} - {{ p.bookShort | safe }}"
+---
+{%- from "partials/icons.njk" import icon -%}
+{%- set book = catalog.bookById[p.bookId] -%}
+{%- set epub = epubs.base + (epubs.legacy[p.bookId] if p.variant.kind == "auto" else p.bookId + "_" + p.variant.id + ".epub") -%}
+<!doctype html>
+<html lang="{{ p.lang }}" data-theme="dark" data-system="alert" data-window="hologram" data-constellation="brackets" data-outergod="brackets" data-quote="brackets" data-notice="highlight">
+<head>
+  {% set canonical = p.canonical %}{% set description = p.bookTitle + " chapter " + p.slug + ": " + p.title + ". Read online at ORV-Reader." %}{% set ogType = "article" %}{% set themeColor = "#18191f" %}
+  {% include "partials/head.njk" %}
+  <link rel="preload" href="/assets/fonts/Bookerly.woff2" as="font" type="font/woff2" crossorigin>
+  {% if p.prev %}<link rel="prev" href="{{ p.prev.url }}">{% endif %}
+  {% if p.next %}<link rel="next" href="{{ p.next.url }}"><link rel="prefetch" href="{{ p.next.url }}">{% endif %}
+  <meta name="twitter:label1" content="Reading time"><meta name="twitter:data1" content="{{ p.words | readingMinutes }} min read">
+  {% include "partials/reader-boot.njk" %}
+</head>
+<body class="reader">
+  <div class="progress" aria-hidden="true"></div>
+  <a class="sr-only-focusable fixed top-2 left-2 z-[100] bg-[var(--accent)] px-3 py-2 text-[var(--accent-ink)]" href="#chapter">Skip to chapter</a>
+
+  <header class="r-bar">
+    <nav class="r-bar-in" aria-label="Reader">
+      <a class="r-btn" href="{{ p.variant.listUrl }}" title="Chapter list (H)" aria-label="Back to {{ p.bookShort }} chapter list" data-key="h">{{ icon("back") }}</a>
+      <span class="flex-1"></span>
+      <button type="button" class="r-btn" command="show-modal" commandfor="toc-dialog" title="Contents (T)" aria-label="Contents" data-key="t">{{ icon("list") }}</button>
+      {% if p.discussion %}<a class="r-btn" href="#comments" title="Comments (C)" aria-label="Comments" data-key="c">{{ icon("chat") }}</a>{% endif %}
+      <button type="button" class="r-btn" command="show-modal" commandfor="download-dialog" title="Download" aria-label="Download">{{ icon("download") }}</button>
+      <button type="button" class="r-btn" command="show-modal" commandfor="edit-dialog" title="Edit (E)" aria-label="Edit this chapter" data-key="e">{{ icon("edit") }}</button>
+      <button type="button" class="r-btn" data-fullscreen title="Fullscreen (F)" aria-label="Fullscreen" data-key="f">{{ icon("fullscreen") }}</button>
+      <button type="button" class="r-btn" command="show-modal" commandfor="settings-dialog" title="Settings (S)" aria-label="Reader settings" data-key="s">{{ icon("settings") }}</button>
+    </nav>
+  </header>
+  <button type="button" class="r-btn r-fab" command="show-modal" commandfor="settings-dialog" aria-label="Reader settings">{{ icon("menu") }}</button>
+
+  {% if p.fallback %}
+  <p class="r-note" role="note"><span>This chapter isn't translated into your language yet, so it's shown in {{ p.tlName }}.</span></p>
+  {% endif %}
+  <div class="r-note" data-pref-banner hidden></div>
+
+  <script type="application/json" id="reader-data">{{ {
+      book: p.bookId, slug: p.slug, variant: p.variant.id, kind: p.variant.kind, tl: p.tl, tlName: p.tlName,
+      toc: p.variant.tocUrl, url: p.url, title: p.title, choices: p.choices, discussion: p.discussion,
+      variants: book.variantLinks
+    } | jsonScript | safe }}</script>
+
+  <main id="chapter" class="r-card">
+    <header class="r-head">
+      <img class="r-ornament" src="/assets/img/banner.webp" width="800" height="381" alt="">
+      <h1 class="r-title">Ch {{ p.slug }}: {{ p.title }}</h1>
+      <p class="r-meta">
+        <span>{{ p.words | number }} words · ~{{ p.words | readingMinutes }} min read</span>
+        {% if p.choices.length > 1 %}
+        <button type="button" class="r-chip" command="show-modal" commandfor="tl-dialog" aria-label="Translation: {{ p.tlName }}. Change translation">{{ icon("translate") }}{% if p.variant.kind == "auto" %}Auto · {% endif %}{{ p.tlName }}</button>
+        {% else %}<span>{{ p.tlName }}</span>{% endif %}
+      </p>
+    </header>
+
+    <article class="chapter-text" lang="{{ p.lang }}">
+      {{ p.fragment | fragment | safe }}
+    </article>
+
+    {% if p.gap %}
+    <p class="r-note !mx-0 !mt-10" role="note">
+      <span>Chapter{% if p.gap.from != p.gap.to %}s {{ p.gap.from }}–{{ p.gap.to }} aren't{% else %} {{ p.gap.from }} isn't{% endif %} in {{ p.tlName }} yet.</span>
+      <a href="{{ p.gap.url }}">Read chapter {{ p.gap.from }} in another translation</a>
+    </p>
+    {% endif %}
+
+    <nav class="r-nav" aria-label="Chapter navigation">
+      {% if p.prev %}<a class="r-nav-btn" href="{{ p.prev.url }}" rel="prev" data-nav="prev" title="{{ p.prev.title }}">{{ icon("prev") }}<span>Previous</span></a>
+      {% else %}<a class="r-nav-btn" href="{{ p.variant.listUrl }}">{{ icon("list") }}<span>Contents</span></a>{% endif %}
+      <span class="r-pos">{{ p.position }} / {{ p.total }}</span>
+      {% if p.next %}<a class="r-nav-btn" href="{{ p.next.url }}" rel="next" data-nav="next" title="{{ p.next.title }}"><span>Next</span>{{ icon("next") }}</a>
+      {% else %}<a class="r-nav-btn" href="{{ p.variant.listUrl }}"><span>Contents</span>{{ icon("list") }}</a>{% endif %}
+    </nav>
+  </main>
+
+  <div class="r-extra" data-info-banner hidden></div>
+
+  {% if p.discussion %}
+  <section id="comments" class="r-comments" aria-label="Comments">
+    <button type="button" class="show-comments" data-show-comments>{{ icon("chat") }}<span>Show Comments</span></button>
+    <div data-comments-body hidden>
+      <div class="c-hint" data-c-hint hidden>
+        <p data-c-msg>Comments not loading? Sign in with GitHub or open the thread directly.</p>
+        <div class="flex flex-wrap gap-2">
+          <a class="solid-btn" data-c-login href="https://giscus.app/api/oauth/authorize">{{ icon("login") }}Sign in</a>
+          <a class="ghost-btn" href="https://github.com/{{ site.repo }}/discussions/{{ p.discussion }}" target="_blank" rel="noopener">GitHub {{ icon("open") }}</a>
+        </div>
+      </div>
+      <div data-giscus data-term="{{ p.discussion }}" data-repo="{{ site.giscus.repo }}" data-repo-id="{{ site.giscus.repoId }}" data-category="{{ site.giscus.category }}" data-category-id="{{ site.giscus.categoryId }}"></div>
+    </div>
+  </section>
+  {% endif %}
+
+  <dialog id="toc-dialog" class="sheet" closedby="any" aria-labelledby="toc-title">
+    <div class="sheet-head">
+      <h2 id="toc-title">Contents</h2>
+      <button type="button" class="icon-btn" command="close" commandfor="toc-dialog" aria-label="Close">{{ icon("close") }}</button>
+    </div>
+    <div class="flex gap-2 border-b border-[var(--line)] p-3">
+      <label class="min-w-0 flex-1"><span class="sr-only">Filter chapters</span>
+        <input type="search" class="search" placeholder="Search title or number" data-toc-filter autocomplete="off" autofocus></label>
+      {% if book.variants.length > 1 %}
+      <label><span class="sr-only">Translation</span>
+        <select class="search !w-auto" data-toc-variant>
+          {% for o in book.variants %}<option value="{{ o.id }}" {% if o.id == p.variant.id %}selected{% endif %}>{{ o.label }}</option>{% endfor %}
+        </select></label>
+      {% endif %}
+    </div>
+    <div class="overflow-y-auto overscroll-contain" data-toc-body>
+      <p class="p-6 text-center text-sm text-[var(--muted)]">Loading chapters…</p>
+    </div>
+  </dialog>
+
+  <dialog id="tl-dialog" class="sheet" closedby="any" aria-labelledby="tl-title">
+    <div class="sheet-head">
+      <h2 id="tl-title">{{ icon("translate", "size-5") }}Translation</h2>
+      <button type="button" class="icon-btn" command="close" commandfor="tl-dialog" aria-label="Close">{{ icon("close") }}</button>
+    </div>
+    <div class="sheet-body grid gap-2">
+      <p class="mb-1 text-sm text-[var(--muted)]">Translations that have this chapter. Your choice is remembered for this book.</p>
+      {% for c in p.choices %}
+      <a class="big-link" href="{{ c.url }}" data-tl-choice="{{ c.id }}" {% if c.active %}aria-current="page"{% endif %}>
+        <span><b>{{ c.label }}</b><small>{% if c.auto %}Best available translation for each chapter{% else %}Always this translation{% endif %}</small></span>{{ icon("arrow") }}</a>
+      {% endfor %}
+    </div>
+  </dialog>
+
+  <dialog id="download-dialog" class="sheet" closedby="any" aria-labelledby="dl-title">
+    <div class="sheet-head">
+      <h2 id="dl-title">Download</h2>
+      <button type="button" class="icon-btn" command="close" commandfor="download-dialog" aria-label="Close">{{ icon("close") }}</button>
+    </div>
+    <div class="sheet-body grid gap-2">
+      <a class="big-link" href="{{ epub }}"><span><b>{{ p.bookShort }} EPUB</b><small>{{ p.variant.label }} · whole book with illustrations</small></span>{{ icon("download") }}</a>
+      <a class="big-link" href="/download"><span><b>All downloads</b><small>Every book and translation</small></span>{{ icon("arrow") }}</a>
+      <button type="button" class="big-link" data-print><span><b>Print this chapter</b><small>Or save it as a PDF</small></span>{{ icon("print") }}</button>
+    </div>
+  </dialog>
+
+  <dialog id="edit-dialog" class="sheet" closedby="any" aria-labelledby="edit-title">
+    <div class="sheet-head">
+      <h2 id="edit-title">Contribute</h2>
+      <button type="button" class="icon-btn" command="close" commandfor="edit-dialog" aria-label="Close">{{ icon("close") }}</button>
+    </div>
+    <div class="sheet-body grid gap-2">
+      <a class="big-link" href="https://github.com/{{ site.repo }}/edit/{{ site.branch }}/{{ p.sourcePath }}" target="_blank" rel="noopener"><span><b>Edit this chapter on GitHub</b><small>{{ p.sourcePath }}</small></span>{{ icon("github") }}</a>
+      <a class="big-link" href="https://github.com/{{ site.repo }}/blob/{{ site.branch }}/contributing.md#formatting" target="_blank" rel="noopener"><span><b>How to format text</b><small>System messages, windows, constellations</small></span>{{ icon("open") }}</a>
+      <a class="big-link" href="https://github.com/{{ site.repo }}/blob/{{ site.branch }}/contributing.md" target="_blank" rel="noopener"><span><b>Read this first</b><small>Contribution guide</small></span>{{ icon("open") }}</a>
+      <a class="big-link" href="{{ site.discord }}" target="_blank" rel="noopener"><span><b>Report a problem</b><small>On the Discord server</small></span>{{ icon("discord") }}</a>
+    </div>
+  </dialog>
+
+  {% include "partials/reader-settings.njk" %}
+
+  <script type="module" src="{% asset 'reader.js' %}"></script>
+</body>
+</html>

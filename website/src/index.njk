@@ -1,0 +1,33 @@
+---
+layout: layouts/site.njk
+title: ORV-Reader
+permalink: /index.html
+---
+{%- from "partials/icons.njk" import icon -%}
+<div class="flex w-full max-w-3xl shrink-0 flex-col items-center gap-6 pt-6 md:pt-2">
+  <h1 class="w-full max-w-[31.25rem]"><img src="/assets/img/banner.webp" width="800" height="381" alt="ORV-Reader: Omniscient Reader's Viewpoint" fetchpriority="high" class="w-full"></h1>
+
+  <figure class="bracket w-full max-w-[37.5rem] text-center">
+    <blockquote class="font-mono text-sm uppercase leading-relaxed text-ink-2 md:text-lg">“{{ site.quote }}”</blockquote>
+  </figure>
+
+  <nav class="flex w-full flex-wrap justify-center gap-4" aria-label="Primary">
+    <a href="/stories/" class="btn-frame min-w-[12.5rem] max-w-[17.5rem] flex-1">{{ icon("book") }}<span>Start Reading</span></a>
+    <a href="/download" class="btn-frame min-w-[12.5rem] max-w-[17.5rem] flex-1">{{ icon("download") }}<span>Download EPUB</span></a>
+  </nav>
+
+  <p data-continue hidden class="max-w-full truncate font-mono text-sm text-ink-3">
+    Continue <a class="text-star underline" href="/"></a>
+  </p>
+</div>
+
+<footer class="mt-auto flex w-full shrink-0 flex-col items-center gap-6 pt-8 pb-4">
+  <p class="text-center text-ink-2">Made by <a href="https://github.com/Bittu5134/" class="font-bold text-white hover:underline">Bittu5134</a></p>
+  <nav class="flex justify-center gap-[clamp(1rem,5vw,2.5rem)]" aria-label="More">
+    {% for l in [["/gallery/","image","Gallery","hover:text-gold"],["/donate","heart","Donate","hover:text-ember"],[site.discord,"discord","Discord","hover:text-discord"],["https://github.com/" + site.repo + "#readme","info","Info","hover:text-info"]] %}
+    <a href="{{ l[0] }}" class="flex flex-col items-center gap-1.5 text-white no-underline transition-colors {{ l[3] }}">
+      {{ icon(l[1], "size-7 md:size-6") }}<span class="text-xs uppercase tracking-wider">{{ l[2] }}</span>
+    </a>
+    {% endfor %}
+  </nav>
+</footer>

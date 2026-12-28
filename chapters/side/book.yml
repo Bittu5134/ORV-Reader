@@ -1,0 +1,15 @@
+# Book info shown on the website. Chapters live in ./<tl>/NNNN.md
+id: side
+order: 3
+title: "Omniscient Reader's Viewpoint: One Shots"
+shortTitle: "One Shots"
+label: "One Shot Stories"
+author: "Sing-Shong"
+status: Completed
+defaultLang: en
+cover: /assets/images/covers/side.webp
+description: >-
+  A collection of short stories released after the main novel. They can be read any time after finishing the main story.
+sections:
+  - id: oneshots
+    title: "One Shots"

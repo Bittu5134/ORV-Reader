@@ -1,0 +1,114 @@
+{%- from "partials/icons.njk" import icon -%}
+{#- Reader settings: the original reader's options, laid out like LOTM's settings dialog. Wired by assets/js/settings.ts -#}
+<dialog id="settings-dialog" class="sheet wide" closedby="any" aria-labelledby="settings-title">
+  <div class="sheet-head">
+    <h2 id="settings-title">{{ icon("settings", "size-5") }}Settings</h2>
+    <div class="flex items-center gap-2">
+      <button type="button" class="ghost-btn" form="settings-form" data-reset>Reset</button>
+      <button type="button" class="icon-btn" command="close" commandfor="settings-dialog" aria-label="Close" autofocus>{{ icon("close") }}</button>
+    </div>
+  </div>
+  <form id="settings-form" class="sheet-body" data-settings>
+    <div class="set-grid">
+      <div class="set-col">
+        <h3 class="set-h">Appearance</h3>
+        <label class="field"><span class="lbl">Theme</span>
+          <select name="theme">
+            <optgroup label="Dark">
+              <option value="dark">Dark (classic)</option>
+              <option value="starstream">Starstream</option>
+              <option value="midnight">Midnight</option>
+              <option value="dark-sepia">Dark Sepia</option>
+              <option value="dark-paper">Dark Paper</option>
+              <option value="dark-forest">Dark Forest</option>
+              <option value="dark-lavender">Dark Lavender</option>
+              <option value="dark-pastel">Dark Pastel</option>
+            </optgroup>
+            <optgroup label="Light">
+              <option value="light">Light</option>
+              <option value="paper">Paper</option>
+              <option value="sepia">Sepia</option>
+              <option value="forest">Forest</option>
+              <option value="lavender">Lavender</option>
+              <option value="pastel">Pastel</option>
+            </optgroup>
+          </select></label>
+        <label class="field"><span class="lbl">Font</span>
+          <select name="font">
+            <optgroup label="Book fonts">
+              {% for f in ["Bookerly", "EB Garamond", "Crimson Pro", "Alegreya"] %}<option value="{{ f }}">{{ f }}</option>{% endfor %}
+            </optgroup>
+            <optgroup label="System fonts">
+              {% for f in ["Georgia", "Times New Roman", "Verdana", "Arial", "Tahoma", "Trebuchet MS", "Lucida Sans Unicode", "Courier New", "Arial Black", "Impact"] %}<option value="{{ f }}">{{ f }}</option>{% endfor %}
+              <option value="system-ui">System UI</option>
+              <option value="serif">Serif</option>
+              <option value="sans-serif">Sans-serif</option>
+              <option value="monospace">Monospace</option>
+            </optgroup>
+          </select></label>
+        <label class="toggle">Solid page background <input type="checkbox" switch role="switch" name="card"></label>
+        <label class="toggle">Emblem above the title <input type="checkbox" switch role="switch" name="ornament"></label>
+
+        <h3 class="set-h mt-3">Rich text</h3>
+        <label class="toggle">Style in-novel messages <input type="checkbox" switch role="switch" name="rich"></label>
+        {% set kinds = [
+          ["system", "System messages", [["plain","Plain"],["brackets","Brackets"],["hologram","Hologram"],["box","Box"],["alert","Alert"]]],
+          ["window", "System windows", [["plain","Plain"],["brackets","Brackets"],["hologram","Hologram"],["box","Box"],["alert","Alert"]]],
+          ["constellation", "Constellation speech", [["plain","Plain"],["brackets","Brackets"],["alert","Alert"]]],
+          ["outergod", "Outer God speech", [["plain","Plain"],["brackets","Brackets"],["alert","Alert"]]],
+          ["quote", "Quotes", [["plain","Plain"],["brackets","Brackets"],["alert","Alert"]]],
+          ["notice", "Translator notes", [["plain","Plain"],["highlight","Highlighted"],["alert","Alert"]]]
+        ] %}
+        <div class="grid gap-3 sm:grid-cols-2">
+          {% for k in kinds %}
+          <label class="field"><span class="lbl">{{ k[1] }}</span>
+            <select name="style-{{ k[0] }}">{% for o in k[2] %}<option value="{{ o[0] }}">{{ o[1] }}</option>{% endfor %}</select></label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="set-col">
+        <h3 class="set-h">Readability</h3>
+        <div class="grid grid-cols-2 gap-4">
+          <label class="field"><span class="lbl">Size <output name="size-out"></output></span>
+            <input type="range" name="size" min="12" max="40" step="1"></label>
+          <label class="field"><span class="lbl">Line height <output name="lh-out"></output></span>
+            <input type="range" name="lh" min="1" max="3" step="0.05"></label>
+          <label class="field"><span class="lbl">Weight <output name="weight-out"></output></span>
+            <input type="range" name="weight" min="200" max="900" step="50"></label>
+          <label class="field"><span class="lbl">Paragraph gap <output name="gap-out"></output></span>
+            <input type="range" name="gap" min="0" max="2.5" step="0.1"></label>
+        </div>
+        <label class="field"><span class="lbl">Page width <output name="width-out"></output></span>
+          <input type="range" name="width" min="28" max="80" step="1"></label>
+        <fieldset class="field"><legend class="lbl mb-1.5">Alignment</legend>
+          <div class="seg">
+            {% for a in ["left", "center", "right", "justify"] %}
+            <label title="Align {{ a }}"><input type="radio" name="align" value="{{ a }}" aria-label="Align {{ a }}">{{ icon("align-" + a) }}</label>
+            {% endfor %}
+          </div>
+        </fieldset>
+        <label class="toggle">Indent paragraphs <input type="checkbox" switch role="switch" name="indent"></label>
+        <label class="toggle">Hyphenate words <input type="checkbox" switch role="switch" name="hyphens"></label>
+
+        <h3 class="set-h mt-3">Interface</h3>
+        <button type="button" class="ghost-btn justify-center" data-fullscreen>{{ icon("fullscreen") }}Toggle fullscreen</button>
+        <label class="toggle">Show top bar <input type="checkbox" switch role="switch" name="bar"></label>
+        <label class="toggle">Keep top bar on screen <input type="checkbox" switch role="switch" name="sticky"></label>
+        <label class="toggle">Reading progress line <input type="checkbox" switch role="switch" name="progress"></label>
+        <label class="toggle">Info banner <input type="checkbox" switch role="switch" name="banner"></label>
+        <label class="toggle">Comments <input type="checkbox" switch role="switch" name="comments"></label>
+        <label class="toggle" data-wake-row>Keep screen awake <input type="checkbox" switch role="switch" name="wake"></label>
+      </div>
+    </div>
+
+    <div class="mt-8 hidden md:block">
+      <h3 class="set-h mb-3">Keyboard shortcuts</h3>
+      <div class="kbds">
+        {% for k in [[["→","N"],"Next chapter"],[["←","P"],"Previous chapter"],[["T"],"Contents"],[["S"],"Settings"],[["E"],"Edit chapter"],[["C"],"Comments"],[["F"],"Fullscreen"],[["H"],"Chapter list"],[["Esc"],"Close dialog"]] %}
+        <div><span>{{ k[1] }}</span><span>{% for key in k[0] %}{% if not loop.first %} / {% endif %}<kbd>{{ key }}</kbd>{% endfor %}</span></div>
+        {% endfor %}
+      </div>
+    </div>
+  </form>
+</dialog>

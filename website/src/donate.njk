@@ -1,0 +1,46 @@
+---
+layout: layouts/site.njk
+title: Support ORV-Reader
+description: Help keep ORV-Reader online. Donate through Patreon, gift cards or crypto.
+permalink: /donate.html
+back: /
+---
+<header class="mb-8 flex flex-col items-center gap-3 pt-14 text-center md:pt-4">
+  <p class="sys-label text-white/50">Sponsor this incarnation</p>
+  <h1 class="font-mono text-3xl font-bold text-star md:text-5xl">Support ORV-Reader</h1>
+  <div class="orv-constellation max-w-xl !my-2 text-base"><p>[A constellation is watching this project with interest.]</p></div>
+  <p class="max-w-xl text-sm text-white/70">Every contribution, however small, helps keep the lights on and the story online for everyone.</p>
+</header>
+
+<div class="grid w-full max-w-3xl gap-5 pb-12">
+  <section class="panel panel-accent p-6" aria-labelledby="d-patreon">
+    <p class="sys-label text-gold">Preferred</p>
+    <h2 id="d-patreon" class="mt-1 font-mono text-xl font-bold">Patreon</h2>
+    <p class="mt-2 text-sm text-white/75">Support the project directly to help with hosting costs and get updates.</p>
+    <a class="btn-frame is-primary mt-4" href="https://www.patreon.com/cw/LazyBittu">Become a Patron</a>
+  </section>
+
+  <section class="panel p-6" aria-labelledby="d-gift">
+    <h2 id="d-gift" class="font-mono text-xl font-bold">Gift cards</h2>
+    <p class="mt-2 text-sm text-white/75">Send a gift card on Discord (<b>@bittu5134</b>) or by email to <a class="text-star underline" href="mailto:ssr7a5134@gmail.com">ssr7a5134@gmail.com</a>.</p>
+    <ul class="mt-3 grid gap-1.5 text-sm">
+      <li>· <a class="text-star underline" href="https://www.eneba.com/store/eneba-gift-cards">Eneba Wallet</a> (preferred)</li>
+      <li>· <a class="text-star underline" href="https://store.steampowered.com/wishlist/id/BittuX?sort=topsellers">Gift a wishlisted game</a></li>
+      <li>· <a class="text-star underline" href="https://store.steampowered.com/digitalgiftcards/selectgiftcard">Digital Steam card</a> (Steam: <a class="text-star underline" href="https://steamcommunity.com/id/BittuX">BittuX</a>)</li>
+    </ul>
+    <p class="mt-3 text-xs text-white/55">Something else in mind? Get in touch on Discord or by email.</p>
+  </section>
+
+  <section class="panel p-6" aria-labelledby="d-crypto">
+    <h2 id="d-crypto" class="font-mono text-xl font-bold">Crypto</h2>
+    <dl class="mt-3 grid gap-3 text-sm">
+      {% for c in [["Bitcoin (BTC)","bc1qu3vqcvfgzhwagpsyqcgcqs94vtymm6eagm2sw3"],["Ethereum (ETH)","0x9Ed0416c9083E836aB3C855e08b54BE77eff6c7B"],["Solana (SOL)","BEXMTBvrN9zC52LqR8rLxnMSWRhL52kSUiWx7ePnCDQE"]] %}
+      <div>
+        <dt class="sys-label text-white/55">{{ c[0] }}</dt>
+        <dd class="mt-1 flex items-center gap-2"><code class="min-w-0 flex-1 break-all border border-white/15 bg-black/50 px-3 py-2 font-mono text-xs">{{ c[1] }}</code>
+          <button type="button" class="tab shrink-0 cursor-pointer" data-copy="{{ c[1] }}">Copy</button></dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </section>
+</div>

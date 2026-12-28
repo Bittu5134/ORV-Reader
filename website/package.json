@@ -1,0 +1,22 @@
+{
+  "name": "orv-reader",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "build:content": "cd .. && python3 scripts/build_web.py",
+    "dev": "eleventy --serve --incremental",
+    "build": "eleventy",
+    "preview": "wrangler pages dev _site",
+    "check": "tsc --noEmit && node scripts/check-size.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,17 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ title }}{% if title != site.name %} | {{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ canonical or page.url | replace('.html', '') }}">
+<meta name="theme-color" content="{{ themeColor or '#050a18' }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:type" content="{{ ogType or 'website' }}">
+<meta property="og:url" content="{{ site.url }}{{ canonical or page.url | replace('.html', '') }}">
+<meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/og.jpeg' }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon512_rounded.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="{% asset 'main.css' %}">

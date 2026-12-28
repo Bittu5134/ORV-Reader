@@ -1,0 +1,10 @@
+---
+pagination:
+  data: catalog.tocs
+  size: 1
+  alias: toc
+  addAllPagesToCollections: false
+permalink: "{{ toc.url }}"
+eleventyExcludeFromCollections: true
+---
+{{ toc.items | json | safe }}

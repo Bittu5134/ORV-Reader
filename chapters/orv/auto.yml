@@ -1,0 +1,5 @@
+# Per-chapter overrides for the "auto" translation, by language.
+# Without an override, auto uses the highest-priority TL (lowest `priority` number) that has the chapter.
+# en:
+#   12: tl-b
+en: {}

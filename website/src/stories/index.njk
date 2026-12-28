@@ -1,0 +1,22 @@
+---
+layout: layouts/site.njk
+title: Select a Story
+description: Choose between the main story of Omniscient Reader's Viewpoint, its sequel, and the one-shot side stories.
+permalink: /stories/index.html
+back: /
+---
+<header class="mb-12 shrink-0 pt-16 md:pt-0">
+  <h1 class="text-center text-3xl font-bold text-star md:text-5xl">Select a Story</h1>
+</header>
+
+<div class="my-auto grid w-full max-w-[56.25rem] grid-cols-1 items-start justify-items-center gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-3">
+  {% for book in catalog.books %}
+  <a href="{{ book.root }}" class="story-card">
+    <div class="cover">
+      <img src="{{ book.cover }}" width="348" height="500" alt="{{ book.title }} cover" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+    </div>
+    <p class="name">{{ book.label }}</p>
+    <p class="mt-1 text-center font-mono text-xs uppercase tracking-widest text-ink-3">{{ book.chapterCount | number }} chapters · {{ book.status }}</p>
+  </a>
+  {% endfor %}
+</div>

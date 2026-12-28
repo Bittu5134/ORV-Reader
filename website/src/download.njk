@@ -1,0 +1,35 @@
+---
+layout: layouts/site.njk
+title: Download EPUB
+description: Download Omniscient Reader's Viewpoint, the sequel and the one-shot side stories as EPUB files for offline reading.
+permalink: /download.html
+back: /
+---
+{%- from "partials/icons.njk" import icon -%}
+<header class="mb-10 flex flex-col items-center gap-3 pt-14 text-center md:pt-4">
+  <p class="sys-label text-white/50">Offline Archive</p>
+  <h1 class="font-mono text-3xl font-bold text-star md:text-5xl">Download EPUB</h1>
+  <p class="max-w-xl text-sm text-white/70">Complete books with illustrations, for Kindle, Kobo, Apple Books, KOReader and any other e-reader. Rebuilt automatically every month.</p>
+</header>
+
+<div class="grid w-full max-w-5xl gap-6 pb-12 md:grid-cols-3">
+  {% for book in catalog.books %}
+  <section id="{{ book.id }}" class="panel flex flex-col gap-4 p-5" aria-labelledby="dl-{{ book.id }}">
+    <img src="{{ book.cover }}" width="800" height="1120" alt="" loading="lazy" decoding="async" class="mx-auto aspect-[5/7] w-32 border border-white/20 object-cover">
+    <div class="text-center">
+      <h2 id="dl-{{ book.id }}" class="font-mono text-lg font-bold uppercase">{{ book.label }}</h2>
+      <p class="mono-xs mt-1 !text-white/50">{{ book.chapterCount | number }} chapters</p>
+    </div>
+    <ul class="mt-auto grid gap-2">
+      {% for v in book.variants %}
+      <li>
+        <a class="btn-frame w-full !justify-between {% if loop.first %}is-primary{% endif %}" href="{{ epubs.base }}{% if v.id == 'auto' %}{{ epubs.legacy[book.id] }}{% else %}{{ book.id }}_{{ v.id }}.epub{% endif %}">
+          <span class="flex items-center gap-2">{{ icon("download", "size-5") }}{{ v.label }}</span><span class="font-mono text-xs opacity-70">{{ v.count }} ch</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+<p class="pb-6 text-center text-xs text-white/50">All files: <a class="underline" href="https://github.com/{{ site.repo }}/releases/latest">latest release on GitHub</a></p>

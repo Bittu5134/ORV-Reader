@@ -1,0 +1,96 @@
+---
+layout: layouts/site.njk
+pagination:
+  data: catalog.listPages
+  size: 1
+  alias: lp
+  addAllPagesToCollections: false
+permalink: "{{ lp.variant.listUrl }}index.html"
+eleventyComputed:
+  title: "{{ lp.book.title | safe }}{% if lp.variant.id != 'auto' %} ({{ lp.variant.label | safe }}){% endif %}"
+  description: "{{ lp.book.description | safe }}"
+  canonical: "{{ lp.variant.listUrl }}"
+shellClass: "!p-0 !items-stretch"
+---
+{%- from "partials/icons.njk" import icon -%}
+{%- set book = lp.book -%}{%- set v = lp.variant -%}
+{%- set first = v.groups[0].items[0] if v.groups.length else null -%}
+<div class="flex w-full flex-col font-mono text-white md:h-full md:flex-row md:overflow-hidden">
+  <aside class="flex w-full shrink-0 flex-col border-b-2 border-white bg-panel md:h-full md:w-[26.25rem] md:border-r-2 md:border-b-0">
+    <div class="flex min-h-[5.125rem] items-center gap-4 border-b-2 border-white px-5 py-3">
+      <a href="/stories/" class="back-btn !static shrink-0" aria-label="All stories">{{ icon("back", "size-6") }}</a>
+      <div class="min-w-0">
+        <h1 class="text-xl font-black uppercase leading-none tracking-tighter md:text-2xl">{{ book.title }}</h1>
+        <p class="mt-1.5 flex items-center gap-2"><span class="block size-2 bg-star" aria-hidden="true"></span><span class="text-xs font-bold uppercase tracking-[0.4em] text-star">{{ book.author }}</span></p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-6 p-6 md:flex-1 md:overflow-y-auto md:p-8">
+      <div class="corners mx-auto w-fit border-2 border-white bg-panel">
+        <img src="{{ book.cover }}" width="348" height="500" alt="{{ book.title }} cover" class="block max-h-[30vh] w-auto md:max-h-[40vh]" fetchpriority="high">
+      </div>
+
+      <dl class="grid gap-1">
+        <div class="stat"><dt>Chapters</dt><dd class="text-2xl font-black italic tabular-nums">{{ v.count | number }}</dd></div>
+        <div class="stat"><dt>Status</dt><dd class="text-sm font-bold uppercase text-star">{{ book.status }}</dd></div>
+        <div class="stat"><dt>Story</dt><dd class="text-sm font-bold uppercase">{{ book.label }}</dd></div>
+      </dl>
+
+      {% if book.variants.length > 1 %}
+      <nav class="flex flex-col gap-1" aria-label="Translation">
+        {% for o in book.variants %}
+        <a class="tl-opt" href="{{ o.listUrl }}" {% if o.id == v.id %}aria-current="page"{% endif %}><span class="n">{{ o.label }}</span><span class="d">{{ o.count | number }} chapters</span></a>
+        {% endfor %}
+      </nav>
+      {% endif %}
+
+      <section class="border-2 border-edge bg-panel-2 p-5">
+        <h2 class="mb-3 text-[0.625rem] font-bold uppercase tracking-widest text-star">Description</h2>
+        <p class="font-sans text-sm leading-relaxed text-ink-2">{{ book.description }}</p>
+        {% if v.description %}<p class="mt-3 font-sans text-xs leading-relaxed text-ink-3">{{ v.description }}</p>{% endif %}
+      </section>
+    </div>
+
+    <div class="flex flex-col gap-2 border-t-2 border-white p-6">
+      {% if first %}<a href="{{ first.url }}" class="btn-solid" data-resume="{{ book.id }}">{{ icon("book") }}<span>Begin Reading</span></a>{% endif %}
+      <div class="flex gap-2">
+        <a href="/download#{{ book.id }}" class="btn-line flex-1">Download</a>
+        <a href="/donate" class="btn-line flex-1">Support</a>
+      </div>
+    </div>
+  </aside>
+
+  <section class="flex min-w-0 flex-1 flex-col bg-panel-2 md:h-full" aria-labelledby="toc-h">
+    <h2 id="toc-h" class="sr-only">Chapters</h2>
+    <div class="sticky top-0 z-10 flex min-h-[5.125rem] items-center gap-4 border-b-2 border-white bg-panel px-5">
+      <label class="flex-1"><span class="sr-only">Search chapters</span>
+        <input type="search" class="line-input" placeholder="Search chapters…" data-filter="#chapters" autocomplete="off"></label>
+      <button type="button" class="flex h-10 shrink-0 items-center gap-2 border-2 border-white px-4 hover:bg-white hover:text-black" data-sort="#chapters" aria-pressed="false">
+        <span class="hidden text-[0.625rem] font-black uppercase tracking-widest md:inline">Sort</span>{{ icon("swap", "size-4") }}
+      </button>
+    </div>
+
+    <div class="md:flex-1 md:overflow-y-auto" style="scrollbar-width: thin; scrollbar-color: var(--color-edge-2) transparent">
+      <div id="chapters" class="ch-groups">
+        {% for g in v.groups %}
+        <section data-group aria-label="{{ g.title }}">
+          {% if v.groups.length > 1 %}<h3 class="ch-sec label">{{ g.title }}</h3>{% endif %}
+          <ol class="ch-list">
+            {% for it in g.items %}
+            <li data-q="{{ it.slug }} {{ it.title | lower }}"><a class="ch-row" href="{{ it.url }}">
+              <span class="n">{{ it.slug if it.slug.length > 1 else "0" + it.slug }}</span>
+              <span class="min-w-0"><span class="c">{{ it.category }}{% if it.fallback %}<span class="pill">Other language</span>{% endif %}</span><span class="t">{{ it.title }}</span></span>
+              {{ icon("arrow", "go") }}
+            </a></li>
+            {% endfor %}
+          </ol>
+        </section>
+        {% endfor %}
+      </div>
+      <div class="empty-state" data-empty-for="#chapters" hidden>
+        <p class="text-lg font-black uppercase tracking-[0.3em] text-star">[ No matching chapters ]</p>
+        <p class="mt-2 text-[0.625rem] uppercase tracking-widest text-ink-3">Check the chapter name or number</p>
+      </div>
+    </div>
+  </section>
+</div>

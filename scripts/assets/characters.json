@@ -1,0 +1,25 @@
+{
+  "_about": "Characters for the gallery's Characters filter. scripts/build_gallery.py tags an image with a character when one of the aliases appears as whole words in the image's file name or caption. Aliases are lowercase; punctuation and underscores count as spaces. Add an 'extra' map in scripts/assets/gallery_overrides.json to tag images by hand.",
+  "characters": {
+    "kim_dokja": { "name": "Kim Dokja", "aliases": ["kim dokja", "dokja"] },
+    "yoo_joonghyuk": { "name": "Yoo Joonghyuk", "aliases": ["yoo joonghyuk", "joonghyuk", "yoo jonghyuk"] },
+    "han_sooyoung": { "name": "Han Sooyoung", "aliases": ["han sooyoung", "sooyoung"] },
+    "yoo_sangah": { "name": "Yoo Sangah", "aliases": ["yoo sangah", "sangah"] },
+    "lee_hyunsung": { "name": "Lee Hyunsung", "aliases": ["lee hyunsung", "hyunsung"] },
+    "jung_heewon": { "name": "Jung Heewon", "aliases": ["jung heewon", "heewon"] },
+    "lee_jihye": { "name": "Lee Jihye", "aliases": ["lee jihye", "jihye"] },
+    "shin_yoosung": { "name": "Shin Yoosung", "aliases": ["shin yoosung", "yoosung"] },
+    "lee_gilyoung": { "name": "Lee Gilyoung", "aliases": ["lee gilyoung", "gilyoung"] },
+    "kim_namwoon": { "name": "Kim Namwoon", "aliases": ["kim namwoon", "namwoon"] },
+    "jang_hayoung": { "name": "Jang Hayoung", "aliases": ["jang hayoung", "hayoung"] },
+    "uriel": { "name": "Uriel", "aliases": ["uriel", "demon like judge of fire"] },
+    "biyoo": { "name": "Biyoo", "aliases": ["biyoo", "bihyung"] },
+    "kyrgios": { "name": "Kyrgios Rodgraim", "aliases": ["kyrgios"] },
+    "lee_seolhwa": { "name": "Lee Seolhwa", "aliases": ["lee seolhwa", "seolhwa"] },
+    "namgung_minyoung": { "name": "Namgung Minyoung", "aliases": ["namgung minyoung", "breaking the sky sword"] },
+    "gong_pildu": { "name": "Gong Pildu", "aliases": ["gong pildu", "pildu"] },
+    "lee_hakhyun": { "name": "Lee Hakhyun", "aliases": ["lee hakhyun", "hakhyun"] },
+    "jeahwan": { "name": "Jeahwan", "aliases": ["jeahwan"] },
+    "snowfield": { "name": "Snowfield", "aliases": ["snowfield"] }
+  }
+}

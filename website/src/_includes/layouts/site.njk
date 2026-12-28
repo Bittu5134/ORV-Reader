@@ -1,0 +1,22 @@
+{%- from "partials/icons.njk" import icon -%}
+<!doctype html>
+<html lang="en">
+<head>
+  {% include "partials/head.njk" %}
+  <link rel="preload" as="image" href="/assets/img/background-mobile.webp" media="(max-width: 47.99rem)">
+  <link rel="preload" as="image" href="/assets/img/background.webp" media="(min-width: 48rem)">
+</head>
+<body class="site">
+  <a class="sr-only-focusable fixed top-2 left-2 z-[100] bg-white px-3 py-2 text-black" href="#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+  <img class="break-fx break-fx-tl" src="/assets/img/bg-break-effect.webp" width="800" height="464" alt="" aria-hidden="true">
+  <img class="break-fx break-fx-br" src="/assets/img/bg-break-effect.webp" width="800" height="464" alt="" aria-hidden="true">
+  <div class="frame" aria-hidden="true"></div>
+  {% if back %}<a class="back-btn" href="{{ back }}" aria-label="Go back">{{ icon("back", "size-6") }}</a>{% endif %}
+  <main id="main" class="shell {{ shellClass }}">
+    {{ content | safe }}
+  </main>
+  <script type="module" src="{% asset 'site.js' %}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

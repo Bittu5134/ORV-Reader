@@ -71,7 +71,11 @@ web_modules/
 
 # TypeScript cache
 *.tsbuildinfo
-
+.claude
+.codex
+.pi
+.agents
+.venv
 # Optional npm cache directory
 .npm
 
@@ -159,3 +163,10 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
+
+# v3 website: generated files (rebuilt by scripts/build_web.py and Eleventy)
+website/_site/
+website/content/
+website/thumbs/
+website/src/_data/books.json
+website/src/_data/gallery.json

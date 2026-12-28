@@ -1,0 +1,16 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for u in ["/", "/stories/", "/download", "/donate", "/gallery/"] %}
+  <url><loc>{{ site.url }}{{ u }}</loc></url>
+{%- endfor %}
+{%- for lp in catalog.listPages %}
+  <url><loc>{{ site.url }}{{ lp.variant.listUrl }}</loc></url>
+{%- endfor %}
+{%- for p in catalog.pages %}{% if p.canonical == p.url %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{%- endif %}{% endfor %}
+</urlset>

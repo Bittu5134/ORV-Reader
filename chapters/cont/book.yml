@@ -1,0 +1,17 @@
+# Book info shown on the website. Chapters live in ./<tl>/NNNN.md
+id: cont
+order: 2
+title: "Omniscient Reader's Viewpoint: Sequel"
+shortTitle: "Sequel"
+label: "Side Story / Sequel"
+author: "Sing-Shong"
+status: Ongoing
+defaultLang: en
+cover: /assets/images/covers/cont.webp
+description: >-
+  The story follows Lee Hakhyun, the author of ORV from another worldline. He transmigrates into "Ways of Survival" with other ORV readers, but the scenarios have been thrown into chaos by their participation and KimCom.
+sections:
+  - id: part6
+    title: "Part 6"
+  - id: part7
+    title: "Part 7"

@@ -1,0 +1,66 @@
+---
+layout: layouts/site.njk
+title: Gallery
+description: Every illustration, part cover and piece of fan art from Omniscient Reader's Viewpoint on ORV-Reader.
+permalink: /gallery/index.html
+back: /
+---
+{%- from "partials/icons.njk" import icon -%}
+<header class="mb-8 flex flex-col items-center gap-3 pt-14 text-center md:pt-4">
+  <p class="sys-label text-white/50">Story Archive</p>
+  <h1 class="font-mono text-3xl font-bold text-star md:text-5xl">Gallery</h1>
+  <p class="max-w-xl text-sm text-white/70">{{ gallery.items.length }} illustrations, part covers and fan art. Select one to view it full size or jump to its chapter.</p>
+</header>
+
+<form class="panel mb-6 grid w-full max-w-6xl gap-4 p-4" data-gallery-filters aria-label="Filter gallery">
+  <fieldset class="flex flex-wrap items-center gap-2">
+    <legend class="sys-label mb-2 text-white/55">Book</legend>
+    <label class="tab has-[:checked]:!bg-star has-[:checked]:!text-void cursor-pointer"><input class="sr-only" type="radio" name="book" value="" checked>All</label>
+    {% for b in gallery.books %}<label class="tab has-[:checked]:!bg-star has-[:checked]:!text-void cursor-pointer"><input class="sr-only" type="radio" name="book" value="{{ b.id }}">{{ b.label }}</label>{% endfor %}
+  </fieldset>
+  <fieldset class="flex flex-wrap items-center gap-2">
+    <legend class="sys-label mb-2 text-white/55">Type</legend>
+    <label class="tab has-[:checked]:!bg-star has-[:checked]:!text-void cursor-pointer"><input class="sr-only" type="radio" name="kind" value="" checked>All</label>
+    {% for k in gallery.kinds %}<label class="tab has-[:checked]:!bg-star has-[:checked]:!text-void cursor-pointer"><input class="sr-only" type="radio" name="kind" value="{{ k.id }}">{{ k.label }}</label>{% endfor %}
+  </fieldset>
+  <label class="field max-w-xs">
+    <span class="lbl">Character</span>
+    <select name="character" class="!bg-black/60">
+      <option value="">Everyone</option>
+      {% for c in gallery.characters %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}
+    </select>
+  </label>
+  <p class="font-mono text-xs text-white/50" aria-live="polite"><span data-count>{{ gallery.items.length }}</span> shown</p>
+</form>
+
+<div class="gallery-grid w-full max-w-6xl pb-12" data-gallery>
+  {% for it in gallery.items %}
+  <figure style="--ar: {{ (it.tw / it.th) | round(3) }}" data-book="{{ it.book }}" data-kind="{{ it.kind }}" data-chars="{{ it.characters | join(' ') }}"
+    data-src="{{ it.src }}" data-w="{{ it.w }}" data-h="{{ it.h }}"{% if it.url %} data-url="{{ it.url }}"{% endif %}
+    data-meta="{{ it.bookLabel }}{% if it.section %} · {{ it.section }}{% endif %}{% if it.chapter %} · Chapter {{ it.chapter }}: {{ it.chapterTitle }}{% endif %}"
+    data-caption="{{ it.caption | capitalize1 }}">
+    <button type="button" aria-label="View {{ it.caption | capitalize1 or it.chapterTitle or 'image' }}">
+      <img src="{{ it.thumb }}" width="{{ it.tw }}" height="{{ it.th }}" alt="" {% if loop.index > 8 %}loading="lazy"{% endif %} decoding="async">
+    </button>
+    <figcaption>{% if it.chapter %}#{{ it.chapter }} · {% endif %}{{ it.caption | capitalize1 or it.chapterTitle }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>
+
+<dialog id="lightbox" class="lightbox" data-lightbox aria-label="Image viewer">
+  <div class="flex items-center justify-between gap-3 p-3">
+    <p class="min-w-0 truncate font-mono text-xs text-white/70" data-lb-meta></p>
+    <div class="flex shrink-0 gap-2">
+      <a class="tab" data-lb-chapter href="#">Read chapter</a>
+      <a class="tab" data-lb-full href="#" target="_blank" rel="noopener">Original</a>
+      <button type="button" class="icon-btn !border-white/30 !text-white" command="close" commandfor="lightbox" aria-label="Close">{{ icon("close") }}</button>
+    </div>
+  </div>
+  <div class="stage" data-lb-stage><img alt="" data-lb-img></div>
+  <div class="flex items-center justify-between gap-3 p-3">
+    <button type="button" class="tab" data-lb-prev>‹ Prev</button>
+    <p class="min-w-0 flex-1 text-center text-sm text-white/85" data-lb-caption></p>
+    <button type="button" class="tab" data-lb-next>Next ›</button>
+  </div>
+</dialog>
+<script type="module" src="{% asset 'gallery.js' %}"></script>

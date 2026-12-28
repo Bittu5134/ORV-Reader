@@ -1,0 +1,25 @@
+# Book info shown on the website. Chapters live in ./<tl>/NNNN.md
+id: orv
+order: 1
+title: "Omniscient Reader's Viewpoint"
+shortTitle: "ORV"
+label: "Main Story"
+author: "Sing-Shong"
+status: Completed
+defaultLang: en
+cover: /assets/images/covers/orv-v2.webp
+description: >-
+  Kim Dokja, an average office worker, has spent over a decade reading his favourite web novel, "Three Ways to Survive the Apocalypse". When the novel becomes reality, he is the only one who knows how the world will end.
+sections:
+  - id: part1
+    title: "Part 1"
+  - id: part2
+    title: "Part 2"
+  - id: part3
+    title: "Part 3"
+  - id: part4
+    title: "Part 4"
+  - id: part5
+    title: "Part 5"
+  - id: epilogue
+    title: "Epilogue"
