@@ -29,7 +29,7 @@ CONTENT_ROOT = Path("website/content")
 # md-sha -> raw pandoc HTML. Lets unchanged chapters skip pandoc entirely.
 CACHE_PATH = CONTENT_ROOT / ".cache.json"
 # Bump when the pandoc invocation or post-processing changes, to invalidate the cache.
-CACHE_VERSION = "orv-2"
+CACHE_VERSION = "orv-3"
 
 # ORV markers (!> @> #> &> ?>) and ::: blocks, see scripts/assets/orv.lua
 LUA_FILTER = Path("scripts/assets/orv.lua")
@@ -240,7 +240,13 @@ async def build_chapter(task, cache, new_cache, total_tasks):
     new_cache[key] = raw_html
 
     html_content = process_html_images(raw_html)
-    task["entry"]["words"] = count_words(raw_html)
+    words = count_words(raw_html)
+    task["entry"]["words"] = words
+    # "3,412 words · ~12 min read" under the chapter title, as on the old reader
+    minutes = max(1, -(-words // 300))
+    html_content = html_content.replace(
+        "</h1>", f'</h1>\n<p class="orv_wordcount">{words:,} words · ~{minutes} min read</p>', 1
+    )
 
     # Only rewrite when content changed so unchanged fragments keep their mtime
     output_file = task["dest"]
@@ -380,9 +386,11 @@ async def main():
             dest = CONTENT_ROOT / bookID / bookTL / f"{slug}.html"
             expected_fragments.add(dest.resolve())
 
+            # The chapter heading (##) becomes the page's <h1>, ### an <h2>
+            content = re.sub(r"^#(#+)", r"\1", post.content, flags=re.MULTILINE)
             tasks_data.append(
                 {
-                    "content": post.content,
+                    "content": content,
                     "title": post.metadata.get("title", "Unknown"),
                     "dest": dest,
                     "entry": entry_meta,
@@ -403,7 +411,8 @@ async def main():
             "chapters": len(chapters),
             "first": str(chapters[0]["slug"]) if chapters else None,
             "last": str(chapters[-1]["slug"]) if chapters else None,
-            "epub": f"{masterMD['title'][0]['text']} - {masterMD['metaTl']}",
+            # Release asset base name: <book>-<tl>.epub and <book>-<tl>-legacy.epub (build_epub.py)
+            "epub": f"{bookID}-{bookTL}",
         }
 
     total = len(tasks_data)
