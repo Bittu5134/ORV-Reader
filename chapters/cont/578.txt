@@ -122,7 +122,7 @@ The problem is the physique to perform the pattern.
 I opened the rewards messages I'd been putting off.
 <!>[There are currently 3 unclaimed rewards.]
 I hit the collect button one by one.
-<!>[You have claimed the reward for the hidden scenario 'Serpent Slayer'].
+<!>[You have claimed the reward for the hidden scenario 'Serpent Slayer'.]
 <!>[The scenario was cleared early due to the intervention of other sea species.]
 <!>[You have received part of the scenario's reward.]
 <!>[2,000 coins have been earned.]

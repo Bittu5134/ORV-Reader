@@ -92,7 +92,7 @@ I imagined her wearing those shoes, walking down a road that no one remembers.
 <!>[You have spent 10 probability points.]
 <!>[You can write an additional 160 characters.]
 I continued to write sentence after sentence.
-Would these lies I wrote save her life.
+Would these lies I wrote save her life?
 I don't know.
 But I had to try everything I could.
 <!>[This story is plausible.]
@@ -157,8 +157,8 @@ The light emanating from her body grew stronger and stronger.
 .......
 I felt an invisible Libra tilting.
 <!>[All constellations in the channel agree to the use of the skill.]
-<!>['Hour of Judgment' has been activated.]
-Hour of Judgment.
+<!>['Hour of Judgement' has been activated.]
+Hour of Judgement.
 A skill that grants invincibility when activated against the wicked.
 However, the enemy in front of us was a monster.
 <!>[The attribute of the character 'Jung Heewon' has blossomed to 'Demon Slaying Judge (Hero)'.]
@@ -179,7 +179,7 @@ The destruction I wrote became the landscape.
 <&>「'Dazzling.'」
 Looking at the landscape of the end of the world as we knew it, Jung Heewon was thinking the same thing I was.
 Perhaps this was the landscape that Kim Dokja and Jung Heewon shared.
-<!>['Hour of Judgment' has ended.]
+<!>['Hour of Judgement' has ended.]
 And now I was looking at that astounding world with her.
 Jung Heewon, who had landed on the ground with me on her back, fell forward.
 In the distance, I could see a poisonous mist rolling in.

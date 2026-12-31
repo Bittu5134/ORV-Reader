@@ -48,7 +48,7 @@ The screams of summoned constellations snapped me back to reality.
 A record flashed through my mind. At times like this, it's helpful to format your thoughts into sentences—to act as if you were the character in the script.
 <!>[Exclusive skill, 'Fourth Wall', activates!]
 It wasn't hard to grasp the situation. I had suspected something like this might happen from the moment I entered Valhalla.
-<&>「In the face of the Great Destruction, it was a miracle that a system like 'Valhalla Hall' had lasted this long.」
+<&>「In the face of the Great Disaster, it was a miracle that a system like 'Valhalla Hall' had lasted this long.」
 For the constellations on the Main Battlefield, Valhalla was a necessary evil. It provided elite soldiers, but it also drained the potential of those who hid there, resulting in a net loss of strength. This scenario was inevitable. However, as Mitra said, the timing was premature.
 Was this solely the will of the 'Round Table'? The answer appeared immediately.
 <!>[The main scenario has been updated!]
@@ -98,7 +98,7 @@ They didn't want to be eliminated. They didn't want to die. Rather than being re
 I understood that sentiment. I wouldn't call it wrong. But they had to realize the truth by now.
 <@>[Cancel this immediately! What are the Great Nebulae doing?]
 The rules of the world they enjoyed were finally being applied to them.
-+
+***
 <!>[Main Scenario #85 – The End of Sloth]
 Category: Main
 Difficulty: ???
@@ -113,7 +113,7 @@ Failure: Death
 <!>[Sanctuary Rules]
 —When a Sanctuary appears, a five-minute timer starts.
 —After the timer expires, the twenty participants standing within the Sanctuary's light will be transported to the 'Main Battlefield'.
-+
+***
 Amidst the chaos, I read the window. A massive battlefield—the first of its kind in Valhalla history. The goal was simple: survive.
 The first condition was brutal. Intermediate warriors had to hunt Advanced-level or higher. Advanced had to hunt Special-level.
 The second was no easier: five warriors of your own rank.

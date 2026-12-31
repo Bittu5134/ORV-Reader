@@ -32,7 +32,7 @@ I immediately checked the message.
 <Main Scenario #8 – Zone 13>
 Category: Main
 Difficulty: S+
-Clear conditions: Unite the beastmen of Zone 13 and challenge the throne of the <Zodiac>.
+Clear conditions: Unite the beastmen of Zone 13 and challenge the throne of the <Twelve Zodiacs>.
 Time limit: 60 days
 Reward: Obtain a ticket to attend the Chinese Zodiac Banquet, choose between 300,000 coins or 50,000 recycled coins and obtain  the story fragment 'Understanding of the Unemployed'.
 Failure: —
@@ -45,10 +45,10 @@ Kyung Sein, who had confirmed the reward, opened her mouth with joy.
 Chinese zodiac Banquet.
 It was the very event that 'The Tiger Eating Rice Cakes' once mentioned.
 I didn't know that it was an event that occurred at the 'Recycling Center'.
-If you think about it, this round's <Zodiac> was a bit unusual. Originally, the Constellation of the <Zodiac> was not a group with proper solidarity.
+If you think about it, this round's <Twelve Zodiacs> was a bit unusual. Originally, the Constellation of the <Twelve Zodiacs> was not a group with proper solidarity.
 However, in this round, it even has a scenario through a stage called 'Recycling Center'.
-In a situation where I don't know what kind of <Zodiac> I will face in the future, the reward for conquering this scenario was quite fascinating.
-<&>「'Understanding the Unemployed' is a story fragment that must be acquired in order to confront the <Zodiac>.」
+In a situation where I don't know what kind of <Twelve Zodiacs> I will face in the future, the reward for conquering this scenario was quite fascinating.
+<&>「'Understanding the Unemployed' is a story fragment that must be acquired in order to confront the <Twelve Zodiacs>.」
 A story fragment that is mentioned in Yoo Joonghyuk's recollection in 'Ways of Survival'.
 I must clear this scenario at all costs.
 The problem is the clear conditions.
@@ -64,7 +64,7 @@ In response to Ye Hyunwoo's question, the group members nodded one by one.
 "Should we each tell our approval ratings? It says 3 percent."
 "I'm... zero percent."
 "It's one percent."
-As Kyung Seun and Dansu ahjussi spoke, Cha Yerin also opened her mouth.
+As Kyung Sein and Dansu ahjussi spoke, Cha Yerin also opened her mouth.
 "Two percent."
 The last answer was Killer King, who was smiling meaningfully.
 "5%. Kim Dokja, what percentage do you have?"
@@ -110,7 +110,7 @@ Since the sponsor contract has already been completed, completing five stories w
 It was a message I had never heard before, but it wasn't a bad situation.
 Rather good.
 The longer it takes for blossoming to occur, the higher the level of the story I obtain. If high-level stories are successfully developed, the name of 'Kim Dokja' will become even more widespread.
-<!>[A few Constellations in the nebula <Zodiac> are showing hostility towards you.]
+<!>[A few Constellations in the nebula <Twelve Zodiacs> are showing hostility towards you.]
 As if they knew that fact, the Constellations of the Chinese zodiac seemed to be keeping me in check.
 However, there were no Constellations directly interfering with Zone 13.
 I know why they are hesitant to intervene.
@@ -120,11 +120,11 @@ It's because of this wolf.
 A god from another world who defeated the pig Constellations that activated「Staging」.
 Since yesterday, I have been learning [The Way of the Wind] from him.
 <#>【I'll show you again.】
-<&>「Way of the Wind  was Kim Dokja's main skill.」
+<&>「Way of the Wind was Kim Dokja's main skill.」
 Kim Dokja also had a hard time learning this skill.
 <#>【I don't understand why you can't do this.】
 "Hmm, maybe it's because I don't have a charm?"
-Originally, [Way of the Wind ] was a skill that only incarnations with the 'Imyuntar Charm' could learn.
+Originally, [Way of the Wind] was a skill that only incarnations with the 'Imyuntar Charm' could learn.
 However, I have no luck as I did not participate in the 'disaster scenario'.
 <#>【Since I am no longer the 'guide' of the scenario, I can teach [Way of the Wind] regardless of whether the charm exists or not.】
 "The use of skills is blocked in Zone 13. Maybe that's why I can't learn it—"
@@ -198,7 +198,7 @@ I asked while looking at Killer King.
 No matter how you looked at it, it was the back of a person who had given up and was running away. Lycaon, who was watching Killer King from afar, muttered in admiration.
 <#>【It was successful.】
 "That was a success?"
-<#>【It's faint, but I can feel the texture of the wind. You really are a great hard worker. That's impressive. But No matter how I look at it, I don't think you understand the gist of 'Way of the  Wind' at all...】
+<#>【It's faint, but I can feel the texture of the wind. You really are a great hard worker. That's impressive. But no matter how I look at it, I don't think you understand the gist of 'Way of the Wind' at all...】
 Suddenly, I became the only person who couldn't learn [Way of the Wind].
 Still, I didn't feel too bad.
 I saw the group of people lined up laughing and talking, and then I saw little Yoo Joonghyuk sleeping leisurely on the bench.

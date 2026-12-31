@@ -45,14 +45,14 @@ Breaking the Sky Swordsmanship (破天劍道).
 Destruction Technique (絶技).
 Breaking the Sky Meteor Strike (破天流星決).
 The sword force¹ that could split the night enveloped the tip of Splitting the Sky Sword's blade.
-<?>[1] 검강(劍罡) is a martial arts term which roughly translates to 'high level swordsmanship' that is used by martial artists in Chinese fantasy novels. They are even capable of using their bodies as weapons. '검강' is basically of stronger version of 검기 ("aura of a sword; sword aura; sword energy"). (Explanation from Hardcore Leveling Warrior fandom wiki)
+<?>[1] 검강(劍罡) is a martial arts term which roughly translates to 'high level swordsmanship' that is used by martial artists in Chinese fantasy novels. They are even capable of using their bodies as weapons. '검강' is basically a stronger version of 검기 ("aura of a sword; sword aura; sword energy"). (Explanation from Hardcore Leveling Warrior fandom wiki)
 Bright light cut through the darkness, and Splitting the Sky Sword slashed at something.
 The blood bursting sound could be heard in the air, and for a moment, Cheon Inho's figure, who grabbed his chest, was revealed.
 Yoo Joonghyuk didn't miss the opportunity to strike at Cheon Inho's abdomen.
 Breaking the Sky Force Punch (破天崩拳).
 Third Form (第三式).
 Thousand Autumns Phoenix (千秋鳳凰).
-A brilliant flame wrapped around Yoo Joonghyuk's fist, and an eardrum-bursting roar exploded from Cheon Inho's abdomen, sending him flying, his body hit a pile of ruins.
+A brilliant flame wrapped around Yoo Joonghyuk's fist, and an eardrum-bursting roar exploded from Cheon Inho's abdomen, sending him flying until his body hit a pile of ruins.
 Tsuchuchuchut.
 Next, the stars in the sky began to extinguish one by one.
 The stars that lit up the night sky, fueling all his stories, were dying.
@@ -114,8 +114,7 @@ No stars shone upon them. No stories recorded their battle.
 <&>「Only I could imagine their fight in this darkness.」
 A full night. Two men were fighting. Something was slashed, something was torn.
 They didn't stop. The sound of stabbing and slashing echoed through the blackness of no conversation.
-Blood dripping, blades breaking, and then,
-the sound of someone falling.
+Blood dripping, blades breaking, and then, the sound of someone falling.
 <&>「"Are you satisfied now?"」
 Yoo Joonghyuk asked.
 <&>「"Satisfied with what?"」
@@ -145,7 +144,7 @@ Just as I wondered if he was dead, the voice continued.
 <&>「"Are you serious? I killed your colleagues."<br>"I know."<br>"And you still want me as one of your colleagues?"<br>"Not quite a colleague, but close."<br>"......Are you out of your mind?"」
 Cheon Inho's voice was filled with hatred for Yoo Joonghyuk and grief for this world.
 <&>「"Why would you need my help? You can repeat the world infinitely anyway. No matter how difficult the scenario is, if you try again and again, you'll eventually clear it."<br>"......."<br>"Don't think of making me your colleague. I will be your enemy in the next turn, and I will be your enemy again, and again, and again."」
-As he spoke, Chen Inho's breathing became weaker and weaker. Little by little, his physical strength was declining.
+As he spoke, Cheon Inho's breathing became weaker and weaker. Little by little, his physical strength was declining.
 <&>「"Hurry up and press the reset button. Face me as an enemy forever."」
 There are heroes and there are villains.
 Cheon Inho chose the path of the villain.

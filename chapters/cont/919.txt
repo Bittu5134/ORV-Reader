@@ -43,7 +43,7 @@ As if he realized the situation was getting worse as he continued, the Unchangin
 <#>【Those bastards! I'll tell you who all the bastards were involved in that fate!】
 <#>【Hmm.】
 I pretended to ponder for a moment, looking down at him.
-<#>【I know you're lying. You were just wasting time, begging for you life, and then you ran off here.】
+<#>【I know you're lying. You were just wasting time, begging for your life, and then you ran off here.】
 <#>【This time, it's really not happening! How could I dare deceive the Recorder, whose penmanship is far superior to mine? There's nowhere to run now!】
 I hadn't explicitly told him, but I'd been hearing his inner thoughts here and there.
 <&>「There aren't many opportunities to face a true Recorder.」
@@ -53,7 +53,7 @@ As someone who's just become a 'Recorder', it would be convenient to have a guid
 <#>【In that case, prove it by signing a 'Recording Contract'.】
 <#>【A Recording Contract?】
 The guy's eyes widened, and he feigned indifference.
-<#>【I'm not an incarnation or a Constellation, so I can't sign a 'recording contract' with you...】
+<#>【I'm not an incarnation or a Constellation, so I can't sign a 'Recording Contract' with you...】
 <#>【I'm sure there are similar contracts among Recorders, too?】
 The guy, who had been furtively licking his lips as if he knew that, cautiously confessed.
 <#>【If you're referring to the 'Recording Oath'...】
@@ -76,8 +76,8 @@ Third, the Recorder of Fear, the 'Unchanging One', swears the above oath on the 
 Fourth, as long as the Recorder of Fear, 'Unchanging One', does not violate the above oath, the owner of the story 'Demon King of Salvation' will not harm the 'Unchanging One's' contracted entity.
 * This oath lasts for 10 years immediately following the oath.
 +
-The oath exudes a unique sense of spirituality. The sentences felt just like a 'scenario' orchestrated by the Management Bureau.
-Perhaps these Recorders are also the ones narrating the contents of the Management Bureau's 'scenario'.
+The oath exudes a unique sense of spirituality. The sentences felt just like a 'scenario' orchestrated by the Administration Bureau.
+Perhaps these Recorders are also the ones narrating the contents of the Administration Bureau's 'scenario'.
 <#>【But what does 10 years mean?】
 <#>【Well, I need at least some insurance...】
 <#>【I'm sure you're just going to be stuck in a Time Fault for 10 years, killing time.】
@@ -117,7 +117,7 @@ The 'Recycling Center' came to mind.
 Back then, I chose the maskless mask. There are more options here... After much deliberation, I decided to go with a more ordinary choice this time.
 <!>[You chose the 'Fox Mask'.]
 When I put on the mask, a ray of light shone through the mask surrounding my face, changing color.
-But the expression on the face of the 'Unchanging One''s face as he examined my mask was strange.
+But the expression on the face of the 'Unchanging One' as he examined my mask was strange.
 <#>【Why?】
 <#>【Usually, the color of a recorder's mask is determined by their rank, which is one of seven colors.】
 According to his explanation, the color of the mask given was determined by one of the following: red, orange, yellow, green, blue, indigo, and violet.
@@ -129,19 +129,19 @@ The problem was the color of my mask.
 The 'Unchanging One' glared, as if searching for even the slightest trace of color in my mask.
 <#>【It's white.】
 <#>【Didn't you say the mask's color was red, orange, yellow, green, blue, indigo, and violet?】
-<#>【I don't know. Are the 'True Recorders' somehow different? Actually, this is my first time seeing an 'True Recorder' myself.】
+<#>【I don't know. Are the 'True Recorders' somehow different? Actually, this is my first time seeing a 'True Recorder' myself.】
 Are there fewer 'True Recorders' like me than I thought?
 <#>【However, it's quite interesting that you chose the fox mask.】
 Interesting?
 <#>【I heard that the creator of this 'Record Archive' also wore a 'Fox Mask'.】
 That was unexpected information.
 This 'Record Archive' is a subspace that doesn't even appear in the original 'Ways of Survival'.
-I wonder what being created this place.
+I wonder what kind of being created this place.
 <#>【Who created this place?】
-<#>【The 'Record Archive' is a place created by the great Recorder, the 'Fox Who Commands the Heavens', out of consideration for the lowly, lower-level Recorders.】
+<#>【The 'Record Archive' is a place created by the great Recorder, the 'Fox Who Commands the Sky', out of consideration for the lowly, lower-level Recorders.】
 <#>【The Fox Who Commands the Sky? Are you talking about Bicheonhori?】
 <#>【Do you know him?】
-<#>【I do. Bicheonhori Wang Weilong.】
+<#>【I do. Bicheonhori Wang Weirong.】
 So far, I've encountered Bicheonhori three times.
 The last time was probably in the Fear Realm.
 <#>【Is he also a 'True Recorder'?】
@@ -152,7 +152,7 @@ But...
 <#>【Hey.】
 The 'Unchanging One' was acting a little strange. He looked at me with anxious eyes, hiding his trembling voice, and asked.
 <#>【Excuse me... Whose name is that...?】
-<#>【Wang Weilong?】
+<#>【Wang Weirong?】
 <#>【Yes.】
 <#>【That's Bicheonhori's true name.】
 <#>【Bi-bi-Bicheon... The Fox That Commands The Sky... Is...?】
@@ -166,7 +166,7 @@ Sentences poured out ceaselessly from the guy's head.
 I left the fallen guy alone and slowly stood up.
 If this were true...
 I had a new card to use in my dealings with the recorders.
-<!>[Would you like to enter the 'Room of Narration'?]
+<!>[Would you like to enter the 'Room of Narrative'?]
 I checked the available rooms in the waiting room one by one.
 The name of the largest room was as follows:
 —Room of Fate [43/100]

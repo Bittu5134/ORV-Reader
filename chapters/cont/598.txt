@@ -121,7 +121,7 @@ Everything in this world belongs to the 'scenario'. This was true even for the g
 <&>「Mommy」
 <&>「Helphelphelp」
 <&>「Cantbreathecantbreathe」
-I looked down at the floor. There was a pile of bullet-riddled ground rats corpses.
+I looked down at the floor. There was a pile of bullet-riddled ground rat corpses.
 Dozens of times more than the dead humans.
 <&>「The extras, they don't even realize they're extras.」
 A huge shadow was cast over me.
@@ -141,13 +141,13 @@ I shouted again.
 <&>「This way!」
 <!>[The exclusive skill 'Incite Lv. 5' is being used to the limit!]
 <!>[The level of the exclusive skill 'Incite' has increased!]
-Poosyuk, Blood trickled from my nose with the sound.
+Poosyuk. Blood trickled from my nose with the sound.
 This time, more of them looked back at me. Some of the ground rats that ran straight ahead, others that jumped up to the stairwell and attacked people.
 They were all looking in my direction.
 <&>「Whatwhat」
 <&>「Whowhowho」
 <&>「Whywhywhywhywhy」
-I suddenly remembered the 'outer gods' from Omniscient Reader. They were extras who died as 'Nameless Ones' in the worldview of the 'Ways of Survival'.
+I suddenly remembered the 'Outer Gods' from Omniscient Reader. They were extras who died as 'Nameless Ones' in the worldview of the 'Ways of Survival'.
 I was not a Kim Dokja, so I did not have the power to save them.
 Instead, I was forced to kill them all to end the scenario.
 'Thoughts.'
@@ -191,9 +191,9 @@ I looked back at the ground rats, the giant centipedes, and the grolls.
 <!>[The constellation 'Demon-like Judge of Fire' marvels at your integrity.]
 I know the odds are slim.
 But theoretically, the monsters and humans could resolve the scenario without harming each other.
-<!>[There are 7 hours and 12 minutes remaining until the end of the Emergency Defense Battle.]
+<!>[There are 7 hours and 12 minutes remaining until the end of the Emergency Defense.]
 I continued.
-"Emergency Defense Battle is a scenario with a time limit. It will end at some point, even if they don't hurt each other."
+"Emergency Defense is a scenario with a time limit. It will end at some point, even if they don't hurt each other."
 I could feel the ground rats' agitation.
 <&>「A story where no one is the protagonist, maybe.」
 The extras had died enough. Monsters and humans alike knew.
@@ -207,7 +207,7 @@ It was then that sparks exploded in thin air.
 <!>[Many constellations are eager to see the scenario unfold quickly!]
 <!>[The probability of the <Star Stream> is moving.]
 <!>[Your 'Incite' has been lifted.]
-<!>[Emergency Defensive Battle will resume.]
+<!>[Emergency Defense will resume.]
 <!>[A few constellations laugh at your reckless behavior.]
 Looking at the message, I thought.
 <&>「After all, isn't this world one giant instigator?」

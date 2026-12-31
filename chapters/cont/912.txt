@@ -49,7 +49,7 @@ The rankings on the scoreboard had changed.
 <!>[This week's appraisal ranking closes in one hour.]
 I see, so this is why these guys are so angry. Basically, they're angry because their ranking reward was taken away.
 "Just tell the truth. What the hell is that thing you brought?"
-"According to the scale's description, it must be the hair of a End-level Outer God."
+"According to the scale's description, it must be the hair of an End-level Outer God."
 "There's no way an End-level Outer God could exist! They were all wiped out eight years ago! Catch this guy! He must have been involved in the illegal collection!"
 It seems like it's not going to be a good idea.
 Should I use [Incite] to take them out? Or should I show off my power and make them retreat?
@@ -80,12 +80,12 @@ The Supervisor shouted indignantly.
 The incarnations slowly surrounded me.
 The sky then sparkled. The Constellations' messages came in.
 <!>[The Constellation, 'Monarch of the Small Fries', is curious about your response.]
-<!>[The Constellation, 'Bald Leader of Justice', enters the channel!]
+<!>[The Constellation, 'Bald General of Justice', enters the channel!]
 <!>[The Constellation, 'God of Wine and Ecstasy', enters the channel!]
 ...
 From the Recorders to the Constellations themselves.
 There are too many eyes watching. With this much attention, resolving the situation by force is a bit burdensome.
-I haven't yet confirmed the capabilities of major corporations like Vedas Biotech or Olympus Technologies, and revealing my strength first would only be detrimental. So—
+I haven't yet confirmed the capabilities of major corporations like Vedas Biotech or Olympus Technology, and revealing my strength first would only be detrimental. So—
 "Well, I understand. I don't want to fight, so let's be honest."
 Let's do this.
 "First of all, this hair wasn't obtained illegally. I never participated in any collection or anything. Why don't you try using [Lie Detection]?"
@@ -163,17 +163,17 @@ Along with the outpouring of support from the Constellations, angry messages fro
 <!>[The 'Recorder of Fear' who supports <Olympus Technology> shakes his head.]
 <!>[The Recorders have begun the 'narrative agreement'!]
 For a moment, my vision felt as if it were creaking, and a sentence appeared before my eyes.
-<&>「The auction house was in chaos. This was unthinkable. The hair of a mere incarnation was treated as the appendage of a 'End-level Outer God'.」
+<&>「The auction house was in chaos. This was unthinkable. The hair of a mere incarnation was treated as the appendage of an 'End-level Outer God'.」
 For the first time since leaving the Fear Realm, I was startled.
 Sentences narrated within the colorless landscape.
-<&>「The Master of the Fear Realm died eight years ago, and every single one of his appendages was collected. However, the scale had just appraised the appendage of an 'End-level Outer Ood'. The meaning was clear.」
+<&>「The Master of the Fear Realm died eight years ago, and every single one of his appendages was collected. However, the scale had just appraised the appendage of an 'End-level Outer God'. The meaning was clear.」
 It wasn't my thoughts, nor was it a record of 'Ways of Survival' or the [Fourth Wall].
 <&>「The 'Settlement Scale' is broken.」
 It was a scene similar to when I used [□□].
 Someone was interpreting the reality before my eyes to their own liking.
-<&>「The incident was immediately transmitted to the 'Management Bureau'.」
+<&>「The incident was immediately transmitted to the 'Administration Bureau'.」
 The next moment, a powerful aftershock blasted from the scale, and it immediately ceased functioning.
-<!>[A new notice from the Management Bureau has arrived!]
+<!>[A new notice from the Administration Bureau has arrived!]
 <!>[A 'Probability Appropriate Determination' will soon be conducted in the area!]
 <!>[The 'Settlement Scale' will be temporarily suspended while the 'Probability Appropriate Determination' in the area is conducted!]
 The incarnations sighed.
@@ -187,7 +187,7 @@ Namgung Myung, catching his breath, asked in a tense voice.
 "I don't know."
 I stared at the message from the management office blinking in the air, thinking,
 <&>「There was no such thing as a bug.」
-The reason my hair received a 'End-level' rating was because I inherited the story of the 'King of Fear.'
+The reason my hair received an 'End-level' rating was because I inherited the story of the 'King of Fear.'
 However, someone observing this situation was denying this fact and trying to attribute the situation to a 'scale malfunction'.
 The reason was clear. They didn't want me to gain any more from this situation.
 <!>[The 'Recorder of Fear' who writes <Vedas Biotech> looks at you with a displeased look.]

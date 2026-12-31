@@ -25,7 +25,7 @@ Trusting my companions is definitely one way. If they were the ones they are now
 Even if I fail, I can become the agent of the 'Tiger Eating Rice Cakes' and successfully carry out the next scenario, and come back to find my companions.
 But if that happens, what happens to the stories we have built here?
 Our story built up through 「The Three Little Pigs」, 「The Fox and the Crane」, and 「The Goose That Laid the Golden Egg」.
-The time we built up step by step to confront the <Zodiac>, where we cast pandas and wolves and gathered in a small brick house to plan the next 'story'.
+The time we built up step by step to confront the <Twelve Zodiacs>, where we cast pandas and wolves and gathered in a small brick house to plan the next 'story'.
 "Dokja-ssi?"
 Anyone can see that following the 'Tiger Eating Rice Cakes' was the better choice.
 We know that what the incarnations want is to have powerful sponsors backing them, compete quickly on a wider stage, and gain rewards.
@@ -81,7 +81,7 @@ The old stories surrounding him spoke on his behalf.
 <!>[The story 'The Evil Beast' laughs at you.]
 <!>[The story 'The One Who Calls The Spear' roars.]
 <!>[The story 'A Monster That Eats Humans' is looking at you.]
-<!>[The story 'The Owner Of The Rotten Rope''s eyes shine.]
+<!>[The story 'The Owner Of The Rotten Rope's eyes shine.]
 ...
 The soul of the 'Tiger Eating Rice Cakes' is nowhere to be seen in these stories, of which we cannot even tell how old they are. His soul, faintly visible through the gaps in the thickly covered stories, is simply,
 <!>[Now it's time to leave.]
@@ -101,7 +101,7 @@ And in this <Star Stream>, a contract is above all a sacred probability.
 <#>【It's okay.】
 The entire Zone 13 began to shake.
 <!>[<Star Stream> detects the unexpected behavior of the 'Lost Guide'.]
-<!>[The management bureau controls unexpected situations.]
+<!>[The Administration Bureau controls unexpected situations.]
 The 'Tiger Eating Rice Cakes' was smiling.
 <!>[You're caught, you foolish monster from another world.]
 The moment Lycaon's power overflowed, a message flew in from the air.

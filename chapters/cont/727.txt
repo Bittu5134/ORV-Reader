@@ -12,7 +12,7 @@ In other words, only the zodiac or animal Constellations can observe the affairs
 <!>[The Constellation 'The First Pig to Die' is looking forward to your performance.]
 <!>[The Constellation 'The Nail-Eating Rat' pays attention to your judgment.]
 This at least lowered the possibility that <Asgard>, <Olympus>, and other large nebulae that had been bothering me would directly intervene in the situation.
-The task at hand now is to recreate「The Three Little Pigs」.
+The task at hand now is to recreate 'The Three Little Pigs'.
 That's the only way to deal with the wolf, which isn't invincible only at night.
 I asked, looking around at my companions.
 "First of all, could you please tell me what kind of animal each of you became?"
@@ -54,7 +54,7 @@ I thought I had heard something wrong.
 "Do you know what The Three Little Pigs is about?"
 Killer King nodded confidently and answered.
 "It's a story about the three little pigs killing a wolf with a brick."
-In what universe is this「The Three Little Pigs」?
+In what universe is this 'The Three Little Pigs'?
 If you think about it broadly, it was difficult to see that the story was completely wrong, but in any case, it seemed clear that Killer King did not know the exact original story.
 When I looked at the other party members, it was Kyung Sein who answered first.
 "Actually, I haven't read many fairy tales."
@@ -62,7 +62,7 @@ Even if it's a famous story, at least one person may not know it.
 I turned to Ye Hyunwoo. Of course the smart 7th apostle would know this.
 Ye Hyunwoo asked back, scratching his cheek in annoyance.
 "Um, like an old-fashioned version of Baby Shark?"
-Come to think of it,『The Three Little Pigs』is already an old story.
+Come to think of it, 'The Three Little Pigs' is already an old story.
 It's natural that friends these days don't know.
 But what about Dansu ahjussi?
 "That's because my Jiyoon doesn't like fairy tales..."
@@ -126,7 +126,7 @@ With wolves coming right around the corner, does it make sense to build a 'brick
 Was this scenario really designed to be cleared that way?
 "There was no 'Revolutionary' in the revolutionary scenario."
 It was Killer King who said those words.
-'And there are no 'brick houses' here."
+"And there are no 'brick houses' here."
 I looked at Killer King. Then Killer King also looked at me.
 "Perhaps."
 "If I'm right."
@@ -179,7 +179,7 @@ I slowly grabbed the fragment of the story stuck on the wall. It would be a good
 <!>[You can enter your actions.]
 <!>[The action you entered will be 'reinforced'.]
 As expected, [Sentence Enhancement] can now be used again.
-<&>「Sentence Enhancement is a skill that is activated and even ignored scenario restrictions.」
+<&>「Sentence Enhancement is a skill that is activated and can even ignore scenario restrictions.」
 I always used this skill only to strengthen [Incite].
 However, wouldn't it be possible to use this skill a little differently?
 <!>[Fragment of the story 'The House That Is Not a Brick House' stops its storytelling.]

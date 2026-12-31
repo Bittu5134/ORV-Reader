@@ -48,7 +48,7 @@ With a feeling of time slowing down for a moment, I began to read the letters on
 +
 * Part of this document was modified by SVRP.
 SVRP. PW 00843.
-Disaster-level Fear—Tooth fin
+Disaster-level Fear—Tooth Fin
 An Outer God that has reigned over the seas as a Fear for a long time.
 A Fear fusion occurred over time immediately after birth. The result of the re-examination of the individual's legend wavelength confirmed a 'chimera' transformation.
 ...
@@ -105,7 +105,7 @@ Just the fact that the thing didn't attack me right away seemed possible.
 Just a little more, just a little more—
 <!>[A new Fear has been unlocked!]
 And finally, the Tooth Fin's mouth bit my hand.
-<!>[Cataclysmic Fear—'Tooth Fin' takes hostility from you.]
+<!>[Catastrophic Fear—'Tooth Fin' takes hostility from you.]
 I felt the story fragment wrapped around my fingertips disappear as it touched something damp.
 <!>[A new interpretation of the Fear has been acquired!]
 <!>[Interpretation suggestion: Do not judge by the fin.]

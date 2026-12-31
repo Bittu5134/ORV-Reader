@@ -106,11 +106,11 @@ The match began, and the battlefield opened. With wild cheers, the constellation
 <@>[Thanks to you, I was able to make the 'final bet'. If I'd gone this far, even that dead child would understand.]
 The golden dice rolled violently in the air.
 It was spinning. It was evidence that the constellations were flocking to the gambling table.
-<!>[Someone bet on Team 'Veda'.]
-<!>[Someone bet on Team 'Veda'.]
+<!>[Someone bet on Team 'Vedas'.]
+<!>[Someone bet on Team 'Vedas'.]
 ...
 The bet just kept growing.
-Perhaps the scale of this gambling table would be one of the largest since the opening of 'Valhalla Hong'.
+Perhaps the scale of this gambling table would be one of the largest since the opening of 'Valhalla Hall'.
 <@>[But let me ask you one thing.]
 But the scale of this table wasn't simply because Jung Heewon bet so many coins.
 <@>[Why on earth did you... place such an 'additional bet'?]
@@ -126,12 +126,12 @@ That was the 'additional bet' that Jung Heewon had proposed to Skuld.
 <&>「"I'll bet on Team 'Zarathustra'. However, I'll place an additional bet on 'the match ending before the first prophecy appears'."」
 It was puzzling.
 There was absolutely no reason to make such an outrageous bet. Nevertheless, Skuld accepted Jung Heewon's offer.
-<&>「"How about an additional 100,000 D-coins?"」
-Not just 100,000, but a whopping 200,000 D-coins had flowed into the betting table, and he had no reason to refuse.
+<&>「"How about an additional 100,000 Coins?"」
+Not just 100,000, but a whopping 200,000 Coins had flowed into the betting table, and he had no reason to refuse.
 <@>[You can never win this bet.]
 Samyeondaesa already knew from his long experience. Skuld's 'Golden Dice Special' was a game orchestrated by the so-called big shots.
-<!>[Someone bet an additional 5,000 D-coins on 'The match ends after the first prophecy appears!']
-<!>[Someone bet an additional 10,000 D-coins on 'The match ends after the first prophecy appears!']
+<!>[Someone bet an additional 5,000 Coins on 'The match ends after the first prophecy appears!']
+<!>[Someone bet an additional 10,000 Coins on 'The match ends after the first prophecy appears!']
 ...
 As a huge amount of coins flowed into the gambling table, naturally, hidden whales emerged, eager to gobble up the blind money.
 But Jung Heewon remained calm.
@@ -146,13 +146,13 @@ Amidst the excited crowd, Samyeondaesa felt goosebumps.
 <@>[You, no way.]
 Gazing at Jung Heewon, who silently watched the match, Samyeondaesa was amazed by the incarnation's insight.
 <@>[To buy the Prophet a little more time...]
-The constellations within the battlefield had already conspired with the Skuld's 'big hands'. Therefore, the current situation was clear.
+The constellations within the battlefield had already conspired with Skuld's 'big hands'. Therefore, the current situation was clear.
 <&>「The constellations within the stadium will not end the match immediately in order to seize Jung Heewon's amassed wealth.」
-Jung Heewon likely anticipated this. Jung Heewon had invested a whopping 200,000 D-coins to buy time for Team Zarathustra.
+Jung Heewon likely anticipated this. Jung Heewon had invested a whopping 200,000 Coins to buy time for Team Zarathustra.
 <&>「If this development continues, the Prophet's team can avoid annihilation until the 'First Prophecy' appears.」
 Samyeondaesa, moved by Jung Heewon's determination, secretly wiped away tears.
 "What are you talking about? I bet to win?"
-Jung Hweewon muttered something strange.
+Jung Heewon muttered something strange.
 "Oh, by the way, I don't know how to split that money if I win."
 <@>[What on earth are you talking about—]
 Samyeondaesa grew anxious. Upon closer inspection, he saw that this incarnation truly intended to win the bet.
@@ -160,7 +160,7 @@ Samyeondaesa grew anxious. Upon closer inspection, he saw that this incarnation 
 And a moment later, Samyeondaesa's eyes widened. While no other constellations noticed, Samyeondaesa was the only one who recognized the incarnation.
 Jung Heewon, who was watching the same scene, said,
 "Isn't that obvious?"
-Screen 4: A man approaches the still constellations of 'Veda' with a menacing air.
+Screen 4: A man approaches the still constellations of 'Vedas' with a menacing air.
 Amidst the magical scenery, Samyeondaesa stared blankly at his coat fluttering in the air.
 <&>「"Someday, I really want to try a scenario like Kim Dokja."」
 Jung Heewon said, as if she understood Samyeondaesa's feelings.

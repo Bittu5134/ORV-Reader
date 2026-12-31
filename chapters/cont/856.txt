@@ -31,16 +31,16 @@ Is this really 'me'?
 What do you know about me?
 How could you describe me like that, knowing who I am and what I'm thinking?
 <&>「I could see what was going on. Cheon Inho's smiling face was visible behind the people. His lips were speaking.」
-'Choose.'
-Will you share food and become a hero? Or will you monopolize food all by yourself and become a villain?」
+<&>「'Choose.'」
+<&>「Will you share food and become a hero? Or will you monopolize food all by yourself and become a villain?」
 "Ah, hahaha."
 Is such a sloppy villain really 'me'? He turned the page over and over again, thinking that.
 Finally, his eyes stopped at one sentence.
 <&>「"Huh, huh... Yes, you..."」
-The guy couldn't finish his words. That was because Jung Heewon, who appeared from behind, pierced Cheon Inho's face from the crown down.」
+The guy couldn't finish his words. That was because Jung Heewon, who appeared from behind, pierced Cheon Inho's face from the crown down.
 Cheon Inho read his own death over and over again. It was a proper and accurate death.
 Cheon Inho, who had been reading that sentence over and over with eyes full of disbelief, slowly raised his head.
-"Is this all there is to my story?
+"Is this all there is to my story?"
 <@>[Yes.]
 "This is not me."
 <@>[But it is you.]
@@ -117,7 +117,7 @@ Hermes told him about the true nature of the 'Revelation'. In this world, there 
 <&>「"It's cut off? Why?"」
 <&>「[Probably because there is no reason for the 'Revelation' to exist in this world anymore.]」
 The timing of the Revelation's disappearance was after the death of the Supreme King Yoo Joonghyuk. As if there was no need for any more sentences in the world where he disappeared.
-<&>「[Cheon Inho, I think this way. The Revelation is actually a complete story, and at the center of that story is 'Supreme King Yoo Joonghyuk.]」
+<&>「[Cheon Inho, I think this way. The Revelation is actually a complete story, and at the center of that story is 'Supreme King Yoo Joonghyuk'.]」
 Hermes's reasoning was correct. The result was the book he was holding in his hands right now.
 <&>「"Hermes. If you help me, Olympus will be destroyed. Why did you decide to help me?"」
 <&>「[Well. Maybe... I also got bored with the 'Revelation'.]」
@@ -137,7 +137,7 @@ The Dokkaebi King waved his hand lightly as if he had already read all of his st
 <@>[You can't beat me.]
 Cheon Inho's specialty was 'information warfare'.
 Based on a tactical strategy. So it was natural that he couldn't use any force against the 'Dokkaebi King' he was seeing for the first time.
-However, at that moment, with a slap, the 'Dokkaebi King's' finger was cut off.
+However, at that moment, with a slash, the 'Dokkaebi King's' finger was cut off.
 <!>[How—]
 When the Dokkaebi King hurriedly looked around, Cheon Inho was already gone. When he turned around, Cheon Inho was dragging his knees and had reached the 'Final Wall'. It was the application of the ability of the Ten Evils, Ye Hyunwoo, the 'Disappearing One'.
 "You didn't see it properly. How did I clear the 'Final Chapter'?"

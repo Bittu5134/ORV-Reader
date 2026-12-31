@@ -51,7 +51,7 @@ I felt a pang of disappointment, but I shamelessly shrugged my shoulders.
 <#>【As long as everyone else is okay with it.】
 The other Recorders didn't seem to want to clash with Hermit, so they didn't particularly complain about the order.
 While Hermit carefully considered his options, Moral asked,
-<#>【Hermit, which one will you choose? He told us  there's a trap, didn't he?】
+<#>【Hermit, which one will you choose? He told us there's a trap, didn't he?】
 <#>【It's obvious. Number 1 is a trap.】
 The 'number 1' they were talking about was 'the adventures of the great Disaster-level Fear: Kim Anna'.
 Moral objected.
@@ -74,7 +74,7 @@ There are three 'Large Fragments of the Oldest Dream' identified so far.
 Honestly, I was surprised by the information, which was more valuable than I expected.
 This document served as a sort of indicator of how much the 'Recorders of Fear', including the 'Unchanging One', understood about the 'Oldest Dream'.
 +
-2. Object Name: 'King of Fear'.
+2. Object name: 'King of Fear'.
 A fragment torn off when the 'Fear Realm' met its end. It's believed that some of it was absorbed by ■■■■■■ at that time.
 ...
 +
@@ -115,7 +115,7 @@ I see. I expected it, but that's really how this city was created.
 The Hermit's third option was 'the secret of the 'Oldest Dream' that the Recorder 'Bicheonhori' was curious about'.
 I wrote a sentence in the air and sent it to him.
 <&>「The secret of the 'Oldest Dream' that Bicheonhori was curious about is...」
-As I wrote the sentence, old memories flooded back. That day, I had shared a secret at the inn in Bicheonhori.
+As I wrote the sentence, old memories flooded back. That day, I had shared a secret at the inn with Bicheonhori.
 <&>「It's about 'the food the Oldest Dream hates the most'.」
 The Hermit's head throbbed as he read the sentence.
 <#>【What is this...】
@@ -148,7 +148,7 @@ All the messages I had sent began to be filtered.
 <#>【Gasp.】
 I heard a pop, and then I saw something flowing out of Hermit's head. Something like bloody juice was dripping onto the floor.
 <#>【You... What on earth did you send me?】
-Hermit's body, who had been glaring at me as if he couldn't understand, dispersed. It was unexpected. Kim Dokja's name wasn't exactly a secret anymore, and I thought this level of information would be okay since even Bicheonhori and Asmodeus would share it without a second thought... or was I wrong?
+Hermit's body, which had been glaring at me as if he couldn't understand, dispersed. It was unexpected. Kim Dokja's name wasn't exactly a secret anymore, and I thought this level of information would be okay since even Bicheonhori and Asmodeus would share it without a second thought... or was I wrong?
 As Hermit's figure vanished in an instant, Moral, who was standing nearby, exclaimed in admiration.
 <#>【Wow... That's surprising. Information that could force the expulsion of a red-ranked Hermit. That's extremely dangerous information.】
 I felt there was some misunderstanding, but since it wasn't important, I didn't point it out.
@@ -236,4 +236,4 @@ I couldn't ask. Perhaps because eight years lay before us, and—
 <#>【It seems you've enjoyed it enough. If you've seen it all, please leave.】
 Because the one who knows those eight years is here with us now.
 I glared into the air and said,
-<#>【Bicheonhori, Weilong】
+<#>【Bicheonhori, Weirong】

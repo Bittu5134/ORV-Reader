@@ -30,7 +30,7 @@ killer_king¹ = killer_king
 <?>[1] It was written in English in the original.
 Killer King. Aside from the fact that it's a combination of two cool words, it's a pretty uninformative ID.
 On the other hand, the woman over there lighting the 'Magic Power Stove' was a little different.
-ansgkrthsu64 = LiteratureGirl64
+ansgkrthsu64 = LiteraryGirl64
 I didn't recognize her nickname, but it was clear that she was a book lover.
 LiteraryGirl64 placed the freshly caught ground rat meat on the Magic Power Stove and began roasting it with medicine.
 "Sit down for now."
@@ -95,7 +95,7 @@ Killer King coughed lightly and replied.
 "......Quite a few times."
 Suddenly, I understood the meaning of (12.8 times) in LiteraryGirl64's information list.
 She shook her head as if she was bored, and handed us each a skewer of ground rat.
-As I was about to take the skewer, Literature Girl 64 glanced in my direction. When I looked back at her, she bowed her head and mumbled something.
+As I was about to take the skewer, LiteraryGirl64 glanced in my direction. When I looked back at her, she bowed her head and mumbled something.
 I wasn't sure, but she seemed to be thanking me.
 I think she was thanking me for telling her the attack pattern earlier.
 "What?"
@@ -190,7 +190,7 @@ I knew what that skill was.
 "You have killed at least ten human beings."
 It is the stigma of an archangel who can read the sins of others.
 "Anything else to say? Murderer."
-It seems that 'Killer King''s sponsor is 'Archangel Jophiel'.
+It seems that Killer King's sponsor is 'Archangel Jophiel'.
 ***
 Author's Note
 Thank you.

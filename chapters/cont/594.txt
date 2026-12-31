@@ -33,7 +33,7 @@ I spoke up again in a frustrated tone.
 <#>【What did you see in there?】
 "Little kids......."
 <!>[Someone has used 'Lie Detection'.]
-'RepresentativeKimDokja' must be an 'outer god', and if you're an outer god, you're bound to have [Lie Detection].
+'RepresentativeKimDokja' must be an 'Outer God', and if you're an Outer God, you're bound to have [Lie Detection].
 That's a good thing for me.
 <!>[The exclusive skill 'Incite Lv. 4' has been activated!]
 "I saw some little kids watching a movie inside the theater. But it was dark, so I couldn't see much."
@@ -110,7 +110,7 @@ In my head, I weighed the magnitude of the sparks against my life.
 How much probability would it take for him to kill me?
 And how much more probability was he willing to sacrifice?
 <!>[The item analysis has been completed!]
-<!>[The item is 'Ever-changing (千變萬化)¹ Stealth Suit.]
+<!>[The item is 'Ever-changing (千變萬化)¹ Stealth Suit'.]
 <?>[1] 千變萬化: Literally 'thousand changes, ten thousand changes'.
 <!>[The item is S-grade.]
 <!>[You must be hit at least 10 times by the user of the item to obtain the item's form.]
@@ -162,7 +162,7 @@ I had to provoke him further, push him over the edge.
 The spark that had been running through his body earlier was getting stronger and stronger. Any moment now, he wouldn't be able to withstand the aftermath of probability.
 <#>【I'm getting more and more curious about who you are.】
 But RepresentativeKimDokja was smiling subtly at me.
-It looked like he was as pleased as angry.
+It looked like he was as pleased as he was angry.
 <#>【Suddenly, I feel very nostalgic.】
 RepresentativeKimDokja's head turned slowly to an odd angle.
 <#>【Right now, you look like someone I hate more than anyone and wanted to eat at the same time.】

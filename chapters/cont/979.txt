@@ -6,7 +6,7 @@ A die of iridescent hues ascended from Mitra's right hand, radiating a brillianc
 <!>[The constellation, 'Lord of December 25th', has transferred his 'Dice of Fate' to you!]
 The die traced a line of light through the air and settled firmly into my palm. The sensation was unsettlingly familiar, as if it had belonged to me from the very beginning. I knew exactly what it represented.
 <&>「Mitra has transferred his seat at the 'Round Table of Myths' to me.」
-This 'die' was my invitation—my ticket into the Round Table of Mythology.
+This 'die' was my invitation—my ticket into the Round Table of Myths.
 <@>[When a star reaches the level of myth, they possess a crystal of their own story, condensed to its absolute limit.]
 I belatedly realized the true identity of the die spinning in my hand. It was a fragment of a legend, forged at the very moment Mitra first ascended to the status of a Myth.
 <@>[You did not attain Mythology through the path of a 'constellation', so you never received your own. Therefore, take mine.]
@@ -40,11 +40,11 @@ The harsh radiance emanating from his form had dimmed. He was no longer using co
 <@>[A desire to avenge my defeat. A desire to punish the 'Round Table' for discarding me. I wanted to shake the Star Stream once more by becoming the center of a new legend.]
 "And now?"
 Through the die, I could vaguely sense the weight of Mitra's history.
-Mitra, who had lost his duel with 'Snowfield Kim Dokja' and was relegated to the master of 'Valhalla Hall'. I saw the history of a god who managed the lesser stars and witnessed countless desperate competitions.
+Mitra, who had lost his duel with 'Snowfield Kim Dokja' and was relegated to the role of master of 'Valhalla Hall'. I saw the history of a god who managed the lesser stars and witnessed countless desperate competitions.
 After a brief pause, Mitra continued.
 <@>[Once you ascend to the level of myth, you stop looking back at trivial stories. Unless it is a Giant Story, you rarely pay attention. You spend all day consumed by a stagnant laziness, reliving your own glory over and over again.]
 To complete a world is to close the door to it and become a prisoner. To complete a myth is to imprison oneself within that legend.
-In that sense, all the 'myth-grade constellations' at the pinnacle of this world were captives of their own stories.
+In that sense, all the 'Myth-grade constellations' at the pinnacle of this world were captives of their own stories.
 <@>[While staying in this hall, I was finally forced to look back at the stories of others.]
 Amidst that stagnation, an unexpected opportunity had presented itself to him.
 <@>[I was imprisoned in Valhalla, but in a sense, I was also liberated from my own narrative. Because I was forced to witness the stories of those beneath me.]
@@ -112,7 +112,7 @@ He was right. This wasn't just true for constellations, but for humans as well. 
 <&>「And yet, I know full well that such a story is not impossible.」
 I already knew of several constellations that had read a story, loved it, and changed the course of their existence because of it.
 And Mitra, too, was looking at the stars following him with a gaze similar to the ones I knew. They were the stars gathered in 'Valhalla Hall'.
-<@>[Actually, I hadn't made up my mind until then. But now, I have. The other myth-grade constellations may call me a loser or a coward. I don't care. I no longer seek the approval of the Round Table. I don't care if the universe laughs at my choices.]
+<@>[Actually, I hadn't made up my mind until then. But now, I have. The other Myth-grade constellations may call me a loser or a coward. I don't care. I no longer seek the approval of the Round Table. I don't care if the universe laughs at my choices.]
 The stars of the 'Hall of Golden Dice'—stars from countless different nebulae—had decided to abandon their affiliations to follow him.
 Mitra looked at them and spoke softly.
 <@>[I still wonder about the ■■ of this world. But I have chosen not to be the one who confirms it.]

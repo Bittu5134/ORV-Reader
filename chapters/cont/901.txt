@@ -41,7 +41,7 @@ I continued reading the interpreted message.
 Unfortunately, the recovered messages were impossible to properly confirm their contents.
 The only one that was intact was...
 <&>「Ne bu la Batt le」
-The Nabulae waged war?
+The Nebulae waged war?
 Is that what it means?
 <&>「? ? co in ? ?」
 This seems to be something related to coins. Is it related to that 'D Coin'?
@@ -59,7 +59,7 @@ Namgung Myung, who had been watching me for a moment, asked.
 "Can I ask you a few questions before we go through the portal?"
 "Yes. Sure."
 "Benefactor, what stage of 'Transcendence' have you reached?"
-I wondered why he suddenly asked that, but upon thinking about it, Namgung Myung knew that I belonged to the 'Transcendence Alliance'.
+I wondered why he suddenly asked that, but upon thinking about it, Namgung Myung knew that I belonged to the 'Transcendent Alliance'.
 "Well, that's... Strictly speaking, I'm not a Transcendent. I failed to break through the First Stage of Transcendence."
 There are several conditions for achieving Transcendence in 'Ways of Survival'.
 For example, reaching a total ability score of 100, or 'forgetting' a skill whose proficiency has reached its limit...
@@ -68,7 +68,7 @@ For example, reaching a total ability score of 100, or 'forgetting' a skill whos
 In fact, when I first entered the 'Fear Realm', my goal was to achieve 'Transcendence'.
 For example, integrating the Transcendence's incarnation and the Constellation's soul into one being, just like Goryeo's First Swords Cheok Jungyeong did. In fact, my incarnation was precisely trained through the Time Fault, and I came pretty close to the First Stage of transcendence.
 However, that was it, and I was unable to achieve transcendence.
-Towards me who could not achieve transcendence, Chunghuh, the Commander-in-Chief of the Transcendence Alliance, said this.
+Towards me who could not achieve transcendence, Chunghuh, the Commander-in-Chief of the Transcendent Alliance, said this.
 <&>「"Transcendence can only be achieved by forgetting what you have, but it seems like there is something you must not forget."」
 Something I must not forget.
 <&>「"'Transcendence' may not be the only answer to reach 'after destruction'. Struggling to remember everything could also be another possibility for repair."」
@@ -174,6 +174,6 @@ That company passed by 'very quickly'.
 But I definitely saw it clearly. That 'company', without a doubt—
 +
 ...
-—only we, know the ending of this world.
+—only we know the ending of this world.
 +
 It was a company I knew very well.

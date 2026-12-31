@@ -3,7 +3,7 @@ I stared down at the bug's body for a long time.
 It didn't make sense. Something must be wrong with the <Star Stream> system if it still deemed this bug to be 'alive'.
 "Now I just have to wait, right? I did as I was told."
 "Hey, we've completed our assignment, let us out!"
-Why isn't there a scenario completion message. A system message should have appeared as soon as the bug was killed.
+Why isn't there a scenario completion message? A system message should have appeared as soon as the bug was killed.
 <!>[There has been a problem with the main scenario system.]
 With a tsuchuchut sound, Bihyung appeared out of thin air. He looked back at me and the others with a troubled look on his face.
 <@>[Hey...... everyone.]
@@ -181,4 +181,4 @@ If I survive this, I might write the side story.
 <!>[The 'exclusive skill' becomes more active.]
 ***
 Author's Note
-There's 3 consecutive chapters today.
+There are 3 consecutive chapters today.

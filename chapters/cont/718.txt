@@ -24,7 +24,7 @@ Giant Nebula. Falling meteors.
 <!>[The Constellation 'Prisoner of the Golden Headband' nods to your courage.]
 Ji Eunyu.
 <!>[The Constellation 'Abyssal Black Flame Dragon' curses at the cowardly Giant Nebula...]
-<!>[The Constellation 'Tiger Eating Rice Cakes'... ]
+<!>[The Constellation 'Tiger Eating Rice Cakes'...]
 And.
 <!>[Your new story has been born.]
 <!>[The new story will be shared with your sponsor.]
@@ -39,7 +39,7 @@ It was snowing.
 Pure white snowy field. Footprints of someone walking ahead.
 I walked along those footprints. At first I walked, but soon I started running.
 I ran, suppressing my rising breath. On the way, I fell a few times and ended up in the snow. My feet suddenly fell into the cold, with sore eyes.
-<&>「"I will offer myself to <Star Stream>."」
+<&>「"I will offer myself to the <Star Stream>."」
 A strange sound, neither a scream nor a regular sound, came from inside me.
 That can't be possible. There's no way he's dead.
 There is no way that Kim Dokja, that Demon King of Salvation, would disappear like this.
@@ -62,7 +62,7 @@ I asked him.
 "Where is the Demon King of Salvation?"
 As usual, Kim Dokja took out a teacup from his chest, lazily poured his tea and took a sip.
 Steam rose from the teacup, and Kim Dokja slowly looked up at the sky, following the dispersing water vapor.
-A falling meteor shower decorated the empty sky of the snowy field. Perhaps it is the Historical-grade Constellations of the 'Giant Nebulae' that were sacrificed in this fight.
+A falling meteor shower decorated the empty sky of the snowy field. Perhaps it is the historical-grade Constellations of the 'Giant Nebulae' that were sacrificed in this fight.
 <&>「It was a really interesting story.」
 Interesting story.
 <&>「It's been a long time since I've seen the Giant Nebulae get into trouble like that.」
@@ -154,7 +154,7 @@ That we did it together.
 <!>[Your achievements will be announced on the <Star Stream>.]
 <!>[The modifier 'Demon King of Salvation' is announced on the Star Stream.]
 Those damn Giant Nebulae have finally been dealt a blow.
-<!>[In recognition of your amazing achievements, the 'Management Bureau' will improve and adjust the rewards of the sub-scenario.]
+<!>[In recognition of your amazing achievements, the 'Administration Bureau' will improve and adjust the rewards of the sub-scenario.]
 <!>[You have been provided with an 'SS-grade skill selection'.]
 Check out the newly received rewards and think together about what to choose.
 I felt like he was going to make a fuss because this story was good and that skill was good.

@@ -59,20 +59,20 @@ But Killer King's advice is right. As he said, there was no guarantee that every
 <!>[Oh, that's a lot of people now.]
 The theater doors at the back slammed shut, and the voice of a dokkaebi called out from the air.
 <!>[Now that the last of you have entered...... Those of you still in the basement, please come up to the first floor.]
-'Theater Dungeon' is a hidden scenario.
+'Theatre Dungeon' is a hidden scenario.
 Originally, the dokkaebi wouldn't intervene.
 "There are more people upstairs. We should be careful."
 At Dansoo ahjussi's words, we exchanged a quick glance and went up to the first floor.
 As we entered the lobby, the first thing we saw was a dokkaebi in a suit.
 <!>[Welcome. My name is Paul, I'm an intermediate dokkaebi.]
 The intermediate dokkaebi Paul.
-He appeared in Omniscient Reader. Messing up the 'Disaster of the Floods' scenario, getting beaten up by Kim Dokja, and being exiled.
+He appeared in Omniscient Reader. Messing up the 'Disaster of Floods' scenario, getting beaten up by Kim Dokja, and being exiled.
 It felt strange to run into him in the 41st turn.
 <!>[Hmph...... So many people came here this time. We can't even call it a 'hidden scenario' anymore.]
 By now, there were at least 40 people in the lobby on the first floor.
 <!>[And you guys are a little late. A few hours ago, the people who discovered this theater had already gone pretty far upstairs.]
 A screen floated up on the lobby ceiling.
-The screen showed the other incarnations attacking the upper levels of the theater dungeon.
+The screen showed the other incarnations attacking the upper levels of the Theatre Dungeon.
 —What the hell, it's no big deal, right?
 A young man chuckling and slashing at zombies in the movie, his hair dyed white and a tattered school uniform. A dark aura wrapped around a sharp knife.
 I realized who he was.
@@ -101,7 +101,7 @@ Paul laughed in amusement. There was a mild commotion in the lobby.
 I could see where they were coming from.
 The 'white coat' is too symbolic an item in Omniscient Reader.
 "Inho-ssi. That's Kim Dokja, right?"
-Kyung Sein whispered. Her eyes shook with anticipation.
+Kyung Sein whispered. Her² eyes shook with anticipation.
 <?>[2] They used "her" now so I'll go back to she/her unless stated otherwise.
 <&>「There might be a Kim Dokja somewhere in this world.」
 I can understand that. I don't think there's a reader here who doesn't expect that.
@@ -133,21 +133,21 @@ Maybe there's a new scenario I'm not aware of.
 <!>[A constellation who hasn't revealed their modifier is curious.]
 <!>[The constellation 'Tiger Eating Rice Cakes' worries about the incarnations.]
 From the looks of it, I can guess what he's trying to do.
-That damned intermediate-grade dokkaebi had started playing games with the owner of this 'Theater Dungeon'.
+That damned intermediate-grade dokkaebi had started playing games with the owner of this 'Theatre Dungeon'.
 <!>[Read the scenario description for yourself for more details.]
 <!>[A new sub scenario has arrived!]
 +
 <!>[Sub Scenario—Departure of the Cinema Trip]
-Category : Sub
+Category: Sub
 Difficulty: B
-Clear Conditions: The staircase of the 'Cinema Trip' will open in the Theater Dungeon. You can use the 'Cinema Trip' to quickly catch up to the starters. Roll the dice, clear the stages, and complete the 'Theater Dungeon' faster than the starters.
+Clear Conditions: The staircase of the 'Cinema Trip' will open in the Theatre Dungeon. You can use the 'Cinema Trip' to quickly catch up to the starters. Roll the dice, clear the stages, and complete the 'Theatre Dungeon' faster than the starters.
 Time Limit: —
 Reward: ???
 Failure: —
 +
 +
 * You can team up with up to 3 players to start your 'Cinema Trip'.
-*From the 1st floor to the 8th floor, every 'staircase' you can step on hides a [Normal Stage], [Bonus Stage], and [Trap Stage] respectively.
+* From the 1st floor to the 8th floor, every 'staircase' you can step on hides a [Normal Stage], [Bonus Stage], and [Trap Stage] respectively.
 * Each stage has a certain probability of a mission associated with a specific 'movie', and completing that mission awards a 'dice'.
 * You can climb stairs equal to the number of eyes rolled on the 'dice'.
 +

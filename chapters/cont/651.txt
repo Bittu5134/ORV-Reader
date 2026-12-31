@@ -71,11 +71,11 @@ When I jumped up with a strange scream, my surroundings were covered in pitch bl
 I had a strange dream.
 I think it was a dream about my parents and Ji Eunyu.
 As I relaxed my shoulders lightly and looked around me, I felt a heavy sensation in my right thigh.
-When I turned on the light on my smartphone, I saw Shin Yoosung leaned over who fell asleep.
+When I turned on the light on my smartphone, I saw Shin Yoosung, who had fallen asleep, leaning against me.
 Several memories came one after another.
 In order to collect Sangpyeong Tongbo, I entered the 'Field of Nagak', and met Shin Yoosung there.
 There, I helped Shin Yoosung to deal with the Ancient Nagak.
-I used [Enhance Sentence] to tame the Ancient Nagak. I even remember that I [incited] myself as Shin Yoosung'...
+I used [Enhance Sentence] to tame the Ancient Nagak. I even remember that I [incited] myself as 'Shin Yoosung'...
 My memory after that wasn't clear.
 Is it a side effect of [Incite]?
 "Shin Yoosung, are you okay?"
@@ -90,14 +90,14 @@ Fortunately, it seems that we cleared the 'Field of Nagak' without much trouble.
 In the meantime, the message log was pushed back for a long time.
 <!>[You are the first to hunt more than 500 'Nagaks'!]
 <!>[Cleared the 1-person dungeon.]
-<!>[You have obtained 2 tokens as a basic reward.]
+<!>[You have obtained 2 Sangpyeong Tongbo as a basic reward.]
 <!>[We have acquired 8 additional Sangpyeong Tongbo as a mass slaughter bonus for Nagak.]
 <!>[As a special reward, you acquired the exclusive skill 'Breath'.]
 Exclusive Skill [Breath].
 Although it is a full-time skill that makes you hold your breath for up to 30 minutes with a single breath, it is a useful skill when you have to go through a contaminated area or engage in underwater battles.
 <!>[You have succeeded in hunting down the 'Hidden Boss' in the 1-person dungeon.]
 <!>[You will receive an additional reward.]
-Even got an additional reward by hunting the hidden boss of the 'one-person dungeon - Ancient Nargak'
+I even got an additional reward by hunting the hidden boss of the 'one-person dungeon - Ancient Nagak'
 <!>[Obtained the 'Provocation Fire Flute'.]
 The flute of provocation. An item that greatly reduces the enemy's mental strength when used, and gathers scattered enemies in one place.
 I honestly don't know where to use this.
@@ -113,7 +113,7 @@ Come to think of it, this scenario ends when you give that constellation the anc
 <!>[The constellation 'Abyssal Black Flame Dragon' looks at the 'Prisoner of the Golden Headband' pathetically.]
 <!>[The constellation 'Prisoner of the Golden Headband' says he would like you to cook it for him if possible.]
 I hesitated for a moment, then muttered into the air.
-"It's going to take a few days to do it. Is that  okay?"
+"It's going to take a few days to do it. Is that okay?"
 <!>[The constellation 'Prisoner of the Golden Headband' says he can wait that long.]
 This bought me some time.
 By the way, when I got out of the dungeon, the Ancient Nagaks disappeared, so how do I consecrate the meat of the ancient horns?
@@ -138,7 +138,7 @@ Shin Yoosung looked up at me with her eyes wide open. I gave the child enough ti
 "But I won't be of much help."
 "If it wasn't for Shin Yoosung, I would be dead."
 "That helped me..."
-Shin Yoo-seung bit her lip and murmured while lowering her head.
+Shin Yoosung bit her lip and murmured while lowering her head.
 "You don't even know who I am..."
 What drove this child to this extent?
 <&>「"Something like a devil."」
@@ -155,7 +155,7 @@ If you ask me how I know, there are no words to explain.
 <&>「"Ahjussi."」
 <&>「"I will not give up. Just like Ahjussi saved me time and time again."」
 <&>「"My name is Shin Yoosung. Shin Yoosung from <Kim Dokja's Company>."」
-I've read and rewrote a lot of sentences about you, I can answer that.
+I've read and rewritten a lot of sentences about you, I can answer that.
 But that wouldn't be an appropriate thing for Shin Yoosung now.
 Who is in front of me right now is not 'Shin Yoosung in the 3rd round', but 'Shin Yoosung in the 41st round'.
 <&>「"What were we to the captain?"」
@@ -201,7 +201,7 @@ Looking for a seat in the lobby, I thought for a moment about Shin Yoosung.
 This is the 41st round not recorded in 'Ways of Survival'.
 In this round, Shin Yoosung, the 'Disaster of Floods' who went to Kronos won't appear.
 Then, who will be the disaster of the 'fifth scenario'?
-As soon as the 10 Sangpyeong Tonggi were inserted into the entrance of the lobby, a dim light began to permeate the lobby.
+As soon as the 10 Sangpyeong Tongbo were inserted into the entrance of the lobby, a dim light began to permeate the lobby.
 "I'm going to enter the Hidden Dungeon. It could be dangerous, would you mind?"
 Since the entrance to the National Palace Museum had collapsed anyway, I couldn't try to escape.
 I had no choice but to clear the dungeon.
@@ -209,10 +209,10 @@ If even one person clears this dungeon, the remaining members will be automatica
 "It's okay. I was prepared for that much."
 As I looked at the child who spoke resolutely, a corner of my chest was sore.
 I didn't wait any longer and used the Sangpyeong tongbos.
-<!>[You can advance to the hidden chapter by using 10 prize reports.]
+<!>[You can advance to the hidden chapter by using 10 Sangpyeong Tongbo.]
 <!>[Would you like to enter the hidden chapter, 'Field of the Big Dipper'?]
 "Enter."
-I couldn't find any traces of other kings either in the National Museum of Korea or in the 'Field of Nagaks'.
+I couldn't find any traces of other kings either in the National Palace Museum or in the 'Field of Nagaks'.
 In other words, other kings have already collected 10 pieces of Sangpyeong Tongbo and entered the field of the Big Dipper.
 "The culprit who destroyed the museum must also be in this dungeon."
 I blinked and my vision wavered.
@@ -221,7 +221,7 @@ I imagined the scenery that would soon unfold.
 After a while, an open waiting room appeared as explained in the main story when reading.
 However, there was one thing that was different from the main story.
 With a cool sense of tension, I narrowed my eyes even more.
-In the 'Field of the Big Dipper', we have collect all the star jewels scattered across the seven gates to summon the 'Death Sword'.
+In the 'Field of the Big Dipper', we have to collect all the star jewels scattered across the seven gates to summon the 'Death Sword'.
 So the waiting room had to have a total of seven doors according to the number of star jewels.
 <&>「But now, there was only one door visible in the waiting room.」
 The scenario had changed.

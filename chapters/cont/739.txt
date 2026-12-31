@@ -12,8 +12,8 @@ The prisoner, who had been trapped in the prison of a scenario for a long time a
 "A-are you really going to change the story?"
 The crane owner looked at me with a nervous expression.
 "I can change it for you."
-"If the <Zodiac> finds out..."
-"The <Zodiac> can't come."
+"If the <Twelve Zodiacs> finds out..."
+"The <Twelve Zodiacs> can't come."
 I pointed to the entrance of the inn with my chin. Lycaon was sitting there, cross-legged, with his eyes closed.
 Several beastmen looked at each other and nodded.
 They also confirmed Lycaon's power. There was no fear of not believing what I said.
@@ -34,7 +34,7 @@ The crane owner nodded his head with a sigh.
 "There used to be one, but the last fox disappeared a few months ago."
 "What happened to the last fox?"
 "We stopped hearing from him after he was captured by the Zodiac."
-<Zodiac>.
+<Twelve Zodiacs>.
 It was obvious why they did what they did.
 <!>[The presence of the story 'The Fox and the Crane' opens up.]
 This is probably because it would be difficult if someone who has built up a legend in Zone 13 threatens their position.
@@ -45,7 +45,7 @@ The owner muttered in a weak voice.
 "The fox is probably dead."
 Perhaps that's what the 'story' said.
 Because he and the fox are tied together by stories.
-"At first, I thought about disposing of the stories in the <Zodiac>. If I hand over the stories there, even if the stories are deformed, their status will be maintained."
+"At first, I thought about disposing of the stories in the <Twelve Zodiacs>. If I hand over the stories there, even if the stories are deformed, their status will be maintained."
 I thought of the wolf Constellation struggling to maintain 「The Three Little Pigs」.
 "But I couldn't do that. I didn't want to bow down to the guys who captured the fox, even if it meant losing the story."
 The owner lowered his head as he said that.
@@ -67,7 +67,7 @@ Time limit: —
 Reward: 12,000 recycled coins or 2,000 recycled coins and an unidentified story fragment
 Failure: —
 +
-The situation was different from the time of 「The Three Little Pigs」. Since the situation did not specifically involve the <Zodiac>, there was no hesitation in participating on stage.
+The situation was different from the time of 「The Three Little Pigs」. Since the situation did not specifically involve the <Twelve Zodiacs>, there was no hesitation in participating on stage.
 The problem is finding a role to play the role of a 'fox'.
 Killer King raised his hand.
 "I will do it."
@@ -92,7 +92,7 @@ The management bureau did something helpful for the first time in a while.
 Well, considering what happened at the Washington Dome, upward payment is quite possible.
 By the way, it is a historical-grade story selection.
 Historical-grade stories are mostly trash, but there are some useful ones, such as 「The Persistent Murim Master」.
-There are also things that display processing abilities when fused, such as 「earrings when worn on the ear」or 「nose rings when worn on the nose」.
+There are also things that display processing abilities when fused, such as 「earrings when worn on the ear」 or 「nose rings when worn on the nose」.
 I checked the reward list with some anticipation.
 <!>[Check the list of historical-grade story rewards.]
 <!>[You can choose one of a total of 461 stories.]
@@ -107,7 +107,7 @@ Could it be that some of this is useful?
 For some reason, all I could see were lame stories.
 There is also a story that would have happened if the Demon King of Salvation was next to me.
 I continued to look at the stories.
-Number 10, Number 30, Number 50, Number 100..
+Number 10, Number 30, Number 50, Number 100...
 +
 122. I'm not getting my hair cut.
 123. Head Shoulders Knees Toes
@@ -124,11 +124,11 @@ The moment when I finally felt resigned to whether or not I should give up.
 +
 I looked closely at the last story that came out.
 Why on earth is this story here?
-'Owner of the Fox Ears Headband''
+'Owner of the Fox Ears Headband'
 According to my thoughts, this 'story' was definitely that 'story'.
 Probably when <Kim Dokja's Company> visited the amusement park in <Oz>.
 <&>「"What are you doing here?"」
-When I turned around, Yoo Joonghyuk was there, wearing a fox headband as expected.」
+When I turned around, Yoo Joonghyuk was there, wearing a fox headband as expected.
 ... Even if it's not that story, it doesn't matter. Anyway, since 'fox' was included, it was a story that could be used immediately.
 'I will choose number 461.'
 <!>[The historical-grade story, 'Owner of the Fox Ears Headband' has been acquired.]
@@ -159,7 +159,7 @@ Even if I were to act as the fox's replacement and successfully stage the story,
 As in 「The Three Little Pigs」, there may be ways to change the plot of the story and introduce new stories or make other animals appear, but these are also temporary measures.
 "Don't you want to become famous again?"
 "What do you mean?"
-"Originally, 'The Fox and the Crane' is a story as famous as 'The Three Little Pigs'.
+"Originally, 'The Fox and the Crane' is a story as famous as 'The Three Little Pigs'."
 The owner looked confused.
 "Don't you want to share your story with the <Star Stream> once again?"
 Creating a story that everyone knows about in the <Star Stream>. It is the dream of every Constellation shining in the sky.

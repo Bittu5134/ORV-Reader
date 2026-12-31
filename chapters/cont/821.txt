@@ -87,7 +87,7 @@ I felt an ominous feeling, and her whole body was shaking. Her red eyes turned w
 The lights were blinking.
 Once. Twice. Three times.
 FourFiveSixSevenEightNineTenElevenTwelveThirteenFourteenFifteenSixteenSeventeenEighteenNineteenTwentyTwentyOneTwentyTwentyTwentyThreeTwentyFourteenTwentySixteenTwentySeventeenEighteenNineteenTwentyTwentyOneTwentyTwoTwentyThreeTwentyFourTwentyFiveTwentySixTwentySevenTwentyEightTwentyNineThirtyThirtyOneThirtyTwoThirtyThreeThirtyFourThirtyFiveThirtySixThirtySevenThirtyEightThirtyNineForty
-<!>[Exclusive skill the 'Fourth Wall' is strongly activated!]
+<!>[Exclusive skill 'Fourth Wall' is strongly activated!]
 Something is wrong.
 "Anna Croft! Come to your senses!"
 I grabbed Anna urgently and shook her, but her consciousness had long since disappeared.
@@ -150,7 +150,7 @@ Hmm?
 None. My heart sank lightly.
 I put my hands in my bosom several times. I searched my pants pockets and my back pocket.
 My smartphone was gone.
-And that wasn't all. Most of the items I had were gone. I had no Unbreakable Faith or Thoughts. Of course, my coat was gone.
+And that wasn't all. Most of the items I had were gone. I had no Unbroken Faith or Thoughts. Of course, my coat was gone.
 <!>[Information synchronization complete.]
 I felt my head opening up along with a slight headache.
 <&>「Way of the Wind carried by my toes.」
@@ -163,7 +163,7 @@ It didn't take long for me to figure out the situation.
 The man the masked men were chasing appeared in front of me.
 I slowly opened my eyes and looked at the target.
 The fluttering black coat and the strangely familiar wide back.
-Thinking that something was strange, I widened my eyes even more, or at that moment, with a "spot~" sound, the masked man's head flew off.
+Thinking that something was strange, I widened my eyes even more, and at that moment, with a "spot~" sound, the masked man's head flew off.
 "Kwaaaaak!"
 What the hell.
 I quickly got out of the group and hid in a nearby forest.
@@ -194,7 +194,7 @@ I reflexively used [Character List]. And.
 +
 <Character Summary>
 Name: Yoo Joonghyuk
-Exclusive trait: Regressor 40 times> (Myth), Pro-gamer (Legendary)...
+Exclusive trait: <Regressor 40 times> (Myth), Pro-gamer (Legendary)...
 Exclusive skills: [Sage's Eye Lv. 10], [Hand to Hand Combat Lv. 10], [Weapon Training Lv. 10], [Mental Barrier Lv. 10]...
 +
 Yoo Joonghyuk, who was glaring at me as if he was going to kill me, collapsed forward.

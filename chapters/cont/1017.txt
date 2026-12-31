@@ -26,7 +26,7 @@ Perhaps it was because she pointed out the lack of probability every single day.
 <&>「"What? That carries a high risk, doesn't it?"」
 <&>「"It's just as dangerous no matter who you choose. And who knows? An option that no one else chose could win the lottery."」
 Normally, she would have shouted, "Not that ridiculous nonsense again!" but this time, she faithfully followed his advice. It was a matter of survival.
-<@>[The constellation, 'Lotus Blooming Under the Moonlight', looks upon you with concern.]
+<!>[The constellation, 'Lotus Blooming Under the Moonlight', looks upon you with concern.]
 And so, her patron star became 'Moonlight Empress Yoo Sangah', a member of <Kim Dokja's Company>. Had the editor been by his side, he likely would have shouted this with his characteristic cheesy gestures:
 <&>「"See! Congratulations on winning the lottery."」
 Even after that, she recalled his advice every time she made a choice. Whether clearing a scenario, obtaining a reward, or going through a growth event.
@@ -97,7 +97,7 @@ Even if it was unavoidable that Kim Dokja was out of contact, it was worth waiti
 For reasons unknown, the 'Round Table' of the constellations had lost its power. This caused a massive power vacuum in 'Ragnarok', bringing the battlefield into a temporary lull.
 Now was the only time to change the fate of this world.
 "You have arrived."
-With a light pause, Ferrargini came to a halt. Ji Eunyu and Anna Croft instructed the party behind them to wait briefly before walking forward. Anna Croft muttered softly,
+With a light pause, the Ferrari came to a halt. Ji Eunyu and Anna Croft instructed the party behind them to wait briefly before walking forward. Anna Croft muttered softly,
 "Up close, their power is immense."
 Even within the same 'Army of Calamity,' there are differences in strength between factions.
 The place they had just arrived at was one of the largest groups within the Calamity faction of this 'Ragnarok'. The Calamity side refers to this faction as follows:

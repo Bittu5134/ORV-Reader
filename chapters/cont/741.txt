@@ -37,9 +37,9 @@ However, I am a writer who writes stories.
 <!>[The story 'The Goose that Laid Golden Eggs' wants to tell its story again.]
 If there is a story that wants me, I will just live up to its expectations.
 "Now, please come here one by one and line up."
-The <Zodiac> was not the <Zodiac> from the beginning.
+The <Twelve Zodiacs> was not the <Twelve Zodiacs> from the beginning.
 So, do you know?
-Who among the beastmen here will become the new <Zodiac> and be on our side?
+Who among the beastmen here will become the new <Twelve Zodiacs> and be on our side?
 It doesn't matter if that's not the case.
 <!>[Your approval rating increases.]
 <!>[Currently, 33% of the prisoners in Zone 13 support you.]
@@ -53,7 +53,7 @@ For example,「The swallow carrying gourd seeds」.
 The swallow said that the stage production could not be created because there were no humans during that time.
 "As expected, it is possible to escape without notice. I thought it would never be possible to recreate it in Zone 13."
 <!>[The name of the story has been changed due to malformed staging.]
-<!>[The story 'The Panda Who Saw the Swallow Carrying Park Seeds' was born.]
+<!>[The story 'The Panda Who Saw the Swallow Carrying Gourd Seeds' was born.]
 Stories related to pigeons, jackdaws, elephants, parrots, and hyenas were also performed.
 The way we changed it was up to us. Sometimes a wolf appeared, sometimes a panda appeared, and I, who was able to transform using the mask, performed the role they were lacking depending on the time.
 "Thank you, thank you so much!"
@@ -112,7 +112,7 @@ The reward for the sub-scenario we cleared earlier—'The Fox and the Crane' has
 There was a reason for the delay in compensation.
 —It was a bit late to explain things to the higher-ups. This is my first time clearing a scenario like this.
 I had an idea what the situation would be.
-Although the story was reproduced, the name of the story was changed in the process, so the Management Bureau would have been at a loss as to whether to view this as a reproduction of 'The Fox and the Crane'.
+Although the story was reproduced, the name of the story was changed in the process, so the Administration Bureau would have been at a loss as to whether to view this as a reproduction of 'The Fox and the Crane'.
 —Anyway, I got scolded for insisting that it was to protect the Story when the fox and the crane showed up.
 'Thank you.'
 —No. Rather, the story is going really well, so keep it going.
@@ -144,8 +144,8 @@ Without hesitation, I ordered the story to feast.
 <!>[The story 'Heir of the Eternal Name''s hunger is appeased.]
 A warm feeling spread deep within my heart, and a message immediately came to mind.
 <!>[The synchronization rate with the sponsor has increased.]
-<!>[You can use the story fragment 'Kim Dokja's Third Method'.]
-'Kim Dokja's Third Method'.
+<!>[You can use the story fragment 'Kim Dokja's Third Way'.]
+'Kim Dokja's Third Way'.
 What ability does this fragment have?
 <!>[8-day time limit has been added.]
 It was then that someone grabbed my shoulder.
@@ -168,7 +168,7 @@ Ye Hyunwoo asked me with the same expression as Goo Seonah back then.
 Ah, was that the story?
 I answered with some relief.
 "It's okay. They are historical stories anyway."
-<!>[The influence of the story you are involved with, 'The Panda Who Saw the Swallow Carrying Park Seeds', becomes stronger.]
+<!>[The influence of the story you are involved with, 'The Panda Who Saw the Swallow Carrying Gourd Seeds', becomes stronger.]
 <!>[The influence of the story you were involved with, 'The Turtle With The Golden Egg and The Panda Who Happened to be There', becomes stronger.]
 <!>[The name of 'Kim Dokja' begins to become known throughout the <Star Stream>.]
 Originally, it would have been impossible to repair the stories in this way.

@@ -1,5 +1,4 @@
 <title>Story 1 — Treasure Hunt
-
 "The last game is 'Treasure Hunt'."
 When she first heard it, Yoo Sangah recalled the memory of the day she joined Mino Soft.
 The day she saw the legendary "Quest Interview" she had only heard about.
@@ -22,7 +21,6 @@ Yoo Sangah reflexively took out her smartphone. It was an announcement that an u
 "Everyone's updated, right? Now, here we go."
 <!>[MINO SOFT ver.4.24 has been updated.]
 <!>[Do you want to activate 'Treasure Hunt Mode'?]
-
 The app immediately loaded the camera screen once she approved GPS and camera integration. Just how many developers had they run ragged for an in-house picnic?
 "If you turn on the AR camera in the app and look around, you'll see things differently than usual. By the way, you can get your AR glasses from Manager Lee."
 "Uh, it's still a prototype, so handle it with care. Now, come grab yours one by one."
@@ -37,7 +35,6 @@ Yoo Sangah also received one.
 Staring at the portable batteries with the "MINO" logo neatly printed on them, she hesitated for a moment before taking two.
 <!>[The screen connection is complete]
 <!>[Let's start "Treasure Hunt"]
-
 The augmented reality screen was linked to the smartphone screen when she wore the large AR glasses.
 "Wow, the development team must have had a hard time."
 "...Mine is a bit translucent."
@@ -66,7 +63,7 @@ The HR and finance team members were the most eager, as if they felt disadvantag
 "I'm sorry."
 She had someone she wanted to partner with...
 People backed off, unable to push further against Yoo Sangah's apologetic, troubled smile.
-Among them was Han Myeongoh, head of the finance team.
+Among them was Han Myungoh, head of the finance team.
 She heard murmurs behind her.
 "Already? With who?"
 "She's probably just saying she doesn't want to, you know?"
@@ -75,7 +72,6 @@ The employees soon forgot about her and began teaming up among themselves.
 She was used to this kind of company event, but it was just as tedious as it was familiar.
 Yoo Sangah minimized the company app and checked the text messages she had ignored earlier.
 [When will you come home?]
-
 As she drafted and deleted replies repeatedly, employees passing by chatted about promotions.
 If they received extra points on their performance review this time, their promotions next quarter would be guaranteed. It seemed only Mino Soft would do something like this.
 Getting promoted would be nice.
@@ -85,9 +81,8 @@ Just in case, she worked on new certifications and studied coding in her spare t
 To present herself well to executives and clients, she kept up with fashion trends, jogged an hour every day, and did Pilates twice a week.
 [If you're going to keep doing that, pretend you don't have parents]
 [Sangah, your dad and brother...]
-
 But if someone asked if all of this was truly for a promotion...
-<&>「 You don't seem to like games very much. Why did you apply? 」
+<&>「You don't seem to like games very much. Why did you apply?」
 Mino Soft interview day.
 She thought she had hidden it completely.
 Furthermore, she hadn't expected to hear that from a fellow applicant, not even an interviewer.
@@ -116,24 +111,21 @@ Just like that day, three options stood before Yoo Sangah's eyes now.
 <!>[1. Treasure hunt main route]
 <!>[2. Give up and eat hamburgers given by executive director Kang]
 <!>[3. Treasure hunt hidden route]
-
 Yoo Sangah calmly scanned her surroundings.
 Kim Dokja was nowhere to be seen near the QA team. She hadn't run into him in a while, but had he skipped the event entirely?
 It would be just like him. She looked down at the portable battery in her hand. If the game had already started, she needed to hurry, too.
 <!>[* The main route is the route for normal game progress. You can earn rewards upon completion, and you won't be eliminated even if you fall into a trap]
 <!>[* Hidden routes are much more difficult and have a higher chance of elimination. You can get extra points]
-
 Ultimately, after reading the descriptions, Yoo Sangah chose the third option just as she had back then.
 <!>[You chose the hidden route]
 <!>[Follow the marked path]
-
 Immediately, an arrow icon appeared on the AR screen.
 The other employees who chose the hidden route alongside Yoo Sangah immediately bolted in the direction of the arrow.
 "Oh, I'm leaving first."
 "Take your time."
 "What's going on? Is this hidden?"
 Yoo Sangah didn't budge, watching the others rush off in a hurry.
-<&>「 If a path is labeled 'hidden' so openly, it's usually a trap. Who writes down secrets so blatantly? 」
+<&>「If a path is labeled 'hidden' so openly, it's usually a trap. Who writes down secrets so blatantly?」
 Yoo Sangah waited.
 Ten seconds, twenty seconds, then a full minute passed.
 Faint screams began to echo from ahead.
@@ -185,7 +177,6 @@ As Yoo Sangah turned to walk away, the girl suddenly reached out and tapped the 
 "The CEO's secret book."
 Yoo Sangah picked up the item shown on the AR screen.
 <!>[CEO's secret book]
-
 Explanation: Literally, the CEO's secret book. When you fall into a trap, you can revive only once in exchange for the CEO's secret.
 It was a really useful item.
 "...What do you do for a living?"
@@ -202,7 +193,6 @@ The self-proclaimed writer spoke animatedly.
 The girl shrugged, tapped something on her phone, and turned the screen toward Yoo Sangah.
 "I'm the top player."
 [Rank 1: Genius Pretty Girl Writer (NEW)]
-
 To maintain the number one spot on the server, she must have spent a fortune... Was she some third-generation chaebol? Yet, she didn't seem like the type.
 "You said you're a writer. What did you write?"
 "Do you read novels?"
@@ -238,7 +228,6 @@ Yoo Sangah didn't know if the girl was actually a writer, but a quick glance sho
 Checking the screen, Yoo Sangah realized she was walking up the mountain path side-by-side with the girl.
 There were no fellow employees around. Everyone seemed to be scattered looking for clues.
 <!>[The first clue is nearby]
-
 And there's a good timing notification.
 She hadn't intended to try this hard, but she was actually making progress.
 The girl spoke to Yoo Sangah, who was searching for the treasure by panning her camera.
@@ -249,7 +238,7 @@ It was a retro model from the 1990s, with a bulky CRT monitor and a horizontal d
 She couldn't believe they even had such a device. Seeing that the acquisition button did not appear, the computer itself did not seem to be a clue.
 When she pressed the screen and turned on the computer, a game soon appeared on the monitor.
 The game logo, colorful illustrations, and the main character's lines began to cross from the monitor on the screen.
-<&>「 I'm not going back. 」
+<&>「I'm not going back.」
 Perhaps because it was a prototype, the storytelling was rough. She couldn't tell what it was about, but it seemed rather aggressive, showing a shirtless man wielding a sword on screen.
 "...This is a bit like the novel I read."
 "A novel?"
@@ -273,7 +262,6 @@ No matter what input she entered, the character only thrust. A quick thrust. A n
 The two, who went to the round of 16, the quarterfinals, and the semifinals at once, are about to play in the finals.
 <!>[The final round of the dance competition begins]
 <!>[If you win the final round, you can get the first clue]
-
 At that point, a cutscene suddenly appeared.
 The woman in fairy clothes who appeared in the cutscene said,
 <!>["You came all the way up here. But it's a shame. The final match won't be as easy as you think."]
@@ -283,7 +271,6 @@ The girl grumbled at the lengthy cutscene.
 "...Is this a visual novel, not a fighting game?"
 The screen rippled. As the distortion cleared, a new scene appeared.
 <!>[You're climbing a rugged mountain range with your colleague]
-
 In a vast rocky landscape reminiscent of the Grand Canyon, the pitons securing the protagonist's rope to the rock face were beginning to pop out one by one.
 With a scream, the last anchor gave way, leaving the party dangling in the air, suspended by a single rope. The cutscene was surprisingly tense, causing Yoo Sangah to clench her fists.
 <!>[Leader! If this keeps up, we won't hold on much longer!]
@@ -293,14 +280,12 @@ Soon the screen stopped and options appeared.
 1. "More people need to live. Cut the rope and sacrifice one person." [Button A]
 2. "Life is all precious. Even if it is annihilated, it does not cut off anyone's rope." [Button B]
 <!>[You must decide in 60 seconds.]
-
 Yoo Sangah and the girl, checking the choices, murmured almost at the same time.
 "Trolley dilemma."
 "It's asking if you'll sacrifice the few to save the many."
 If the game's premise was correct, the protagonist was participating in a dance competition to be recognized as the 'Lord.'
 And the person who created the game was 'Mino Soft,' and it was the general employee who played the game.
 <!>[50 seconds left]
-
 Then the answer was simple.
 "I think the answer is option 1, sacrifice the few," the girl said.
 This was a game designed by a corporation. And corporations wanted leaders who would sacrifice the few for the sake of the organization. That was how corporate logic worked.
@@ -314,7 +299,6 @@ She was right. From a corporate perspective, option 1 was correct. That was the 
 "Isn't there a way for everyone to survive? I feel like I shouldn't pick either of those options."
 Watching the timer tick down, Yoo Sangah's eyes wavered.
 <!>[40 seconds left]
-
 For a moment, a faint memory became clear.
 There was no doubt that the person who made this...
 "If it were Kim Dokja..."
@@ -331,31 +315,26 @@ Was it an illusion?
 <!>[15 seconds left]
 "If you don't choose, I'll press it."
 <!>[10 seconds left]
-
 If she were Kim Dokja... With ten seconds remaining, Yoo Sangah racked her brain. It was a corporate quest, but Kim Dokja was the one who designed it.
 Would Kim Dokja really set option 1 as the correct answer?
-<&>「 I'll attend the team dinner, but I have to leave by seven. 」
+<&>「I'll attend the team dinner, but I have to leave by seven.」
 Or did he choose option 2, where everyone dies, as the answer?
-<&>「 I'm not going to the picnic. I hate hiking. 」
+<&>「I'm not going to the picnic. I hate hiking.」
 A smile played on Yoo Sangah's lips. Her finger moved toward the screen before she knew it.
 <!>[5 seconds left]
 "Huh? Hey!"
 Her finger passed right by button A and button B, heading toward a completely empty spot.
 It was a choice that made no sense, one that didn't even exist on the screen. She might be eliminated for this, but still...
 <!>[Button C has been entered]
-
 Yoo Sangah chose button C.
 Then the cutscene came up.
 <!>["I'll choose number 3"]
 <!>["What? That option doesn't exist."]
 <!>["No. 3. It's a ridiculous setup. If the rock wall is the problem..."]
-
 Yoo Sangah and the girl stared blankly at the cutscene. Intense wind pressure was forming in the main character's drama on the screen.
 <!>["You can break the rock wall"]
-
 A cinematic showing the massive rock wall shattering from a single thrust played, followed by a grand subtitle.
 <!>["The World After The Fall" is coming to you soon]
-
 Was it a game teaser video?
 The girl murmured in disbelief.
 "No way, it was a scam like this?"
@@ -375,15 +354,14 @@ Yoo Sangah wondered—what if she had been the protagonist from the cutscene, ha
 "Aren't we in the same party now? Come on, this way next."
 Normally, she would have killed some time, exchanged pleasantries, and headed home. Tonight, she had a language lecture and Pilates scheduled.
 She had a class to attend, and not much time to waste. But still...
-<&>「 Can't I just live doing what I like? 」 <br> 「 It's just to make a living. 」
+<&>「Can't I just live doing what I like?」
+<&>「It's just to make a living.」
 <!>[The second clue is nearby]
-
 As the AR environment shifted, the surrounding trees on the screen withered all at once.
 The vitality of the trees gathered at the branch tips, and soon, golden fruits bloomed atop the virtual trees.
 <!>[You have to collect the fruit of the fantasy tree]
 <!>[Throw a stone and drop the fruit]
 <!>[Number of fruits acquired: 0/30]
-
 It really felt like a game based on a novel.
 "I guess we're supposed to throw this," the girl said, pointing to a small virtual stone at the bottom of the screen.
 The rules were simple: throw the virtual stone, knock down the fruit, and collect them. It seemed too simple for a hidden route...
@@ -392,7 +370,7 @@ The rules were simple: throw the virtual stone, knock down the fruit, and collec
 They threw the stones repeatedly, but couldn't hit a single fruit. The trajectories were all off. Even when dragging and releasing like a slingshot, the stones fell short. What was the trick?
 "Does it require special controls? That's not how you do it."
 "Whoa, you scared me!"
-Turning around, they saw a boy around ten years old. He wore white children's protective gear and held a large insect net. The girl stared at him in bewilderword.
+Turning around, they saw a boy around ten years old. He wore white children's protective gear and held a large insect net. The girl stared at him in bewilderment.
 "What is this? Why is there a kid alone in the mountains?"
 Yoo Sangah thought that was rich coming from her, but the question was valid.
 Without a word, the boy gestured toward Yoo Sangah's screen.
@@ -410,7 +388,6 @@ She suggested he walk with them, and he nodded in agreement.
 Collecting the fruits went quickly once they got the hang of it. Yoo Sangah and the girl bickered as they threw stones.
 At one point, they looked ready to throw stones at each other, but their teamwork wasn't bad.
 <!>[Number of fruits acquired: 29/30]
-
 Finally, only the last fruit was left.
 "I hit it, but it's not falling," the girl grumbled, repeatedly throwing stones at the final fruit.
 Yoo Sangah also spun the stone and threw it.
@@ -454,10 +431,9 @@ The girl scratched her head, looking embarrassed. But the boy didn't seem bother
 Yoo Sangah let out a breath as she listened to the girl ramble about how she used to earn her own pocket money at that age.
 Anyway, thanks to the boy, she successfully claimed the last fruit.
 <!>[The second clue is "Coordinate B"]
-
 Their party had suddenly grown to three.
 What would the company people or Kim Dokja have said if they saw this?
-<&>「 The basics of a party are a tank, a healer, and a damage dealer. 」
+<&>「The basics of a party are a tank, a healer, and a damage dealer.」
 "Let's form a party."
 Yoo Sangah smiled, wondering what roles these two would play.
 The sun was setting. A proper trail appeared in the distance. Seeing a few hikers, they seemed to be nearing the base of the mountain.
@@ -487,23 +463,19 @@ Yoo Sangah felt like they were 'on her side.' Looking over at the girl, she saw 
 "I told you so."
 "So, what exactly did you write—"
 <!>[There's a third clue nearby.]
-
 When she looked around with the AR screen, the ground beneath her feet began to shift.
 <!>["Escape Track" will be created]
-
 It was a strange-looking track, as if it led to some unknown world. A path that seemed constructed from numbers and code.
 <!>[Run the track and escape within the time limit]
 <!>[Careful with stamina management]
 <!>[The first person who runs the track gets the "third clue"]
-
 She could see familiar faces running from afar. The lead group consisted of the QA team and the finance team.
 [Yoo Sangah, did you get on the hidden route?]
 [Did you collect a lot of clues?]
 [Let's share it with us]
 [Yoo Sangah, where are you?]
-
 When she opened the messages she had ignored earlier, she saw a flood of inquiries from other departments.
-Han Myeongoh from the finance team had sent the most. That middle-aged man was currently leading the pack up ahead.
+Han Myungoh from the finance team had sent the most. That middle-aged man was currently leading the pack up ahead.
 "Yoo Sangah! Team up with us! With me, if you don't mind!"
 Collaborating with them was one option. And she could take other people's clues according to the rules.
 As if reading the mood, the girl asked. "You're trying to slip away, right?" Yoo Sangah nodded, and the girl and the boy exchanged a glance.
@@ -530,7 +502,6 @@ A smile breaking through the static, and finally, the girl's face faded.
 And Yoo Sangah ran. She didn't know she could run so fast. Beyond the AR screen, the digital track of numbers was fracturing.
 She could run even faster. A strange sense of liberation rose within her along with her ragged breathing. She couldn't remember the last time she had run with all her might.
 <!>[MINO GLASS' battery is low!]
-
 Shouts from the pursuing employees echoed behind her. The heavy Mino Glass slipped on the bridge of her nose, the screen flickering and obscuring her vision.
 Even if she reached the end of the track, her life wouldn't change. She would still wake up at the same time, brush her teeth, wash her face, and go to work. She would meet the same expectations and live the same routine. There would be stressful calls from home. There would be people who annoyed her, and others who criticized her for not showing any vulnerability. She would go on studying Spanish she had no interest in, collecting certificates, and doing Pilates. She would smile her way through life.
 But what if she didn't want to live that way anymore?
@@ -540,30 +511,24 @@ Until her lungs burned and her legs felt like lead. She ran and ran. How far had
 A notification popped up on her phone, which she looked down at reflexively.
 <!>[You've exhausted all the stamina given]
 <!>[Your avatar will die due to excessive exhaustion]
-
 Huh?
 <!>[Recovering the avatar's life in exchange for "CEO's secret"]
 <!>[Stamina is all charged]
-
 She looked up and saw the end of the track.
 <!>[You've completed the track]
 <!>[You got the third clue, "Coordinate C"]
-
 Bending over with her hands on her knees, Yoo Sangah panted heavily as she read the notification.
 Her phone vibrated. It was a text message from the HR manager.
 [Yoo Sangah. Are you still on a treasure hunt? I'm almost done organizing here, so don't come back up and go down the mountain.]
-
 That was the end of the adventure. Yoo Sangah didn't head back to the picnic site.
 Normally she would have returned to secure her performance points and help clean up, but she didn't feel like it today.
 So what was the treasure? She had only received three coordinates. Tapping them, a 'Combine' option appeared.
 Yoo Sangah immediately combined the three coordinates.
 <!>[The location of the treasure is displayed]
-
 A familiar map interface popped up. The destination wasn't far, so she rented a public bicycle nearby. Riding through the cool night air, she reflected on the day.
 It had been a day full of anomalies. She had met a self-proclaimed writer and a boy who commanded insects.
 She had poured her heart into a treasure hunt, something she wouldn't have taken seriously even as a child. She had run with everything she had.
 <!>[Arrived at the destination]
-
 She parked the bicycle outside a large bookstore nearby. The interior was brightly lit, with a bit of time left before closing. Yoo Sangah hesitated for a moment before stepping inside.
 If the coordinates were correct, this was the place. She activated the AR camera and looked around, but nothing stood out.
 As she walked down the aisles, she saw new releases.
@@ -579,7 +544,6 @@ The title was *SSSSS-Class Infinite Reincarnator*—a name she felt she had hear
 "I told you we needed a written confirmation. She said she hated doing signing events."
 The bookstore staff were running around frantically, phones pressed to their ears.
 <!>[Only 1% of battery left]
-
 Oh dear. Her phone was about to die. She needed to find the treasure quickly. But nothing was showing up on the screen.
 Through the camera, she saw only a few people browsing the shelves. One reader in particular was staring intently at a book, his eyes practically glowing.
 "How did she even plagiarize this part?"
@@ -589,7 +553,6 @@ Yoo Sangah walked toward him, feeling a sudden wave of familiarity.
 "Chapter 41 is... Huh? This is weird."
 His pale face, his murmuring... and then, as if by magic, her phone screen went black. As she lowered the device, a familiar face appeared before her.
 "......Mr. Kim Dokja?"
-
 They walked down the street, one holding an iced chocolate and the other an Americano. Yoo Sangah spoke first.
 "As expected, you're a reader."
 "What?"
@@ -625,7 +588,6 @@ That message had indeed appeared on the app.
 <!>[You succeeded in "Treasure Hunt"]
 <!>[You earned 2 extra points for promotion and will be reflected in the next quarter's HR review]
 <!>[You finished "Treasure Hunt" through the hidden route. Please receive the special product from the promised coordinates.]
-
 "I haven't heard back from the CEO since yesterday. So it's not the official prize, but I thought I'd at least buy you a book with my own money."
 Yoo Sangah looked down at her dead phone.
 "I wish you'd joined me."
@@ -642,14 +604,12 @@ Kim Dokja's expression shifted through a flurry of emotions. "Can I really keep 
 "Yes, I have another one for myself. It's yours."
 "Ah, thank you. I really needed one." Kim Dokja immediately plugged it in to charge. With a soft beep, the battery status appeared on his screen.
 [Charging 1%]
-
 Yoo Sangah didn't know what that 1% meant to Kim Dokja. To her, a portable battery was just a mundane corporate giveaway, and she had no affection for the company logo printed on it.
 Yet, at that moment, unwrapping the battery pack alongside Kim Dokja made her feel lighthearted.
 "It's lighter than I thought. It's easy to carry around."
 "Right?"
 Yoo Sangah plugged her phone in as well. The screen lit up, displaying the charging icon at 1%.
 [Charging 1%]
-
 Yoo Sangah played with the "MINO" logo on the battery. If she turned on the AR glasses now, would she see something different?
 Looking at Kim Dokja, who held his phone and battery as if they were a lifeline, Yoo Sangah hesitated before letting go of the power button. Instead of looking through a lens, she looked up at the sky with her own eyes. There, she saw something unexpected in the night sky of Seoul.
 "...I didn't know there were so many stars in Seoul."
@@ -665,5 +625,4 @@ Yoo Sangah still didn't know anything about the story Kim Dokja was reading.
 Instead, she thought about the treasure hunt.
 A treasure hunt with Yoo Sangah, a writer, and a young boy. And maybe Kim Dokja, too. Along with managers and strangers she had never met. Under a sky filled with stars.
 Yoo Sangah imagined a grand adventure of walking, laughing, and talking under the stars in search of treasure. And for the first time, she began to realize what she truly wanted to do.
-
 [Side Story 1 - End]

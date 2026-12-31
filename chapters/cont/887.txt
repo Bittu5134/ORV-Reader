@@ -51,15 +51,15 @@ The stars of the damned <Olympus> had summoned even the monsters that were compa
 "Everyone, cover your ears!"
 Even though Lee Seolhwa shouted, most of the incarnations were already entranced by the Siren's song.
 I recalled the 'Siren Countermeasure' from 'Ways of Survival' in my head.
-<&>「Despite its high notoriety, the 'Siren' countermeasure is very simple. First, cover your ears. If you have the [Sound Blocking] skill, the Siren's song is not a threat at all.」
-However, it seemed that there were no incarnations around that could use [Sound Blocking].
-<&>「Even if you don't have [Sound Blocking], there's no need to panic. If you have a high-grade [Mental Barrier], you can sufficiently resist the Siren's song heard from a distance.」
+<&>「Despite its high notoriety, the 'Siren' countermeasure is very simple. First, cover your ears. If you have the [Sound Wave Blocking] skill, the Siren's song is not a threat at all.」
+However, it seemed that there were no incarnations around that could use [Sound Wave Blocking].
+<&>「Even if you don't have [Sound Wave Blocking], there's no need to panic. If you have a high-grade [Mental Barrier], you can sufficiently resist the Siren's song heard from a distance.」
 <!>[Exclusive skill, 'Fourth Wall', activates!]
 <&>「Fourth Wall activated as if it had been waiting for it. Fortunately, if you have a high-level mental barrier skill like me, the Siren's story is hardly a threat. The problem was that such advanced skills would not be easily distributed to ordinary incarnations.」
 Even with a mental barrier, it was not 100% safe.
 <&>「However, there are reports that incarnations with particularly high sensitivity are more sensitive to the Siren's Song.」
 The new form of the 'Chimera Dragon' that covered the sky was shaking dangerously. Lee Jihye noticed this and shouted.
-"Shin Yoosooung!"
+"Shin Yoosung!"
 The Chimera Dragon that had been flying in the air suddenly lost its direction and began to fall. The dragon's gigantic body fell to the ground with a loud noise.
 "Ah..."
 A faint groan could be heard in the thick dust.
@@ -71,7 +71,7 @@ I put Shin Yoosung down on the ground. Perhaps she remembered Kim Dokja who visi
 It was a grateful thing, but right now, dealing with the sirens came first.
 There were two sirens on the rooftop of the building.
 I quickly checked the status of the group. Right now, excluding me, there were only two people in the group who had resistance to the siren's voice.
-One was Lee Hyunsung, the Steel Sword Emoeror. However, Lee Hyunsung was slow. Then.
+One was Lee Hyunsung, the Steel Sword Emperor. However, Lee Hyunsung was slow. Then.
 "Kim Namwoon!"
 I shouted at Kim Namwoon.
 "Please take care of the siren on the right!"
@@ -145,4 +145,4 @@ The moment I thought about it that far, I thought I knew why I was so angry.
 "Whatever happens here is none of your business."
 "Lee Hyunsung, is that your idea? Or..."
 Watching Lee Hyunsung slowly clenching his fist, I bit my lip as I asked.
-"Is it the idea of ​​'Han Sooyoung' who created you?"
+"Is it the idea of 'Han Sooyoung' who created you?"

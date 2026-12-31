@@ -27,7 +27,7 @@ The scenario was the minimum justification for me to exist in this world.
 It was proof that the direction she had built up had been recognized by the Dokkaebis and Constellations.
 I immediately checked the scenario content.
 +
-<Sub-scenario - Uninvited Guest>
+<Sub Scenario - Uninvited Guest>
 Category: Sub
 Difficulty: ???
 Clear Conditions: Solve the problem of the relevant worldline and find a way to return to the worldline you belong to.

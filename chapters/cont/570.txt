@@ -44,7 +44,7 @@ I checked my skills one by one.
 These were the only three skills I knew.
 Sometimes I hear a character's inner thoughts, so I think there's a skill that's similar to [Omniscient Reader's Viewpoint], but I haven't figured out how to activate it yet.
 "Unfortunately, my skills are all related to inciting through speech. As you can see, it's Cheon Inho."
-"Phew, it can't be helped, but it's not a bad situation. There are three of us and only one of it, so on the signal of one, two, three, we'll all run and beat it up."
+"Phew, it can't be helped, but it's not a bad situation. There are three of us and only one ground rat, so on the signal of one, two, three, we'll all run and beat it up."
 "Let's be careful not to get hurt."
 We looked at each other and cautiously approached the ground rat.
 We must have taken thirty steps.
@@ -208,7 +208,7 @@ Dansoo ahjussi asked.
 I think she has watched too many cartoons.
 I left Kyung Sein alone and took out the knife I had borrowed from the Cheoldoo Group earlier.
 Then I used Incite on myself.
-<!>[The exclusive skill 'Incite Lv2' is activated!]
+<!>[The exclusive skill 'Incite Lv.2' is activated!]
 <&>「This isn't gross at all. I'm a professional butcher.」
 I grabbed the ground rat by the head and started tearing off its skin. Honestly, I was worried because I've never done any butchering before, but it wasn't as hard as I thought.
 Upon closer inspection, I realized that the skin had a dotted line along the spine. Like a creature made to be cut along the dotted line.
@@ -261,4 +261,4 @@ And two.
 My death.
 ***
 Author's Note
-There's 2 chapters today.
+There are 2 chapters today.

@@ -85,7 +85,7 @@ Seeing no sign of Ji Eunyu backing down, Killer King immediately activated the c
 "Dark Spinning Breaker."
 <!>[Advanced Command activated successfully!]
 Command input without a shred of hesitation. Killer King could now activate this technique, which was previously considered a finishing move, with great ease.
-<@>[The exclusive trait of incarnation,' Lee Seyeon', is activated!]
+<!>[The exclusive trait of incarnation, 'Lee Seyeon', is activated!]
 <!>[The attack power of the corresponding command increases!]
 The ground in the vicinity shook as Cha Yerin's claws, enveloped in [White Blue Energy], struck.
 Kugugugu!
@@ -112,8 +112,8 @@ Asuka Ren, Japan's greatest incarnation, was there. Standing side by side with A
 "You said you couldn't dodge it if I mentioned that name? Are you sure you can see the future?"
 "The future associated with him often goes awry."
 "Let's strike together."
-Anna Croft activated [Foresight], and Asuka Ren protected her. As the two top-tier incarnations began their pincer attack, even Cha Yerin began to find herself gradually losing the upper hand.
-Under the protection of [Foresight], which reads all battle information, Asuka Ren's sword strikes squeezed into her weak point faster than she anticipated.
+Anna Croft activated [Future Sight], and Asuka Ren protected her. As the two top-tier incarnations began their pincer attack, even Cha Yerin began to find herself gradually losing the upper hand.
+Under the protection of [Future Sight], which reads all battle information, Asuka Ren's sword strikes squeezed into her weak point faster than she anticipated.
 A burst of story erupted with a "Pishuu!"
 Cha Yerin bit her lip tightly. It was a situation where she truly had to fight with the resolve to kill her opponent. However, her command input was delayed.
 Kugugugu!
@@ -130,7 +130,7 @@ The flying Gangmashi exploded in unison. At the same time, his Stigmata residing
 <&>「Commander of the Red Cosmos, Yophiel's [Unit 503].」
 Small soldiers gripping sharp spears poured out from the red mist. Yophiel's Holy Soul, [Unit 503], which tears everything apart, had unleashed its power. At this close range, it was a blow that would inflict fatal wounds even on constellations of the narrative-grade.
 Nevertheless, Ji Eunyu shuffled out, pushing through the red mist. Killer King, having confirmed the story protecting her body, muttered.
-"[Protective Energy], [Repulsion Energy], and even [Immortal Body] on top of that... Just how many defensive techniques has you learned?"
+"[Protective Energy], [Repulsion Energy], and even [Immortal Body] on top of that... Just how many defensive techniques have you learned?"
 The ability to withstand a narrative-grade Archangel's [Stigmata] solely through skill stacking.
 But the real potential of Apostle Order Leader Ji Eunyu was not only this.
 "I've never learned it."
@@ -217,7 +217,7 @@ One by one, archangels began to appear behind him.
 Archangel Raguel.
 <!>[The constellation, 'One Who Faces God', descends into the scenario!]
 Great Warrior Kamael.
-<!>[The constellation, 'Lily of Aquarius', descends into the scenario!]
+<!>[The constellation, 'Lily Blooming in Aquarius', descends into the scenario!]
 Archangel Gabriel.
 <!>[The constellation, 'Commander of the Red Cosmos', descends into the scenario!]
 And even Archangel Yophiel.

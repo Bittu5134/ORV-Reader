@@ -50,7 +50,7 @@ No one else but Kim Dokja and my own history proved that fact.
 I slowly took my first step toward the side road.
 ***
 <#>【I'm here.】
-# is this an outer god speaking? I wonder who....
+<?> is this an outer god speaking? I wonder who....
 ***
 A lot of time had passed since I confidently took my first step. I couldn't tell exactly how much time had passed.
 What was certain was that I had walked quite a bit.
@@ -92,7 +92,7 @@ How long did I walk?
 The eyes of the long-necked guy blinked.
 <!>[An 'Unknown Fear' is looking at you.]
 <!>[An 'Unknown Fear' warns you.]
-# I think it is same for An Unknown Fear
+<?> I think it is the same for An Unknown Fear
 I stopped walking reflexively. The place I stopped was a land without a ladder drawing.
 The long-necked guy's eyes blinked abnormally fast and then changed to a different color.
 Ah.
@@ -151,7 +151,7 @@ The moment I thought about it, my ankles began to tingle.
 Crack.
 The sound of flesh being crushed and bones breaking. The sound of organs bursting. The sound of blood vessels being torn. Almost all the sounds that could crush and destroy a human body were heard right in front of my face.
 Even I, who could compete with the Historical-grade Constellations, could not observe the moment of the impact.
-<!>['Unknown Fear' is looking at you.]
+<!>[An 'Unknown Fear' is looking at you.]
 The sound disappeared and I came back, leaving only the traffic light.
 The red light of the traffic light illuminated the quiet crosswalk. On the crosswalk that had been crowded with people until then, only footprints and dark red skid marks remained.
 <!>[The exclusive skill 'Fourth Wall' is activated.]

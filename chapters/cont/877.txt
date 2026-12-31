@@ -23,7 +23,7 @@ A man with bright hair and narrowed eyes. A dark red coat reminiscent of dried b
 <&>「Well, that's it for now.」
 <&>「Then it wouldn't matter if you left.」
 Cheon Inho smiled and sat down in the chair the man had prepared. Then he spoke with his characteristic narrowed eyes even narrower.
-<&>「Isn't it too rude to treat like that the father you met after a long time?」
+<&>「Isn't it too rude to treat the father you met after a long time like that?」
 <&>「Father.」
 The man glared at Cheon Inho with an annoyed expression and added.
 <&>「You raised me, right? In this Snowfield.」
@@ -78,7 +78,7 @@ Snowfield Kim Dokja let out a low breath as if to calm down his anger. Cheon Inh
 <&>「Haha, I made that promise.」
 <&>「Why didn't you keep it? Did you want to see that guy act like the main character in your body? Were you ecstatic to see a new record being written in your incarnation body?」
 Cheon Inho nodded.
-<&>「It was ecstatic.」
+<&>「I was ecstatic.」
 <&>「I could have made you the main character, too.」
 <&>「If you were my 'Oldest Dream', it would have been possible. But you know. A wish that came true wouldn't be very fun, right?」
 <&>「Not fun?」
@@ -98,7 +98,7 @@ The two beings looked at the Snowfield again after saying those words. They stil
 <&>「...」
 <&>「He is not your avatar. He won't listen to you, and he won't move as you dream.」
 As he said that, Cheon Inho looked at Kim Dokja's left hand in the Snowfield that had become half transparent. It was a blow to the Fear Realm that had been forcibly used to apply probability.
-<&>「He will find an answer that will not destroy this world or not. He is already closer to being the 'main character' than anyone else—」
+<&>「He will find an answer on whether or not to destroy this world. He is already closer to being the 'main character' than anyone else—」
 Cheon Inho asked while looking at the snowflakes piercing through his left hand that had become transparent.
 <&>「Snowfield Kim Dokja, how are you going to stop it?」
 Snowfield Kim Dokja looked up at the sky and slowly opened his mouth.
@@ -149,8 +149,7 @@ But who on earth could take that role?
 "Did you know that wasn't the case?"
 Now, this lonely joke was all that proved their history of living in this world.
 "That Yoo Joonghyuk is gone too."
-They were left behind in a world where Kim
-Dokja and even Yoo Joonghyuk had disappeared. All they could do was copy what they had read.
+They were left behind in a world where Kim Dokja and even Yoo Joonghyuk had disappeared. All they could do was copy what they had read.
 But even that was becoming increasingly difficult. This was because the scenarios had deviated from the 'novel development' they knew.
 "This time, Yerin almost died."
 "..."

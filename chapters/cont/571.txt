@@ -26,7 +26,7 @@ I couldn't help it. Counting rewrites and revisions, I'd read it at least a doze
 "You're not famous, are you? You're not one of the Seven Apostles, are you?"
 "What's that?"
 "It's a group created by some of the most famous people in the world of Omniscient Reader—"
-For a moment, I was confused if this was fiction or reality, because there is a similar group in Omniscient Reader.
+For a moment, I was confused whether this was fiction or reality, because there is a similar group in Omniscient Reader.
 "They say the world is big and there are many reclusive masters...... I guess my luck isn't so bad after meeting Inho-ssi."
 "Can I hear that story you just told in detail?"
 "What story, the Seven Apostles?"
@@ -97,7 +97,7 @@ And that, I can do.
 And a window appeared in front of my eyes.
 +
 # Cheon Inho's Station
-■■■■■■■■■■■■■■■■■■■.......」
+<&>「■■■■■■■■■■■■■■■■■■■.......」
 * At your current skill level, you can write a total of 160 additional characters.
 +
 <!>[You can stay in the 'Snowfield' for a total of 3 minutes.]
@@ -106,8 +106,8 @@ I quickly wrote down something along the lines of, 'Cheon Inho reacted quickly t
 <!>[This story's reproduction success rate is 10%.]
 <!>[Do you want to check the reader's feedback?]
 +
-rlaehrwk37 : What is it with Cheon Inho
-rlaehrwk81 : You don't even know what's going on
+rlaehrwk37: What is it with Cheon Inho
+rlaehrwk81: You don't even know what's going on
 +
 No, what the hell was going on.
 I decided to stay calm and take a look at my surroundings. First of all, the place I was in, the background, and the people.......

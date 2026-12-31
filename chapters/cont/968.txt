@@ -4,8 +4,8 @@ Skuld watched the stadium, biting her fingernails.
 A considerable amount of time had passed since the constellations on Vedas' side entered the thicket. Judging by the inability to observe the interior from the audience, the bush they entered was a 'Chaos Bush'.
 <&>「The appearance of the Chaos Bush must mean that Vedas has inserted probability.」
 If Vedas had stepped in, the conversation with the recorders would have been over, and [Fate] would have been rigged without a hitch. Furthermore, Skuld had already made a separate announcement to the chairman, so there was absolutely no way Team Vedas would lose.
-<!>[The current total wager from Veda bettors is 8,754,300 D-coins.]
-The total D-coins wagered by Vedas in this match alone exceeded 8 million. Even from the perspective of the Great Nebula, this was a battle they absolutely could not afford to lose, so there was no chance of an unfortunate incident. At this point, not only [Fate] but even the grand narratives of Vedas would have been used.
+<!>[The current total wager from Vedas bettors is 8,754,300 D-Coins.]
+The total D-Coins wagered by Vedas in this match alone exceeded 8 million. Even from the perspective of the Great Nebula, this was a battle they absolutely could not afford to lose, so there was no chance of an unfortunate incident. At this point, not only [Fate] but even the grand narratives of Vedas would have been used.
 Skuld was well aware of this fact. That's why she couldn't quite understand her own anxiety.
 <!>[The constellation, 'Observer of the Indelible Traces', warns you.]
 The Observer of the Indelible Traces.
@@ -15,9 +15,9 @@ Consultation had recently been lost with Verdandi, who governed the present, so 
 <@>[Did you see something?]
 But Urd didn't respond.
 And a moment later, a strange message came from the air.
-<!>[The constellation, 'Observer of Indelible Traces', is astonished!]
-<!>[The constellation, 'Observer of Indelible Traces', is astonished!]
-<!>[The constellation, 'Observer of Indelible Traces', is astonished!]
+<!>[The constellation, 'Observer of the Indelible Traces', is astonished!]
+<!>[The constellation, 'Observer of the Indelible Traces', is astonished!]
+<!>[The constellation, 'Observer of the Indelible Traces', is astonished!]
 With a burst of sparks, Urd's presence vanished.
 <@>[Urd?]
 A vain mantra rang out, but Urd's reply remained unanswered.
@@ -50,11 +50,11 @@ Along with Garuda's resentful screams, the system message, muffled by the afters
 ***
 When I returned to 'Valhalla Hall' in a dazzling ray of light, I was greeted by a splendid waiting room.
 <!>[You were first in the 'Outpost.']
-<!>[The 'Hall of Golden Injections' has delivered you an urgent message.]
+<!>[The 'Hall of Golden Dice' has delivered you an urgent message.]
 <!>[The 'Hall of Golden Dice' apologizes for the temporary delay in settlement and requests a secret meeting.]
 It seems this victory has caused quite a stir in 'Valhalla Hall'.
 I rejected all the messages that piled up and then disabled [Incite].
-<!>['Deactivate 'Demon King of Salvation' mode.]
+<!>[Deactivate 'Demon King of Salvation' mode.]
 A powerful rebound briefly sent me into a state of dizziness. Perhaps the reason I felt somewhat more resilient was because my incarnation body had become somewhat stronger by the time I reached the 85th scenario.
 <&>「This was a tough fight.」
 If my proficiency with [Incite] and [Bookmark] had been slightly lacking, and above all, if I hadn't finished learning the mimicry of 'Thoughts on Almost Everything', this would have been an unwinnable fight.
@@ -69,7 +69,7 @@ And a new story.
 <!>[You've acquired the story, 'Slayer Beyond Records'!]
 <!>[This story is a 'Quasi-Mythical Tale'.]
 A quasi-mythical tale, it will be absorbed by the 'Giant Story' within the public domain, but acquiring a quasi-mythical story in a single match was still a significant achievement.
-By the way, have Anna Kim and Selena been summoned here yet?
+By the way, have Kim Anna and Selena been summoned here yet?
 I quickly scanned the messages and then surveyed the waiting room.
 The winner's waiting room was a kind of reception room, a place for comfortable relaxation. A large, circular table sat in the center of the room, and on it were dishes that looked delicious at first glance.
 <&>「The Right Arm of the Kaizenix Ancestor」
@@ -83,7 +83,7 @@ It was strange. 'Thought' had never wanted to consume stories before. Perhaps it
 Whoosh.
 "Understood."
 Come to think of it, it used to make strange sounds like "Joba" and "Shijo"... Now that it was calmly complaining of hunger, it must have grown up. I felt both proud and regretful at the same time. As I brought some of the dishes from the living room near 'Thoughts,' part of the bracelet opened like a beak and immediately began crunching on the stories.
-<!>[The item, 'Thoughts of Almost Everything', consumes the 'Lungs of the 9th Circle of the Archmage'!]
+<!>[The item, 'Thoughts of Almost Everything', consumes the 'Lungs of the 9th Circle Archmage'!]
 From somewhere, I thought I could hear the pained gasp of the wizard.
 Perhaps these stories, too, had fallen from the incarnations who died in the skirmish.
 As I continued to feed it stories, contemplating this and that, other incarnations appeared in a flash of light.
@@ -105,7 +105,7 @@ Just as 'Thought' had become a boring item, perhaps I, too, had become a predict
 "Members of the winning team will automatically resurrect even if they die. So, there's no need to worry."
 Where the voices came from, Anna Croft and Selena Kim were standing.
 "You really did it, you."
-After a brief reunion with the brightly smiling Selena Kim, I turned to Anna Croft. Even with the long-awaited victory of the 'Outpost' within sight, Anna Kim's expression didn't seem particularly bright.
+After a brief reunion with the brightly smiling Selena Kim, I turned to Anna Croft. Even with the long-awaited victory of the 'Outpost' within sight, Kim Anna's expression didn't seem particularly bright.
 <!>[Exclusive trait, 'Understander of the Abyss', activated.]
 She stood blankly, staring at the massive hologram screen installed in the reception room.
 The screen showed scenes from the stadium and the execution ceremony that had just begun.

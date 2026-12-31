@@ -48,7 +48,7 @@ Or, it may be the effect of the strange dumplings I ate then.
 Kim Dokja's main skill. Baekcheong's bright light soon covered my entire body.
 <!>[The exclusive skill, 'Full Personification Lv. 10', is activated.]
 <!>[Your current physical composition is different from that of the character.]
-<!>[Your current physical composition cannot use 'Full Electrification.]
+<!>[Your current physical composition cannot use 'Full Electrification'.]
 <!>[A powerful skill penalty is eating away at your body!]
 I see. [Full Electrification] is a skill that only "dwarves" can use.
 However.
@@ -102,7 +102,7 @@ The messages from the Myth-grade Constellations surged into my head.
 I struck the Story Core with all my might. Perhaps because it was a condensed story, the core didn't break easily.
 I struck it, and struck it again.
 The Story Core began to crack little by little.
-<!>[The Constellation, 'Lightning Seat', spews out his terrifying rage at you!]
+<!>[The Constellation, 'Seat of Lightning', spews out his terrifying rage at you!]
 Zeus's lightning bolt belatedly pierced through the engine room and exploded.
 I laughed even as I felt the pain of my body burning.
 "It's too late, you son of a bitch."

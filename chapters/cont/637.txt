@@ -1,7 +1,7 @@
 <title>637 Episode 16 Mad Butcher (6)
 The ark's eyes were full of confusion. The reverberations of the scenery that enveloped him until the end still lingered.
 Blinking slowly, a piece of the reverberation brushed the tip of his nose.
-<&>「When Murim was still alive, Kyrgios, the white and blue gatekeeper,  and the dragon-headed ark met.」
+<&>「When Murim was still alive, Kyrgios, the white and blue gatekeeper, and the dragon-headed ark met.」
 The Ark was defeated, and he desperately vowed revenge, but in the end he never met Kyrgios again.
 What he wanted was to fight Kyrgios once again in Murim.
 However, Kyrgios achieved transcendence and went beyond the distant sky, and he chose the path of a constellation, abandoning most of his human emotions.
@@ -18,9 +18,9 @@ I tried to dissuade her with the look in my eyes and then told the ark.
 The ark stared blankly at me.
 "There was a story, and now it's over. That's all I have to say."
 His baton was pointed at me and trembled faintly.
-<!>[The constellation 'Last Hero of the Yellow Mountain Bee' is silent.  ]
+<!>[The constellation 'Last Hero of Hwangsanbeol' is silent.]
 <!>[The constellation 'King Heungmu the Great' sighs.]
-<!>[The constellation 'Bald General of Justice' wipes his  head quietly.]
+<!>[The constellation 'Bald General of Justice' wipes his head quietly.]
 His lips opened slowly.
 "I am..."
 <!>[The constellation 'Goryeo's First Sword' asks The Last Ruler to show the dignity of the stars.]
@@ -73,7 +73,7 @@ The ark lifted his head and saw me.
 You could call him cowardly.
 You could say it was pathetic, it was lousy, it was just an escape from reality.
 But everyone dreams of vicarious satisfaction and catharsis.
-Just as Kim Dokja reads 'Ways of Survival' featuring Yoo Joonghyuk,  the constellations watch the stories of the Star Stream.
+Just as Kim Dokja reads 'Ways of Survival' featuring Yoo Joonghyuk, the constellations watch the stories of the Star Stream.
 Just as Uriel and other constellations had no choice but to watch the story of Kim Dokja.
 A being reads a story and becomes someone other than itself several times.
 Because without that, you can't live in this crazy world.
@@ -86,7 +86,7 @@ As if dizzy, the ark put his hand on his head and asked me.
 What I want has already been said.
 A summons level elixir and the purple flag he possesses.
 But that's probably not the answer he's looking for right now.
-<!>[The constellation 'Bald General of Justice is waiting for your answer.]
+<!>[The constellation 'Bald General of Justice' is waiting for your answer.]
 <!>[Very few constellations listen to you.]
 The constellations were watching over me.
 Everyone is waiting for the point of this story.
@@ -125,7 +125,7 @@ I know. This will eventually become my homework.
 "All I can do is try my best to get you out of here."
 The Ark cast a fierce glance at me.
 "That's not enough."
-"I'm the disciple of the Kyrgios. Don't expect more than that."
+"I'm the disciple of Kyrgios. Don't expect more than that."
 "How long will you be-"
 The Ark, who was still glaring at me, added with a light sigh.
 "If you aren't really Kyrgios' disciple, you will be killed by him a hundred times more."
@@ -192,13 +192,13 @@ I ignored the messages from the constellations and ran forward.
 Dangerous or not, the only chance was now.
 If I was really destined to die, the snow field would have already been activated.
 <!>[Exclusive skill 'Incite Lv.6' is activated!]
-When  [Incite] was activated twice in a row, the muscles of my whole body seemed to be torn apart.
+When [Incite] was activated twice in a row, the muscles of my whole body seemed to be torn apart.
 My eyes were bloodshot, and a stinging pain arose in my heart.
 But I didn't stop.
-<!>['Thoughts of almost everything' mimicks 'Broken Faith (mass production type)'!]
-'Thought' was changed to 'Broken Faith'.
-<!>[Exclusive Skill 'White Blue Steel Lv.1' is activated!]
-I activated the special option of [Broken Faith] learned from LiteraryGirl64.
+<!>['Thoughts of almost everything' mimics 'Unbroken Faith (mass production type)'!]
+'Thought' was changed to 'Unbroken Faith'.
+<!>[Exclusive Skill 'White and Blue Steel Lv.1' is activated!]
+I activated the special option of [Unbroken Faith] learned from LiteraryGirl64.
 <!>[The Blade of Faith activates!]
 The strongest anti-personnel weapon that I can use now.
 <&>「Now, the power to control the body is flowing from that meteorite.」
@@ -209,7 +209,7 @@ I swung my sword without hesitation.
 Kuddudd!
 The blow of my conversion was blocked in vain by the sword wielded by the Dragon's Head Ark.
 I expected it.
-No matter how strong the combo of [White and Blue Steel] and 'Broken Faith' was, the enemy now was a crazy monster mixed with the spirit of the constellation and the divine protection of the other world.
+No matter how strong the combo of [White and Blue Steel] and 'Unbroken Faith' was, the enemy now was a crazy monster mixed with the spirit of the constellation and the divine protection of the other world.
 Tsutsutsuchu!
 At least while he was able to throw away that probability, even if Yoo Joonghyuk came, it would be difficult for him to deal with him, let alone me.
 But I laughed.
@@ -217,7 +217,7 @@ But I laughed.
 Because I have already achieved my goal.
 <!>[You have obtained the 'Seoul Station Group' flag.]
 My purpose from the beginning was not to remove the meteorite.
-<!>[Your 'white flag absorbs the cumulative achievement value of the 'purple flag'.]
+<!>[Your 'white flag' absorbs the cumulative achievement value of the 'purple flag'.]
 <!>[Your 'white flag' evolves into a 'purple flag'.]
 It was to pick up a flag that had fallen on the floor.
 <&>「With the effect of the purple flag, we have gained control over the Seoul Station group.」
