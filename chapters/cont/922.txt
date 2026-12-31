@@ -69,14 +69,14 @@ I furrowed my brow and began reading.
 +
 There are three 'Large Fragments of the Oldest Dream' identified so far.
 1. Object name: 'Demon King of Salvation'. A fragment that went missing with the closing of the 'Recycling Center'. It likely belonged to the incarnation that battled it at the 'Recycling Center'.
-…
+...
 +
 Honestly, I was surprised by the information, which was more valuable than I expected.
 This document served as a sort of indicator of how much the 'Recorders of Fear', including the 'Unchanging One', understood about the 'Oldest Dream'.
 +
 2. Object Name: 'King of Fear'.
 A fragment torn off when the 'Fear Realm' met its end. It's believed that some of it was absorbed by ■■■■■■ at that time.
-…
+...
 +
 Is this how they know about the King of Fear?
 Perhaps that ■■■■■■ represents Asmodeus.
@@ -116,18 +116,18 @@ The Hermit's third option was 'the secret of the 'Oldest Dream' that the Recorde
 I wrote a sentence in the air and sent it to him.
 <&>「The secret of the 'Oldest Dream' that Bicheonhori was curious about is...」
 As I wrote the sentence, old memories flooded back. That day, I had shared a secret at the inn in Bicheonhori.
-<&>「It’s about 'the food the Oldest Dream hates the most'.」
-The Hermit’s head throbbed as he read the sentence.
-<#>【What is this…】
-I could feel his emotions fluctuating in real time. Confusion, shock, and…
-<#>【That… what kind of food is it?】
-Curiosity. The excited boy’s words were slowly intensifying.
+<&>「It's about 'the food the Oldest Dream hates the most'.」
+The Hermit's head throbbed as he read the sentence.
+<#>【What is this...】
+I could feel his emotions fluctuating in real time. Confusion, shock, and...
+<#>【That... what kind of food is it?】
+Curiosity. The excited boy's words were slowly intensifying.
 <#>【Tell me. What kind of story is that?】
-<#>【It’s not a story, it’s food.】
+<#>【It's not a story, it's food.】
 <#>【What?】
 Since there seemed to be some misunderstanding, I thought it was a good thing and wrote the next sentence for him.
 <&>「The food the Oldest Dream hates the most is 'tomatoes'.」
-The Hermit remained silent for a long time after reading the sentence. He seemed to be analyzing my sentence, or perhaps ruminating and savoring it. Or perhaps he didn’t understand it at all.
+The Hermit remained silent for a long time after reading the sentence. He seemed to be analyzing my sentence, or perhaps ruminating and savoring it. Or perhaps he didn't understand it at all.
 Moral, watching from the side, asked,
 <#>【Hermit, what information did you receive?】
 Instead of answering, Hermit trembled convulsively and suddenly began emitting a wave of energy toward me.
@@ -203,7 +203,7 @@ Cloud Mountain read and reread the list for a long time, then asked,
 <#>【Is this all?】
 <#>【As far as I know, that's all there is to it. And the Fear Realm has ended.】
 Because he was covered by a mask, I couldn't see Cloud Mountain's expression. However, judging by the slight downward tilt of his head, I could tell he was disappointed.
-<?>I used the pronoun 'he' by default for these recorders, but we don’t necessarily know their gender since they’re hiding their identities—and it was too confusing to individually call them ‘they’ when there were many in the room. Cloud Mountain could be a woman.
+<?>I used the pronoun 'he' by default for these recorders, but we don't necessarily know their gender since they're hiding their identities—and it was too confusing to individually call them 'they' when there were many in the room. Cloud Mountain could be a woman.
 <#>【Should I go now?】
 Cloud Mountain's body nodded, and slowly began to disperse from below.
 When their body disappeared up to their knees, I asked,

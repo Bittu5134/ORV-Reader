@@ -123,7 +123,6 @@ My writer's intuition was warning me. I had to use it now. If I failed to overco
 <!>[Describe the next action of 'Cheon Inho'.]
 +
 # Cheon Inho's Death
-
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 * At your current skill level, you can write a total of 150 additional characters.
 +
@@ -155,7 +154,7 @@ rlaehrwk37: A Cheon Inho has a Cheon Inho's life.
 Yes, a Lee Hakhyun has a Lee Hakhyun's life, so let's write it down like Lee Hakhyun.
 <&>「Then, Cheon Inho said. "Yoo Joonghyuk. Actually, my name is not Cheon Inho, but Kim Dokja. I've read all of your novel and......." (149 characters in total)」
 <!>[This story is a mess.]
-[This story's reproduction success rate is 0.01%.]
+<!>[This story's reproduction success rate is 0.01%.]
 <&>「Then, Cheon Inho said. "Respected Yoo Joonghyuk, please make me your subordinate!"...... (148 characters in total)」
 <!>[This story is ordinary.]
 <!>[This story's reproduction success rate is 3%.]
@@ -262,8 +261,6 @@ Release your hand and get lost, you son of a bitch.
 The next thing I know, the cold water of the Han River assaulted my senses, and my vision turned black with shock.
 And then a message came in.
 <!>[The dokkaebi 'Bihyung' has agreed to a 'Stream Contract' with you.]
-
 ***
-
 Author's Note
 Don't let go of that hand...

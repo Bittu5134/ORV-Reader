@@ -44,7 +44,7 @@ Samyeongdang's 'sponsorship'. The shiny bag contained three items.
 <!>[Damaged Samyeongdang's Bamboo Stick]
 'Samyeongdang's Beads' and 'Samyeongdang's Straw Mat' were items that also appeared in the 3rd turn. It was the last item, the 'Damaged Samyeongdang's Bamboo Stick', that was important.
 +
-[Item Information]
+<!>[Item Information]
 Name: Damaged Samyeongdang's Bamboo Stick
 Rating: Star Relic
 Description: A star relic of the 'Bald General of Justice', a historical-grade constellation of the Korean Peninsula. Unfortunately, it has been damaged due to poor storage.
@@ -69,7 +69,7 @@ Kyung Sein was impressed and whispered to me.
 "I never thought I'd get to see Heewon-nim's 'early setup' with my own eyes..."
 As if sensing something, Jung Heewon glanced over suspiciously. We quickly clapped our hands and cheered.
 "It looks good on you."
-"Unni, you look great!"
+"Unnie, you look great!"
 Dansoo ahjussi, who had been standing still, chimed in.
 "You look just like an outlaw in the wilderness."
 "Really?"
@@ -84,9 +84,7 @@ Kyung Sein asked in an apologetic voice.
 Dansoo ahjussi was overjoyed to have his first star relic, swinging the bamboo stick through the air. He even gave it a name.
 "Wilson."
 That was strange. I thought the bracelet was named Wilson.
-
 ***
-
 After completing the preparations, we entered the tunnel heading straight for Chungmuro.
 While Dansoo ahjussi used his [Diverse Communication] to sense danger ahead, Jung Heewon and Kyung Sein talked in hushed voices.
 "It's creepy here. A ghost might come out. I think I hear strange cries, too..."
@@ -115,7 +113,7 @@ I unwrapped the 'Thoughts of Almost Everything' from my wrist.
 It was shaped like a bracelet now, but it had the ability to mimic any item it touched.
 I opened the list of items that could be mimicked.
 +
-[Possible Mimicry List]
+<!>[Possible Mimicry List]
 1. Magic Restoration Bracelet
 2. Damaged Samyeongdang's Bamboo Stick
 .......
@@ -167,7 +165,7 @@ As soon as she spoke, something like a fog began to gather around us.
 The final gateway before Chungmuro had finally begun.
 <!>[A new sub scenario has arrived!]
 +
-[Sub Scenario — Phantom Prison]
+<!>[Sub Scenario—Phantom Prison]
 Category: Sub
 Difficulty: D~F
 Clear Conditions: Escape from Phantom Prison within the time limit.
@@ -194,8 +192,6 @@ But I wasn't worried.
 To be honest, I was almost curious to see what I would face.
 <!>['Phantom Prison' is experiencing a temporary error!]
 Because I didn't have any memories that could be considered traumatic.
-
 ***
-
 Author's Note
 Thanks.

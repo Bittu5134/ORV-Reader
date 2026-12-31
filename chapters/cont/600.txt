@@ -81,9 +81,7 @@ The question is.
 Speaking seriously, Ye Hyunwoo glanced at the 'Thoughts of Almost Everything' wrapped in my arm and added.
 "Because that's what I need for the '5th stage of the Invincible Castellan tech tree'."
 What a clever reader.
-
 ***
-
 "What were you talking about with the Apostle?"
 "Nothing much. He isn't going to the Theater Dungeon himself, so we agreed to get some items for him while we're there."
 "Aha."
@@ -204,11 +202,9 @@ Lee Jihye bit her lip.
 The innocent girl nodded slightly.
 <!>[The character 'Lee Jihye' has a slight affinity for you.]
 Maybe collecting <Kim Dokja's Company> is easier than I thought?
-
 ***
-
 After a while, we arrived at the entrance of the theater.
-"Where did unni learn to use the sword?"
+"Where did unnie learn to use the sword?"
 "The kendo club at school."
 "Wow, I'm self-taught. What do you learn in a kendo club?"
 "How to win, but not kill."
@@ -225,7 +221,7 @@ This 'theater' was the same theater where the real-life 'Kim Dokja's Banquet' wa
 <!>[This dungeon has already been discovered by someone. You can't get the first discovery achievement.]
 <!>[A new hidden scenario has arrived!]
 +
-[Hidden Scenario - Theater Dungeon]
+<!>[Hidden Scenario - Theater Dungeon]
 Category: Hidden
 Difficulty: A-
 Clear Conditions: Defeat the master of the Theater Dungeon.
@@ -252,9 +248,7 @@ Since the world we've been transmigrated to isn't 'Omniscient Reader's', but 'Wa
 At first glance, there were more than a dozen people hiding on the first floor of the basement alone. Counting the above ground floor, the number might be over thirty or forty.
 I hardened my expression and said.
 "They're all readers."
-
 ***
-
 Author's Note
 It's already 600 episodes.
 Time has flown by.

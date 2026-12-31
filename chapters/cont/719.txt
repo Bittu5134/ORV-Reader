@@ -18,20 +18,20 @@ Fortunately, the 'Dokkaebi Bag' worked normally.
 I bought items needed for the homeless from the bag.
 <!>[You purchased the item 'Body Odor Removal Spray'.]
 <!>[You purchased the item 'Small Bed'.]
-<!>[You purchased the item 'Someone’s old blanket'.]
+<!>[You purchased the item 'Someone's old blanket'.]
 <!>[A total of 800 coins were used.]
 These were the things that the Demon King of Salvation once told me were 'great items for homeless people'.
 After spraying the surrounding area, I set up a 'bed' and covered it with 'someone's old blanket'.
 The blanket fluttered like ectoplasm and slowly seeped into the background. From the outside, there was no way to tell that there was a hiding place in the bushes.
 <!>[The hidden item combination has been completed.]
-<!>[The special option 'It’s dangerous outside the blanket' is activated.]
+<!>[The special option 'It's dangerous outside the blanket' is activated.]
 When I squeezed inside the transparent blanket, I could clearly see outside.
 The downside is that the interior is so narrow that one adult male can barely lie down.
 It didn't matter because I was the only one in the group anyway.
 As I slowly curled up under the thick blanket, for some reason, a familiar memory came to mind.
 <&>「"If you look at books there, your eyes will get worse!"」
 Memories of hiding under a blanket and reading a book with a small light on.
-Is it my memory or Kim Dokja’s memory?
+Is it my memory or Kim Dokja's memory?
 <&>「"Is it okay?"」
 Is it really that important to reveal the origins of anyone's memories?
 <&>「"You have to sleep not too late."」
@@ -57,7 +57,7 @@ The wild boar fell down in an instant, blood pouring from its side.
 <!>[The 7th grade monster species 'Forest Wild Boar' has been defeated.]
 After collecting its core, I immediately started butchering it. Because I haven't eaten anything for two days already.
 <&>「You can never starve. If you don't have enough energy, your head won't work well. Yoo Joonghyuk eats eight meals a day.」
-I looked for and read about the 'Forest Wild Boar’s butchering' in 'Ways of Survival'.
+I looked for and read about the 'Forest Wild Boar's butchering' in 'Ways of Survival'.
 The poisonous horns were removed, the skin was removed, the intestines were taken out, and the meat was sliced along the spine.
 I gathered twigs and lit a fire.
 There was no [Magic Brazier], but now it is possible to light a cooking flame without a brazier.
@@ -67,13 +67,13 @@ Probably because I am not Yoo Joonghyuk.
 <&>「Yoo Joonghyuk thought. 'Is it possible to achieve transcendence through cooking?'」
 There are some obvious facts I learned while living alone.
 For example, not all monster species are as delicious as 'Ground Puppy' or 'Yana Spreta'.
-<&>「Yoo Joonghyuk thought as he watched Kim Namwoon spitting up what he just ate. 'You can’t eat these ingredients by cooking them'.」
+<&>「Yoo Joonghyuk thought as he watched Kim Namwoon spitting up what he just ate. 'You can't eat these ingredients by cooking them'.」
 Monsters must be slaughtered three or four times a day, and emergency food must be stored in case the hunt fails.
 <&>「Yoo Joonghyuk thought as he looked at Kim Namwoon foaming at the mouth. 'If you eat this fruit, you will die within 1 minute'.」
 Even in the apocalypse, you have to maintain hygiene and occasionally wash your body under running water.
 <&>「"Kim Namwoon, you smell bad."」
 Then Lee Jihye held her nose and walked away.
-<&>「"Eww..…"」
+<&>「"Eww....."」
 If you don't have a place to wash, you can purchase [Clean Body] from the 'Dokkaebi Bag' and use it.
 <&>「Kim Namwoon used [Clean Body] right away.」
 <!>[Use the item 'Clean Body'.]
@@ -81,11 +81,11 @@ If you don't have a place to wash, you can purchase [Clean Body] from the 'Dokka
 Three days, then four days passed.
 It's been a long time since I've been alone like this.
 Suddenly, memories of the day I first started living here came to mind.
-<&>「Kim Namwoon prayed. "Captain, can’t I eat first this time?"」
+<&>「Kim Namwoon prayed. "Captain, can't I eat first this time?"」
 The fact is that humans need to eat something every day to survive.
 <&>「Yoo Joonghyuk gave the order. "No. From now on, you will be in charge of doing the laundry, Kim Namwoon!"」
 The fact is that someone has to constantly run the washing machine in order to wear clean clothes.
-<&>「Yoo Joonghyuk gave the order. 'It’s your responsibility to clean up after monsters, Kim Namwoon."」
+<&>「Yoo Joonghyuk gave the order. 'It's your responsibility to clean up after monsters, Kim Namwoon."」
 The fact is that if you don't clean up what you eat right away, bugs will be attracted.
 <&>「Yoo Joonghyuk gave the order. "And pay back 10,000 coins a day, Kim Namwoon."」
 The fact is that you have to work and earn money to pay rent and resident tax.
@@ -109,7 +109,7 @@ I often washed my face with cold water. My face was reflected in the eerily clea
 For some reason, my face seemed to have changed a little. Is it an illusion?
 <!>[Collect the new 'Kim Dokja Fragments'.]
 <!>[Time remaining until death: 9 days 12:53]
-"I guess I’ll have to go get some new fragments soon."
+"I guess I'll have to go get some new fragments soon."
 <!>['Recycling Center' responds to your self-talk.]
 Recycling Center.
 Over the past week, I've searched through the entire 'Ways of Survival' and found every bit of information about the eighth scenario.
@@ -132,18 +132,18 @@ Finally, the wisp's guidance came to an end. I looked around.
 The place we arrived was the entrance to somewhere. At the entrance stood an usher holding a small attendance board in her hand.
 "Hmm."
 It was a guide wearing a sheep-shaped mask.
-"Is there anyone who hasn’t come in yet?"
+"Is there anyone who hasn't come in yet?"
 The receptionist looked me up and down and spoke in a bored voice.
-"It looks like you’re from the Frontier Nebula. Is that right?"
+"It looks like you're from the Frontier Nebula. Is that right?"
 "I am not affiliated with any Nebula."
-"Huh. Oh my. There’s no Nebula?"
+"Huh. Oh my. There's no Nebula?"
 The receptionist must have felt sympathy for my answer, and suddenly started saying something strange.
 "It looks like some crazy sponsor is pushing their incarnation to death again. Were you also deceived by a story like 'A dragon arises in a stream'?"
 There seems to be a story like that.
-"I don’t know where you came from and what you heard, but if possible, it would be best to just go back. An incarnation like you will become prey as soon as you enter."
+"I don't know where you came from and what you heard, but if possible, it would be best to just go back. An incarnation like you will become prey as soon as you enter."
 "Thank you, but I would like to go to the 'Recycling Center'."
 The receptionist, who didn't know my situation, shook his head as if another pathetic fool had appeared.
-"Yeah, well. It’s your life. I have to ask you a few questions to pass, is that okay?"
+"Yeah, well. It's your life. I have to ask you a few questions to pass, is that okay?"
 I nodded.
 "Where are you from?"
 "Seoul Dome."
@@ -151,7 +151,7 @@ I nodded.
 "Yes."
 "How many stories do you have?"
 "There are three that I have accumulated myself."
-"You accumulated three stories yourself…"
+"You accumulated three stories yourself..."
 The guide who had written down that far stopped and asked.
 "Count the stories. You piled it all up? Who recommended this?"
 "The Demon King of Salvation."
@@ -162,18 +162,18 @@ I was about to answer Cheon Inho, but hesitated for a moment.
 "Your name is?"
 I don't know why.
 However, I had a feeling that I shouldn't say that.
-"I asked your name. I’m sure you didn’t forget it, right?"
+"I asked your name. I'm sure you didn't forget it, right?"
 <!>[The guide doubts your identity.]
 <!>[If you answer the wrong name, you will be immediately kicked out.]
-"There are a lot of unusual friends today. Including the black haired and black clothed kid who came in earlier…"
+"There are a lot of unusual friends today. Including the black haired and black clothed kid who came in earlier..."
 I thought of the Demon King of Salvation.
-"I’ll tell you in advance, if you say the wrong name, you will be immediately expelled. Only invited incarnations can come here—"
+"I'll tell you in advance, if you say the wrong name, you will be immediately expelled. Only invited incarnations can come here—"
 My playful Constellation.
 It was he who let me in here.
 "My name is—"
 I slowly said one person's name.
 The guide looked at me for a moment and said.
-"That’s a strange name."
+"That's a strange name."
 "I hear that a lot."
 "Welcome to the 'Recycling Center', Kim Dokja."
 I nodded.

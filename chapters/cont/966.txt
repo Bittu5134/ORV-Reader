@@ -47,7 +47,7 @@ The story of the Olympus fleet recklessly entering the Fear Realm and suffering 
 But what if some madman appeared, swept up all the D-Coins in the district, and entered 'Valhalla Hall'?
 <!>[Someone placed a bet on ...!]
 <!>[Someone placed a bet on ...!]
-…
+...
 The betting amount increased in real time.
 It should have been fun, but Skuld couldn't shake the feeling of unease.
 <!>[The results of betting on Team 'Zarathustra' are increasing!]
@@ -86,7 +86,7 @@ Meanwhile, there was a constellation that maintained its composure. Indeed, it s
 Manu continued speaking with a calm gaze, as if analyzing me.
 <@>[No matter how I look at it, he doesn't seem that wealthy. He's quite wealthy, but there are plenty of constellations around here with similar ranks.]
 The constellations, who had been caught off guard by Manu's words, quickly regained their composure.
-<@>[If we kill him here and now, we can take his D-Coins. If that happens…]
+<@>[If we kill him here and now, we can take his D-Coins. If that happens...]
 Manu trailed off, but I could still read the aftermath: all the constellations there had vanished.
 <@>[You might become a key player in the 'main battlefield'.]
 Acquiring a massive amount of D-Coins won't instantly elevate you to 'mythical' status.
@@ -133,7 +133,7 @@ Judging by the ceaseless flash of coin symbols, it seemed a barrage of support w
 The next moment, a massive saga began to gather attention around Manu's opera.
 <!>[The Constellation, 'Progenitor of Humanity', has used the 'Steady Kill' item!]
 Alarm bells rang in my head.
-[Steady Kill.]
+<!>[Steady Kill.]
 A one-time cost item obtained from the 'Outpost'.
 I had heard of this item's effects through the 'Unchanging One'.
 <&>「A single strike guarantees a doubled power hit against a target in the Silver Area.」
@@ -162,7 +162,7 @@ Kim Anna examined the wound on my back, where Manu's spear had grazed, then cut 
 Kim Anna couldn't answer.
 I spoke for her.
 "Even if we know the world's destruction is certain, we still have to save those who are dying today, don't we?"
-"…"
+"..."
 "Yoo Joonghyuk was like that too."
 Kim Anna's face brightened for a moment.
 "Is the Supreme King coming to help?"
@@ -188,7 +188,7 @@ However, Kim Anna, whose thoughts were only negative after a long regression, st
 "Before the first prophecy appeared."
 Then I sensed the presence of constellations from above. The ones who had hesitated at my entrance into the bushes had finally rushed in to finish us off.
 But I wasn't fazed at all. Because this fight was only just beginning.
-"No. It was impossible. Unless even the Supreme King comes…"
+"No. It was impossible. Unless even the Supreme King comes..."
 "Kim Anna-ssi."
 I took a slow breath. Then I felt a story stir deep within me.
 "As I said before, Yoo Joonghyuk won't come. Because—"

@@ -4,7 +4,7 @@ A dazzling halo of summoning light rose. Selena Kim spoke, as if suddenly remind
 "It's the man we met at the Washington Dome."
 But there was no guarantee that this was truly him. He vanished with the destruction of the Fear Realm, and his whereabouts remained unknown for eight years. Eight years was a long time.
 <&>「Some times pass quickly, some slowly.」
-Those eight years, which to the Constellations seemed like fleeting moments, often felt like time had stopped for Anna Croft. Perhaps it was the memories of the 40th round’s meeting with him and the Fear Realm. For the past eight years, Anna Croft has been using [Future Sight] frequently. Knowing that [Future Sight] frequently malfunctioned after the Fear Realm Incident, she pursued his shadow in the navigable futures.
+Those eight years, which to the Constellations seemed like fleeting moments, often felt like time had stopped for Anna Croft. Perhaps it was the memories of the 40th round's meeting with him and the Fear Realm. For the past eight years, Anna Croft has been using [Future Sight] frequently. Knowing that [Future Sight] frequently malfunctioned after the Fear Realm Incident, she pursued his shadow in the navigable futures.
 Eight years have passed. And Anna Croft has never encountered him in any future.
 "It can't really be him, though."
 "Why do you think so? There aren't many beings with that name."
@@ -68,7 +68,7 @@ The man smiled brightly.
 The man said, taking a brisk step closer.
 "You're afraid I'll die now."
 Anna Croft instinctively took a step back.
-"No. I just…"
+"No. I just..."
 The hastily crafted excuse struggled to hold together. The man stared at Anna Croft in silence. Though he simply stared, Anna Croft knew that his gaze was reading her.
 It was the same before. Someone who could read and guess people's minds at will. And even more so because it was so accurate. Her relationship with him had always been one of injustice.
 "I hate that you came here."
@@ -99,16 +99,16 @@ It was clear how the situation was unfolding.
 <!>['Summoning the Helper' begins!]
 The summoning of the helper, and the game's content. This 'preliminary battle' was undoubtedly inspired by the 'Mythical Battlefield' of the Demon King Selection Tournament.
 Somewhere, the 'Mass-Production Maker' smiled meaningfully. In this seemingly imaginary landscape, I pondered.
-<&>「If there’s a difference from the 'Mythical Battlefield', it’s that there’s a 'summoning system' here.」
-Each team’s commander could summon additional allies using their 'summoning costs', and indeed, the summoning was still ongoing.
-<!>[…The team summoned the 'Thunder-Eating Bird!']
-<!>[…The team summoned the 'General of Vanara'!]
+<&>「If there's a difference from the 'Mythical Battlefield', it's that there's a 'summoning system' here.」
+Each team's commander could summon additional allies using their 'summoning costs', and indeed, the summoning was still ongoing.
+<!>[...The team summoned the 'Thunder-Eating Bird!']
+<!>[...The team summoned the 'General of Vanara'!]
 The newly added enemy of Kim Anna seemed to have quite a lot of 'summoning costs'.
 <!>[Your required summoning cost is 100D.]
-Fortunately or unfortunately, my required summoning cost wasn’t high.
+Fortunately or unfortunately, my required summoning cost wasn't high.
 <@>[I wonder which idiot will respond to that team this time.]
 <@>[Will it be that same idiot again?]
-I turned my head to the Constellations’ conversation, and saw the General wiping the fragments of stories flowing from his head. Only then did it begin to make sense. Was that why the General was in that state?
+I turned my head to the Constellations' conversation, and saw the General wiping the fragments of stories flowing from his head. Only then did it begin to make sense. Was that why the General was in that state?
 I thought again. I looked at the nickname creation window.
 <&>「I have to make Anna Croft summon me.」
 With Anna's personality, she would surely meticulously review every summoned. So there was no way she wouldn't see the nickname I'd created.
@@ -127,7 +127,7 @@ If she thought of me as a colleague, she might not have called me with the name 
 "You don't like the 'Demon King of Salvation', do you?"
 "Me?"
 "You lost allies with Asgard because of the Demon King of Salvation, and that's why you ended up like this. I was sure you would hate that name."
-"…"
+"..."
 "Seeing you summoned me, it seems my prediction was correct."
 I nodded, secretly pleased, but Kim Anna's expression was strange.
 "You really—"

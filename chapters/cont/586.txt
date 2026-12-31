@@ -61,9 +61,7 @@ The next moment, I heard a message.
 <!>[The constellation 'Demon-like Judge of Fire' has sponsored you 100 coins.]
 I looked up into the air and thought.
 ......Why did she sponsor me?
-
 ***
-
 Just before leaving the station, we said goodbye to everyone.
 Bang Cheolsoo, who came to see us off, was the first to speak.
 "Hyung-nim. Are you leaving?"
@@ -131,11 +129,9 @@ The darkness beyond the tunnel looked like a pitch-black snowfield.
 Only Kim Dokja, who had read the entire story, knew what lay beyond.
 "For now, let's go to Chungmuro."
 It was time to meet the second member of <Kim Dokja's Company>.
-
 ***
-
 +
-[Main Scenario #2 - Meeting]
+<!>[Main Scenario #2 - Meeting]
 Category: Main
 Difficulty: E
 Clear Conditions: Cross the tunnel and meet the survivors in the first main base.
@@ -183,9 +179,7 @@ After she disappeared, Kyung Sein and I glanced at each other.
 "5 minutes will do."
 <!>[A constellation who hasn't revealed their modifier is intrigued by your plan.]
 Only Dansoo ahjussi, who had forgotten most of Omniscient Reader, looked puzzled, unable to understand our conversation.
-
 ***
-
 A few moments later, we stood in front of Exit 6 of Dongdae Station.
 <!>[You have been exposed to a poisonous fog.]
 We swallowed the Poison Rhino horn powder that remained after treating Killer King, then ran straight up the escalator leading to the exit.
@@ -240,8 +234,6 @@ As I looked up, I saw something shiny fall from the sky.
 For the sake of future transmigrated readers, I'll kindly point it out.
 <!>[The constellation 'Bald General of Justice' is sponsoring you.]
 This is how to survive in this damned <Star Stream>.
-
 ***
-
 Author's Note
 Don't damage public property

@@ -43,7 +43,7 @@ He was the author of the meditation-based work, 'The 100 Strongest'. He was the 
 Bicheonhori's mask grinned.
 I quietly admired his smile and said.
 <#>【I have no intention of being confined by the 'context of modifiers' you created.】
-The 'name' of everything in the <Star Stream> is imbued with a story. That story grows with its existence, becoming a destiny, and eventually a crucial indicator of its existence.
+The 'name' of everything in the <Star Stream> is imbued with a story. That story grows with its existence, becoming a fate, and eventually a crucial indicator of its existence.
 In other words,
 <#>【Isn't that how you're going to bestow [Fate] on me?】
 In the <Star Stream>, modifiers are the very fate of that being.
@@ -78,7 +78,7 @@ I knew the Mad Sword Emperor  was in dire straits. However, what I was curious a
 <#>【Bicheonhori, how far are you recording?】
 Even a high-ranking Recorder can't keep track of every scenario.
 If he was focusing on the Mad Sword Emperor , a mere incarnation, then the implications were clear.
-<#>【Was it you who gave her the nickname 'Mad Sword Emperor’?】
+<#>【Was it you who gave her the nickname 'Mad Sword Emperor'?】
 <#>【She's a character who will be named one of the 'Top 100 Strongest People' in this world.】
 I hurriedly looked around. I had to get out of here immediately. It wasn't just any Recorder, but Bicheonhori who was watching over the story.
 <&>「The Mad Sword Emperor  will soon face a serious crisis.」
@@ -179,4 +179,3 @@ But the world was crushing her faster. The giant reached out with its other hand
 The giant's arm was torn apart with a bang. The giant, pouring out a story from one of its arms, asked her,
 <@>[Are you really going to die in a place like this?]
 And so she met her master.
-

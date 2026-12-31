@@ -23,9 +23,7 @@ Peok.
 Something hit me in the back of the head. I turned around in dizzying pain, and there stood a woman holding the 'Damaged Samyeongdang's Bamboo Stick'.
 "Huh? Inho-ssi?"
 It was Jung Heewon.
-
 ***
-
 It was an unheard choice to give the 'Damaged Samyeongdang's Bamboo Stick' which was cloned with the 'Idea' to Jung Heewon.
 She was the only one of the group who didn't fall into the 'Phantom Prison'.
 "The monsters were a little weird. They didn't attack me, they just stared at me......."
@@ -128,7 +126,7 @@ And for good reason.
 Running into that little girl was proof that we had finally arrived at Chungmuro.
 <!>[The exclusive skill 'Character List' is activated.]
 +
-[Character Summary]
+<!>[Character Summary]
 Name: Lee Jihye
 Age: 17 years old
 Sponsor: Maritime War God (海上戰神)
@@ -185,7 +183,7 @@ At the same time I shouted Jung Heewon's name instinctively, Lee Jihye's figure 
 Kagagagak!
 Jung Heewon's ground rat knife, which was imbued with [Kendo], accurately stopped Lee Jihye's [Sword Training].
 Surprised, Lee Jihye muttered.
-"Wow, look at this unni."
+"Wow, look at this unnie."
 Despite the fact that Jung Heewon's overall stats were higher than in the original, Lee Jihye and Jung Heewon were still neck and neck.
 This meant that Lee Jihye was also stronger than at the same point in the original.
 "Heewon-ssi! Buy me a few minutes! Please!"
@@ -245,8 +243,6 @@ rlaehrwk37: There is no such thing as a bad Yoo Joonghyuk in the world.
 And the moment I read that comment.
 <!>[Your understanding of the character 'Yoo Joonghyuk' has increased slightly.]
 Something strange happened.
-
 ***
-
 Author's Note
 There's no such thing as a bad person who eats soil

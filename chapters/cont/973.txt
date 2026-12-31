@@ -3,7 +3,7 @@ Countless lightning bolts struck the hall. Amidst the raging aftershock of proba
 <@>[There has never been a story like this.]
 Mitra, gazing into the churning void, muttered with a pale face.
 <@>[Round Table... are you determined to destroy all my myths...!]
-Mitra's expression, once noble, transformed into that of a cornered demon. Sentences of probability poured from the sky like a deluge. They weren't mere interventions from a scribe or a nebula’s forced [Fate]. They were the natural order of the cosmos—the <Star Stream> itself.
+Mitra's expression, once noble, transformed into that of a cornered demon. Sentences of probability poured from the sky like a deluge. They weren't mere interventions from a scribe or a nebula's forced [Fate]. They were the natural order of the cosmos—the <Star Stream> itself.
 <@>[Zeus! Odin! Ra! Nuwa! Fuxi! Can you truly hear me?]
 The myth of Mitra's birth and death defied the natural order of the universe, but the impending odds were too powerful for the ancient myth to resist. Mitra's fingertips began to crumble into pale dust. He turned to me, his gaze heavy with humiliation.
 <@>[Demon King of Salvation, I may not be able to keep my promise to you.]
@@ -20,9 +20,9 @@ And then, the light claimed me too. As I felt the world shift, the realization s
 <!>[A 'Giant Battlefield' has been born in 'Valhalla Hall'!]
 A distant laughter echoed through the transition—a strange musical note, a soft whisper telling of the beginning and the end of the world.
 <&>「Thus, the long festival of the constellations will finally come to an end.」
-Along with the records engraved into the Round Table’s universe, the final battlefield of 'Valhalla Hall' was opening.
+Along with the records engraved into the Round Table's universe, the final battlefield of 'Valhalla Hall' was opening.
 <!>[From now on, all beings in 'Valhalla Hall' will be summoned to the 'Giant Battlefield'!]
-Back when I was writing web novels, I once asked Kiyeon-hyung how to bring characters to life. (Now that I think about it, I’m not sure why I asked him of all people.)
+Back when I was writing web novels, I once asked Kiyeon-hyung how to bring characters to life. (Now that I think about it, I'm not sure why I asked him of all people.)
 "You have to write as if you were the character," he advised.
 "So, do you always write as if you were one of them?"
 "Yes."
@@ -30,7 +30,7 @@ Back when I was writing web novels, I once asked Kiyeon-hyung how to bring chara
 "What's wrong with my lines?"
 "All your characters laugh like 'Heh heh,' don't they?"
 "Because I laugh like that, too."
-Thinking I’d asked the wrong person, I went to Ji Eunyu with the same question.
+Thinking I'd asked the wrong person, I went to Ji Eunyu with the same question.
 "You shouldn't empathize with your characters too much," she replied. "If you do, only the writer finds the story entertaining."
 "But without empathy, won't they lose their vividness?"
 She looked puzzled. "Ultimately, characters are the writer's alter ego."
@@ -45,7 +45,7 @@ When I opened my eyes, I was met with the pitch-black ruins of what looked like 
 <@>[No! Get me out of here!]
 The screams of summoned constellations snapped me back to reality.
 <&>「We've entered the battlefield.」
-A record flashed through my mind. At times like this, it’s helpful to format your thoughts into sentences—to act as if you were the character in the script.
+A record flashed through my mind. At times like this, it's helpful to format your thoughts into sentences—to act as if you were the character in the script.
 <!>[Exclusive skill, 'Fourth Wall', activates!]
 It wasn't hard to grasp the situation. I had suspected something like this might happen from the moment I entered Valhalla.
 <&>「In the face of the Great Destruction, it was a miracle that a system like 'Valhalla Hall' had lasted this long.」
@@ -65,8 +65,8 @@ This wasn't some low-level scenario; it was Scenario #85. It was a late-stage ar
 <!>[The constellation, 'Gourmet of the Quiet Isle', laments the Administration Bureau's tyranny!]
 <!>[The constellation, 'Master of the White Castle', surveys the battlefield with displeasure.]
 The modifiers were familiar—members of the Gourmet Association. They, too, had been lounging here instead of fighting.
-<@>[I understand your grievances.] 
-Baram continued, ignoring the outcry. 
+<@>[I understand your grievances.]
+Baram continued, ignoring the outcry.
 <@>[However, constellations, we cannot allow this festival to continue indefinitely.]
 He surveyed the field with a calm, piercing gaze.
 <@>[Is 'Valhalla Hall' truly what you desire? Is it the non-existence you wished for—waiting for others to clear the path while you exhaust your remaining starlight in a cage?]
@@ -83,7 +83,7 @@ They were likely recalling their own 'Proof of Worth', their own ancient origins
 <@>[Eventually, all starlight will extinguish, and the universe will return to silence. The moments we cherished will be reduced to a single line, or perhaps nothing at all.]
 Like the manager of a failing amusement park, the Great Dokkaebi spoke with somber weight.
 <@>[Scenario #85 is a high-level stage, but it is not the end. Burn everything you have. Enjoy the struggle. Pioneer the tale. You are still within the scenario.]
-Even without [Incite], Baram’s speech was moving. But some emotions only affect those willing to feel them.
+Even without [Incite], Baram's speech was moving. But some emotions only affect those willing to feel them.
 <@>[Is the Bureau calling this a 'scenario' now!]
 <@>[Great Dokkaebi! Are you mocking us?]
 <@>[I paid a fortune in residence fees for Valhalla!]
@@ -99,18 +99,18 @@ I understood that sentiment. I wouldn't call it wrong. But they had to realize t
 <@>[Cancel this immediately! What are the Great Nebulae doing?]
 The rules of the world they enjoyed were finally being applied to them.
 +
-[Main Scenario #85 – The End of Sloth]
+<!>[Main Scenario #85 – The End of Sloth]
 Category: Main
 Difficulty: ???
 Clear Conditions: Survive the 'Super-Large Battlefield' and join the 'Main Battlefield'.
 Time Limit: None
 Reward: ???
 Failure: Death
-[Survival Conditions]
+<!>[Survival Conditions]
 —Hunt a 'warrior' stronger than yourself.
 —Or hunt five or more warriors of the same rank as yourself.
 —Hidden 'sanctuaries' will appear on the battlefield at regular intervals.
-[Sanctuary Rules]
+<!>[Sanctuary Rules]
 —When a Sanctuary appears, a five-minute timer starts.
 —After the timer expires, the twenty participants standing within the Sanctuary's light will be transported to the 'Main Battlefield'.
 +
@@ -135,7 +135,7 @@ I recognized him immediately.
 <!>[The constellation, 'Black Wolf Reaper', lets out a ferocious howl!]
 The Black Wolf Reaper—Anubis, the Narrative-grade constellation from <Papyrus>. I quickly ducked behind cover, checking my status.
 <!>[You are currently a 'Special Warrior'.]
-My value had skyrocketed after the previous battle. If I were caught, I’d be the ultimate prize.
+My value had skyrocketed after the previous battle. If I were caught, I'd be the ultimate prize.
 <@>[Run! It's Papyrus!]
 As the wolves led by Anubis roared, the surrounding constellations scattered in a panic. I held my breath, waiting for them to pass.
 <@>[There was definitely a scent here...]

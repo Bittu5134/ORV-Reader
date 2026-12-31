@@ -31,7 +31,7 @@ Looking at the exit through the swaying bushes, Skuld felt as if a vast abyss wa
 <&>「If, what Urd saw—」
 Since when? Even the constellations and incarnations in the bustling audience remained silent, their gaze fixed on the insignificant bush. As if they sensed a momentous event was about to unfold in the Valhalla Hall.
 <!>[The match has ended.]
-<@>[…has won the 1265th battle…]
+<@>[...has won the 1265th battle...]
 The moment the match-ending message sounded, Skuld leaped to her feet. The moment she had been waiting for had finally arrived. However, perhaps due to the aftershock of probability raging through the arena, the winner confirmation message was not properly displayed.
 <@>[You crazy bastards, how much probability did they even use?]
 If this much trouble was happening in Scenario 85, there would have been considerable bloodshed even in <Vedas>.
@@ -75,7 +75,7 @@ The winner's waiting room was a kind of reception room, a place for comfortable 
 <&>「The Right Arm of the Kaizenix Ancestor」
 <&>「The Lungs of the 9th Circle Archmage」
 <&>「The Frontal Lobe of the Maddened Lich」
-Of course, it was called food, but in reality, it was stories. They felt just like food from the Underworld, so I couldn't bring myself to eat them. But…
+Of course, it was called food, but in reality, it was stories. They felt just like food from the Underworld, so I couldn't bring myself to eat them. But...
 Whoosh.
 'Thought' vibrated again.
 "You want to eat?"

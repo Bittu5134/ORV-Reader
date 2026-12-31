@@ -73,7 +73,6 @@ Then a message appeared in the white space in front of me.
 <!>[Describe the next action of 'Kim Cheolyang'.]
 +
 # Kim Cheolyang's Awakening
-
 Cheolyang■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 * At your current skill level, you can write a total of 150 additional characters.
 +
@@ -213,9 +212,6 @@ My first notes about him are as follows.
 <&>「From the Ten Evils (十惡), the Life Leader Kim Cheolyang.」
 The Ten Evils, the worst villains of Omniscient Reader.
 I just raised one of them with my own hands.
-
 ***
-
 Author's Note
 Thank you.
-

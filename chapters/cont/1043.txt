@@ -55,7 +55,7 @@ Cha Yerin caught her breath and raised the stories of her whole body.
 [Way of the Wind] which she had obtained at the 'Recycling Center'. Storm-like wind blades began to flow from her entire body.
 Gyiaaaa!
 The 'Nameless Things' that had been hastily approaching screamed as they were torn to pieces. She accelerated just like that and ran toward the nearest 'Story Eater'. Sensing the threat, the 'Story Eater' stretched out tentacles to check her. Piercing through the first tentacle, a dazzling aura bloomed from Cha Yerin's entire body.
-[Fighting Action Mode].
+<!>[Fighting Action Mode].
 Originally, [Fighting Action Mode] was a skill that could only be properly used when her brother, Cha Seongwoo, was present. However, after painstaking efforts, she became able to draw out the performance of [Fighting Action Mode] to some extent on her own.
 Seogeok!
 Aiming for an opening, Cha Yerin's claws cut out the Story Eater's outer skin. Almost simultaneously, the formidable energy harbored in the claws explosively swirled, digging into the interior of the Story Eater.
@@ -97,9 +97,9 @@ Defeating five mid-sized disasters single-handedly.
 <!>[<Star Stream> is filled with admiration at your active performance!]
 A feat that normally would have brought a shower of admiration and sponsorship from the stars. But there was not a single starlight shining down on her. This was because all the stars that used to watch over her had already fallen long ago.
 In the distance, she saw the 'Story Eaters' approaching her. Exactly five specimens. Just as many as she had defeated still remained. Moreover, this was only the beginning. Amidst the surging army of disasters, there would easily be hundreds more of those 'Story Eaters'.
-<&>‘Brother.’
+<&>'Brother.'
 Even if she was lucky enough to handle all those Eaters, at the rear of the army were large Outer Gods of the 'Interstellar Predator' class—the 'Old Ones'—who were more powerful than them. Even if, by some miracle, she defeated all those Outer Gods, behind them stood the monstrous 'Snow White', who could extinguish all starlight in the sky just by blinking.
-<&>‘What was the sight you saw at the end, brother?’
+<&>'What was the sight you saw at the end, brother?'
 Cha Yerin infused the last of her magic into her claws and thought about her brother, Cha Seongwoo.
 <&>「"Yerin-ah. That is not the correct interpretation."」
 The person who loved this world more than anyone. If he had been by her side, what advice would he have given her? If it were her brother, who had read the same story a hundred times, would he have been able to find a way to resolve this situation?
@@ -112,5 +112,5 @@ Thinking that wish was ridiculous, the moment she closed her eyes, she felt as i
 "Ah."
 At first, she thought it was her imagination. But the moment she saw the approaching Eaters falter and stop, Cha Yerin realized something.
 <&>「At least one star that watched over her remained on this battlefield.」
----
+***
 < Episode 64. Eternal Night (2) > End

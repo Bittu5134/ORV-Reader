@@ -18,7 +18,7 @@ Anna knew this.
 The [Fate] given to her was formed through a contract.
 No recorder can easily tamper with a [Fate] bound by a sacred contract.
 "Can you see my future?"
-<@>[Don’t you already know?]
+<@>[Don't you already know?]
 Anna nodded.
 Her core ability was [Future Sight].
 At some point, predicting the exact future became difficult, but she remained closer to the 'future' than anyone else. She knew her own future. She simply wanted to receive confirmation from Shakyamuni.
@@ -30,7 +30,7 @@ After five years on the island, Anna Croft was banished. And as if by promise, t
 They were the Constellations of Asgard.
 "You too are sick of this."
 Because she already knew the future, Anna Croft wasn't flustered. She didn't even think about resisting. Even she couldn't face a dozen Constellations, including a Constellations of the highest order, alone.
-And above all else…
+And above all else...
 <@>[You betrayed Asgard and aided a threat designated by the Nebula.]
 She had a reason to be captured here.
 <@>[As the representative incarnation of Asgard, you must know the gravity of your sins.]
@@ -40,7 +40,7 @@ In an instant, the Constellations subdued her, bound her hands and feet with sto
 <@>[Should she have been sentenced to 500 years of slavery in Muspelheim?]
 The one who came to fetch her, representing the alabaster Constellations, was a a constellation following Heimdall, the Guardian of the Great Horn Bridge.
 <@>[The great 'One-Eyed Father' has specially entrusted you with a mission.]
-Bard, the 'Guardian of the Boundary’. He brandished a massive spear made of stag antler and announced Anna Croft's fate.
+Bard, the 'Guardian of the Boundary'. He brandished a massive spear made of stag antler and announced Anna Croft's fate.
 <@>[Participate in the preliminary battle of 'Ragnarok'. Then we will forgive you for betraying the Nebula.]
 ***
 Anna Croft opened her eyes with a start, feeling a surge of relief. Her head was spinning, and she kept feeling nauseous.
@@ -76,7 +76,7 @@ The problem was the additional rules required to meet these conditions.
 1. Each 'Skirmish' team consists of 'twelve' members.
 2. The twelve team members are randomly selected (though they may also be recommended if supported by a Constellation).
 3. If there are not enough members, each team's commander can use the 'Summon Cost' to select additional team members.
-…
+...
 +
 Even though it was information she knew well, Anna Croft read the same sentence over and over again, wondering if there might be some rule she hadn't read.
 Of course, there was no such rule. Nevertheless, she read the sentence over and over again, hoping to delay the tragedy that was destined for her, even if only a little.
@@ -87,7 +87,7 @@ She couldn't figure out why. Perhaps the battlefield had been designed specifica
 <&>「"Save me... Please save me!"」
 She couldn't simply lament the fact that her [Future Sight] had been blocked. No matter the situation, all she could do was give it her all. She fought with all her might, and narrowly lost. One silver lining was that defeat didn't mean the scenario was over.
 +
-5. All members of the defeated team will be placed on the ‘execution platform'.
+5. All members of the defeated team will be placed on the 'execution platform'.
 6. The incarnations on the platform will be executed after the 'final speech'.
 7. Only one incarnation chosen by the Constellations on the platform can become the 'Resurrected One'.
 +
@@ -129,10 +129,10 @@ The executioner's blade fell, and her comrades' heads were cut off.
 The battlefield opened once more. She was defeated again. She lost her comrades.
 And then she realized.
 <&>「"She was never meant to win this 'battlefield' from the start."」
-The match, which seemed to have been lost by a narrow margin, was in fact rigged to suit the Constellations’ preferences.
+The match, which seemed to have been lost by a narrow margin, was in fact rigged to suit the Constellations' preferences.
 <!>[The majority of Constellations rejoice in your defeat.]
 An overwhelming number of Constellations cheered her enemy. Faced with the increasing odds and the shrinking 'Summon Cost', her team was annihilated every time.
-Anna Croft felt something inside her crumble. No matter what she did, she couldn’t win.
+Anna Croft felt something inside her crumble. No matter what she did, she couldn't win.
 A battle. All her summoned allies died, and she was constantly resurrected.
 <!>[You are currently a 'Commander'.]
 And she stood on the battlefield once more.
@@ -226,7 +226,7 @@ Still, she was in no position to be picky. Even then, it was only when the oppon
 <!>[The target refused the summoning.]
 As expected. Anna bit her lip as she listened to the repeated summoning rejection messages.
 At that moment, Selena Kim, who had been examining the summoning scroll with her, spoke.
-"Anna. What about this warrior? The introduction is a bit strange, though…"
+"Anna. What about this warrior? The introduction is a bit strange, though..."
 Anna Croft looked to where Selena Kim had spoken. At the end of the scroll. A single line of introduction was written on the border between a mid-level warrior and a low-level warrior.
 +
 —Myth-grade Constellation hiding its power.

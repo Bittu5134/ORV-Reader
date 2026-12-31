@@ -95,17 +95,17 @@ If I destroy this, the Last Scenario will end.
 <!>[Some 'Myth-grade Constellations' try to persuade you!]
 <!>[The Giant Nebula, <Asgard>, wants to offer you a chance to 'board the ark'!]
 <!>[The Giant Nebula, <Vedas>, offers you a piece of <Locapala>!]
-…
+...
 The messages from the Myth-grade Constellations surged into my head.
 "If I was going to stop here, I wouldn't have even started."
-<!>[Many 'Myth-grade Constellations' say that if you don’t stop right now…!]
-I struck the Story Core with all my might. Perhaps because it was a condensed story, the core didn’t break easily.
+<!>[Many 'Myth-grade Constellations' say that if you don't stop right now...!]
+I struck the Story Core with all my might. Perhaps because it was a condensed story, the core didn't break easily.
 I struck it, and struck it again.
 The Story Core began to crack little by little.
 <!>[The Constellation, 'Lightning Seat', spews out his terrifying rage at you!]
 Zeus's lightning bolt belatedly pierced through the engine room and exploded.
 I laughed even as I felt the pain of my body burning.
-"It’s too late, you son of a bitch."
+"It's too late, you son of a bitch."
 The moment I struck the core for the last time, there was a sound of something breaking. The enormous story that the Constellations had gathered to cross world lines was released, and a pillar of light rose toward the sky.
 <!>[Someone has achieved the clear condition of the 'Last Scenario'!]
 <!>[The <Star Stream>'s probability changes drastically!]
@@ -135,7 +135,7 @@ The Dokkaebi King's large fingers touched my head. Even though my body would exp
 A spark lightly shot up and an interested expression appeared on the Dokkaebi King's face.
 <@>[Look at this. This isn't a normal worldline.]
 With just one finger, the Dokkaebi King seemed to understand how I existed here.
-<@>[Using real life to create elaborate fakes. How could you… I see. You.]
+<@>[Using real life to create elaborate fakes. How could you... I see. You.]
 With a small exclamation, the Dokkaebi King nodded.
 <@>[You are a being who 'can't help but do that'.]
 I tried to open my mouth somehow. I tried to ask something.
@@ -149,6 +149,6 @@ And the moment I held the story, the stage of the world went dark.
 <!>[All the 'Recorders of Fear' sigh at your amazing interpretation.]
 <!>[The 'Recorders of Fear' are discussing your interpretation reward.]
 <!>[The 'King of Fear' rises from the throne.]
-…
+...
 <!>[■■-level Fear, the 'Final Chapter' of the 'Evil Sophist' is playing.]
 The old ending of the 40th Round began to be written on the 'Final Wall'.

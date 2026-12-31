@@ -47,9 +47,9 @@ I didn't know what the Black Flame Dragon had lost. However, Asmodeus held somet
 <@>[Did you steal from him?]
 Even as I asked, I didn't expect a straight answer. Both of us were just stalling for time.
 <#>【Why do you think I stole from him?】
-Unexpectedly, Asmodeus’s expression turned serious.
+Unexpectedly, Asmodeus's expression turned serious.
 <#>【If I leave him here like you did, he'll completely collapse. The only reason he can carry out the scenario now is because of my 'record'.】
-<@>[…]
+<@>[...]
 <#>【Poor Black Flame Dragon. Looking at his expression right now, I can't even imagine how sad he must be.】
 I knew this was Asmodeus's trap. I shouldn't ask any more questions. But the moment he spoke, the question escaped me.
 <#>【Don't you really know? He became like this because of you.】
@@ -71,7 +71,7 @@ I knew who the Black Flame Dragon was calling.
 <&>「In the universe I know, the 'Abyssal Black Flame Dragon' had already reached the power of a mythical constellation.」
 The great disaster of the 1,864th round. An ancient story was challenging me.
 —Aren't you going to tell me more?
-In the deep darkness, his story began to project. The Black Flame Dragon I knew well. The star that contracted with Han Sooyoung and continued the scenario with <Kim Dokja Company>.
+In the deep darkness, his story began to project. The Black Flame Dragon I knew well. The star that contracted with Han Sooyoung and continued the scenario with <Kim Dokja's Company>.
 —Tell me more.
 The dragon in the story roared. Having gained the power of the 'Final Dragon of the Apocalypse', he was fighting the 'Nameless Mist'.
 —Tell me your story isn't over yet.
@@ -81,18 +81,18 @@ Another Black Flame Dragon stood there. I tried to answer with a blank expressio
 —There you were.
 A chill ran down my spine as the stage lights went out. In the darkness, Asmodeus asked:
 <#>【Do you now understand what you have done?】
-All beings move in pursuit of their favorite stories. Just as Uriel and <Kim Dokja Company> did. And perhaps the 1,864th round’s 'Abyssal Black Flame Dragon' came to this worldline just like them.
+All beings move in pursuit of their favorite stories. Just as Uriel and <Kim Dokja's Company> did. And perhaps the 1,864th round's 'Abyssal Black Flame Dragon' came to this worldline just like them.
 <&>「Because Kim Dokja began writing a new story.」
 He possessed himself in this worldline and observed my story.
 <#>【Now, look. The monster of this worldline you created.】
-I gazed at the dragon before me. He was the 41st round’s 'Abyssal Black Flame Dragon', but also the 1,864th round’s. But the laws of this world do not permit such an 'overlapping of beings'.
+I gazed at the dragon before me. He was the 41st round's 'Abyssal Black Flame Dragon', but also the 1,864th round's. But the laws of this world do not permit such an 'overlapping of beings'.
 <&>「The broken film theory.」
 Not all constellations were as fortunate as Uriel. Worldlines overlapped, souls mingled, and for some, their very existences became entangled.
 <&>「What becomes of a star that has seen the end of the 'story' it longed to reach? Will they be happy, or will they be saddened that the entire journey was taken away?」
 Thus, the Abyssal Black Flame Dragon became a Mad Dragon.
 <#>【Kim Dokja, do you think the romance you envision is still a memory everyone longs for?】
 From beyond the records, the 'Demon King of the Cinema' spoke.
-<#>【Do you naively believe that by recalling those memories, you and <Kim Dokja Company> will reach the grand house of your dreams?】
+<#>【Do you naively believe that by recalling those memories, you and <Kim Dokja's Company> will reach the grand house of your dreams?】
 Asmodeus continued to mock me.
 <#>【Those trapped in memories will perish while holding onto them. You will witness their destruction and face the destined end of this world.】
 As if issuing a banishing order, the breath of the Abyss began to form in the dragon's maw. To my surprise, his breath had already recharged.
@@ -106,13 +106,13 @@ Asmodeus's eyes wavered at my calm voice. Sensing the dragon's stories, I contin
 The dragon looked down at me. I began to pull out the thorns embedded in its body, one by one. With each thorn removed, the dragon flinched and roared.
 <#>【What are you doing, Kim Dokja?】
 Asmodeus growled.
-<#>【This is nonsense. Even if it’s you, do you think you can handle the madness of a myth-grade constellation?】
+<#>【This is nonsense. Even if it's you, do you think you can handle the madness of a myth-grade constellation?】
 The thorns began to flow into my body. The dragon's memories ran wild, crushing my blood vessels and tearing through my muscles. I took them in with my whole body. Thorns poured out from my mouth, and my legs shook. Yet, I endured.
 <!>[The exclusive trait, 'Understander of the Abyss', aids your understanding.]
 With each thorn removed, the dragon's gaze changed. His eyes, once plagued by madness, returned to a calming crimson. The breath he had been preparing dissipated.
-<&>「The Abyssal Black Flame Dragon grew by devouring the hearts of the twelve Demon Kings…」
-<&>「The madness of overlapping worldlines corrupted the dragon's mind…」
-<&>「The roar of a mythical dragon, unstoppable by anything…」
+<&>「The Abyssal Black Flame Dragon grew by devouring the hearts of the twelve Demon Kings...」
+<&>「The madness of overlapping worldlines corrupted the dragon's mind...」
+<&>「The roar of a mythical dragon, unstoppable by anything...」
 Asmodeus's hastily added words descended upon the dragon. The moment the Black Flame Dragon moved to shake me off, I whispered.
 <@>[I'm sorry.]
 I held onto his massive frame and unleashed [Incite].

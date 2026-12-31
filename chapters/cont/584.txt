@@ -71,7 +71,7 @@ So I made a decision.
 "Something different?"
 I pulled out an item I had just gotten from near the box.
 +
-[Item information]
+<!>[Item information]
 Name: Unrealized Thought
 Rating: D
 Description: A shapeless weapon of the past. It could have been anything, but ultimately became nothing.
@@ -158,9 +158,7 @@ We closed the box.
 Kyung Sein chanted.
 "God! Buddha! Demon King of Salvation! Please!"
 A moment later, a bright light emanated from the box.
-
 ***
-
 A place dozens of steps away from the core of the 'Edge of Darkness'.
 In the center of the deep, black ether of the 'Dark Root', a woman in a white coat stood.
 "Wow......."
@@ -174,8 +172,6 @@ She frowned at the 'random item box' glowing in the distance.
 The woman tilted her head at that, then smiled, baring her fangs.
 "Is that so?"
 In her hand was Broken Faith, which no reader in this world should have been able to get.
-
 ***
-
 Author's Note
 You know everything now, right?

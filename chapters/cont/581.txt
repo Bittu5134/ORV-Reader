@@ -53,8 +53,8 @@ The reason was quickly apparent.
 Perhaps because I had used the skill so much, a new condition to trigger '■■' had been added. If the skill was triggered now, it meant that an important 'event' branch was coming. And in Omniscient Reader, 'important' was synonymous with 'dangerous'.
 <!>[You have entered the 'Snowfield'.]
 +
-[Villain's Crisis]
-「At that moment, Cheon Inho」
+<!>[Villain's Crisis]
+<&>「At that moment, Cheon Inho」
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 * At your current skill level, you can write a total of 200 additional characters.
 +
@@ -126,21 +126,21 @@ Then.
 <!>[The exclusive skill 'Character List' is activated!]
 <!>[Since you're viewing multiple characters' information, it will temporarily change to 'Character Summary'.]
 +
-[Character Summary]
+<!>[Character Summary]
 Name: Yoon Shinmin
 Sponsor: Plague-Carrying Rat
 Exclusive Attributes: Ratman (Rare)
 Overall Stats: [Physique Lv.15], [Strength Lv.15], [Agility Lv.15], [Magic Power Lv.8]
 +
 +
-[Character Summary]
+<!>[Character Summary]
 Name: Jung Hyunse
 Sponsor: Plague-Carrying Rat
 Exclusive Attributes: Ratman (Rare)
 Overall Stats: [Physique Lv.13], [Strength Lv.15], [Agility Lv.15], [Magic Power Lv.6]
 +
 +
-[Character Summary]
+<!>[Character Summary]
 Name: Kang Junsik
 Sponsor: Plague-Carrying Rat
 Exclusive Attributes: Ratman (Rare)
@@ -254,8 +254,6 @@ From across the pitch-black darkness, I felt a gaze upon me.
 <!>[The constellation 'Plague-Carrying Rat' looks down on you.]
 I thought with a bitter smile.
 Sooyoung-ah, isn't this a probability problem?
-
 ***
-
 Author's Note
 Hakhyun-ah, Sooyoung is also busy right now

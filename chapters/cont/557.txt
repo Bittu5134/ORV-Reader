@@ -162,7 +162,7 @@ The ahjussi's eyes turned dreamy for a moment, and he opened his mouth as if to 
 "My daughter really loved that character."
 What in the world had brought this man here?
 Suddenly, the old question came back to me.
-「If Kim Dokja were to return to the first scenario, what would he do?」
+<&>「If Kim Dokja were to return to the first scenario, what would he do?」
 "Hey, there!"
 Someone was running like a wild boar in this direction.
 It was the big guy who had been pushing the transparent wall earlier.
@@ -239,8 +239,6 @@ With a story Kim Dokja doesn't know yet.
 .
 .
 <!>[A constellation who hasn't revealed their modifier is interested in your story.]
-
 ***
-
 Author's note
 Don't tell me it's Kim Dokja?!

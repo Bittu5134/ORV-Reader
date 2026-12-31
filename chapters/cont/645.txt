@@ -11,7 +11,7 @@ Failure: Death
 <!>[Select the type of dungeon to enter.]
 +
 * 1-person dungeon - Field of Nagak
-* 3-person dungeon - Acupuncturists’ Field
+* 3-person dungeon - Acupuncturists' Field
 * 5-person dungeon - Donguibogam
 * 7-person dungeon - Yongjun's Jang
 +
@@ -21,7 +21,7 @@ Anyway, since I was alone, I had no other options.
 <!>[You enter the 1-person dungeon.]
 Little information was known about the Field of Nagak.
 I checked the 'Ways of Survival' skill and the notes I had written, but nothing came to mind right away.
-I can’t help it.
+I can't help it.
 This time, I have to experience it for myself.
 <!>[You are the 5th to enter the single-person dungeon.]
 At the same time as entering, the 'Ever-Changing Stealth Suit' was deactivated. Because from now on, there was no need to make my body smaller.
@@ -57,12 +57,12 @@ Avoiding the 'Nagak ensemble' pouring out at regular intervals, I ran between th
 Every time I swing the Blade of Faith, one Nagak loses its life.
 <!>[You have hunted 23 'Nagaks'.]
 <!>[You have hunted 24 'Nagaks'.]
-If I feel a little bit out of magic, I bought from the dokkaebi’s bag in advance.
+If I feel a little bit out of magic, I bought from the dokkaebi's bag in advance.
 I also used an intermediate magic recovery potion.
 <!>[You have hunted 152 'Nagaks'.]
 <!>[You have hunted 153 'Nagaks'.]
-I didn’t forget to look around to see if there were other incarnations around me.
-There weren’t.
+I didn't forget to look around to see if there were other incarnations around me.
+There weren't.
 Occasionally I could see gear or clothing dropped by people, but I couldn't find a living person.
 It was definitely difficult for a single player dungeon.
 Defeating hundreds of Nagak and obtaining a notification of the award must be a formidable task for ordinary incarnations.
@@ -77,10 +77,10 @@ Of course, not everyone in the neighborhood cheered me on, but...
 In any case, it was around the time that the number of Nagaks I hunted exceeded 400.
 <!>[The constellation that has not revealed their modifier warns you that it is not going to be an easy dungeon.]
 With a somewhat ominous message, a light vibration occurred throughout the terrarium.
-<!>[The number of slaughtered 'Nagak' in the 'Nagak’s Field' has exceeded 400!]
-<!>[Someone is very angry at the Nagaks’ death!]
+<!>[The number of slaughtered 'Nagak' in the 'Nagak's Field' has exceeded 400!]
+<!>[Someone is very angry at the Nagaks' death!]
 <!>[Higher seawater species appear!]
-I saw something rise up in the huge puddle that occupied the center of the 'Nagaks’ Field'.
+I saw something rise up in the huge puddle that occupied the center of the 'Nagaks' Field'.
 It was a huge conch shell with a height the size of a small house.
 <!>[6th sea species, Ancient Nagak has awakened!]
 It's not even 7th grade, it's suddenly 6th grade?
@@ -102,8 +102,8 @@ There is no 'Unbreakable Faith', but there is 'Broken Faith' that can be infinit
 <!>[The constellation 'Bald General of Justice' says that the meat of the Ancient Nagak is in the limelight as a food to prevent hair loss.]
 <!>[The constellation 'Prisoner of the Golden Headband' asks if it's real.]
 <!>[The constellation 'Bald General of Justice' bets his hair and says it's real.]
-<!>[The constellation 'Maritime War God' says that this 'Bald General of Justice'has never eaten Nagaks’ meat.]
-…
+<!>[The constellation 'Maritime War God' says that this 'Bald General of Justice'has never eaten Nagaks' meat.]
+...
 <!>[A new bounty scenario has arrived!]
 +
 <Bounty Scenario - Precious Hair>
@@ -139,7 +139,7 @@ But the sound was faster than my steps.
 Even though I retreated to the point where the sound wave weakened, it felt like I was getting a concussion the moment I got hit. I felt sick to my stomach and felt nauseous. In the distance, I saw two Ancient Nagaks swaying.
 <!>[Exclusive skill 'Three Ways to Survive in a Ruined World' is activated!]
 This time, Ways of Survival was activated just in time.
-<&>「"There’s an easy way to hunt ancient nagak."」
+<&>「"There's an easy way to hunt ancient nagak."」
 Those were the words of Yoo Joonghyuk, without a doubt, another sentence of 'Ways of Survival' came to mind next.
 <&>「"You can't avoid his ensemble attack even if you cover your ears."」
 I already know. I just had my ears covered.
@@ -149,12 +149,12 @@ As expected, our regressor protagonist seemed to know the strategy of hunting an
 Before opening its mouth?
 <&>「"Run faster than the speed of sound and cut it in half with a powerful punch."」
 Did I hear it wrong?
-I rolled on the floor mindlessly avoiding the 'Nagak’s Ensemble'.
+I rolled on the floor mindlessly avoiding the 'Nagak's Ensemble'.
 <&>「"There is an easier way."」
-Fortunately, that was not the end of Yoo Joonghyuk’s words.
+Fortunately, that was not the end of Yoo Joonghyuk's words.
 <&>「"All you have to do is hit its shell with the [Pacheonbuk Fist] that has reached its climax. No matter how hard the shell is, it can't handle the impact of the mesosphere."」
-Yoo Joonghyuk’s unlucky smile came to life before my eyes.
-<&>「"It’s a basic strategy that anyone can do."」
+Yoo Joonghyuk's unlucky smile came to life before my eyes.
+<&>「"It's a basic strategy that anyone can do."」
 I can understand why Kim Dokja hit Yoo Joonghyuk in the back of the head at every opportunity.
 When I came to my senses, I was surrounded by miniature Nagaks.
 There is no place to avoid the next attack.
@@ -169,13 +169,13 @@ The owner of the hand raised the shell while walking, and poked her head out thr
 "Here. Come in here."
 The moment I checked the child's face, I felt like my heart stopped.
 Why is this child here?
-Yoo Joonghyuk’s voice echoed in my head.
-<&>「"Of course, I don’t bother to get my hands dirty hunting something like 'Nagaks'."」
+Yoo Joonghyuk's voice echoed in my head.
+<&>「"Of course, I don't bother to get my hands dirty hunting something like 'Nagaks'."」
 In the distance, the ancient trumpets of horns resounded, and the wind blew the wavy hair of the child.
 Brilliant light brown hair.
 It was a child I knew well.
 "Ahjussi."
-The fifth member of <Kim Dokja’s Company> I met.
+The fifth member of <Kim Dokja's Company> I met.
 The first incarnation of the 'Demon King of Salvation'.
 "Quickly. Come in!"
 A child who will go through the most terrible things in this 41st turn.

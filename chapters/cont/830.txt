@@ -40,7 +40,7 @@ So the fact that I'm stuck in the restaurant right now is a kind of disciplinary
 This is what a new employee who got into trouble right after joining the company does.
 I'll say it again, I'm also wronged.
 Who wanted to do that?
-And the company I wanted to work for wasn't the <Transcendent Alliance>, but <Kim Dokja Company>.
+And the company I wanted to work for wasn't the <Transcendent Alliance>, but <Kim Dokja's Company>.
 "Our Captain asks a lot about you."
 If it's the Captain of the First Division, it's Kyrgios Rodgraim.
 "So you told him that I'm the worst villain you know?"
@@ -109,7 +109,6 @@ For example, it goes like this.
 <&>「Eliminate the Disaster-level Fear 'Backstepper' that appeared in [2-16 Round] (incomplete).」
 <&>「Eliminate the Disaster-level Fear 'Dragon Eater' that appeared in [22-14 Round] (currently in progress).」
 <&>「Eliminate the Natural Disaster-level Fear 'Founder of the Absolute Throne' that appeared in [124-24 Round] (currently on hold).」
-
 According to the Transcendents, these tasks were a kind of earthquake that occurred in the 'Time Fault'.
 The Otherworldly Deities, Outer Gods, or Fears that were wandering around the <Star Stream> would wander around looking for a place to hide and become parasites in the 'Time Fault', and from there, problems would occur throughout the Fault.
 The Transcendents of the Transcendent Alliance were in charge of eliminating such strange phenomena and managing the 'Time Fault'.
@@ -185,17 +184,14 @@ When that color had spread enough, Ryunard asked.
 I nodded.
 As he said, in fact, I already knew who Ryunard was.
 The same was true of Karlton standing there and Chunghuh who was looking at me right in front of me.
-Even so, the reason I didn’t recognize them from the beginning was probably because I was afraid of something. But now I had to accept it.
+Even so, the reason I didn't recognize them from the beginning was probably because I was afraid of something. But now I had to accept it.
 "You guys are."
 These were the characters in 「The World After The Fall」 written by Kiyeon and me—
 "People from a world that has already been destroyed."
 Before coming here, they were the colleagues of 'Jaehwan-nim' whom I had met.
-
 <img>[830 - Chunghuh - God of Despair - The World After the Fall.png][Chunghuh Image]
 <?> Image of the character Chunghuh - God of Despair from The World After the Fall (It is another work of the author Sing N Song, which they introduced in ORV)
-
 <img>[830 - Ryunard - Naked Saint - The World After the Fall.jpeg][Ryunard Image]
 <?> Image of the character Ryunard - Naked Saint from The World After the Fall (It is another work of the author Sing N Song, which they introduced in ORV)
-
 <img>[830 - Karlton - Silver Binding - The World After the Fall.jpeg][Karlton Image]
 <?> Image of the character Karlton - Silver Binding from The World After the Fall (It is another work of the author Sing N Song, which they introduced in ORV)
