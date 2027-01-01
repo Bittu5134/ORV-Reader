@@ -524,4 +524,6 @@
 <navPoint id="514" playOrder="515"><navLabel><text>1067 Episode 67. The World Serpent (5)</text></navLabel><content src="ch_515.xhtml"/></navPoint>
 <navPoint id="515" playOrder="516"><navLabel><text>1068 Episode 67. The World Serpent (6)</text></navLabel><content src="ch_516.xhtml"/></navPoint>
 <navPoint id="516" playOrder="517"><navLabel><text>1069 Episode 68. Super Giant Story (1)</text></navLabel><content src="ch_517.xhtml"/></navPoint>
+<navPoint id="517" playOrder="518"><navLabel><text>1070 Episode 68. Super Giant Story (2)</text></navLabel><content src="ch_518.xhtml"/></navPoint>
+<navPoint id="518" playOrder="519"><navLabel><text>1071 Episode 68. Super Giant Story (3)</text></navLabel><content src="ch_519.xhtml"/></navPoint>
 </navMap></ncx>
